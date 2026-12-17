@@ -39,12 +39,12 @@ const styles = {
     },
     ghost: {
       background: "transparent",
-      color: "var(--cream-dim)",
+      color: "var(--db-text-soft)",
       border: "1px solid transparent",
     },
     danger: {
       background: "rgba(248,113,113,0.12)",
-      color: "#f87171",
+      color: "#b42318",
       border: "1px solid rgba(248,113,113,0.25)",
     },
   },

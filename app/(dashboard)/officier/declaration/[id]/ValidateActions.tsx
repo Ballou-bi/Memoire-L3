@@ -63,8 +63,7 @@ export default function ValidateActions({
         <div
           style={{
             fontSize: "0.65rem",
-            textTransform: "uppercase",
-            letterSpacing: "0.2em",
+            letterSpacing: "0",
             color: "var(--ci-orange)",
             opacity: 0.7,
             marginBottom: "1rem",
@@ -79,7 +78,7 @@ export default function ValidateActions({
             fontSize: "0.82rem",
             opacity: 0.6,
             lineHeight: 1.7,
-            color: "var(--bg-card)",
+            color: "var(--db-text)",
           }}
         >
           {statut === "VALIDEE"
@@ -104,8 +103,7 @@ export default function ValidateActions({
       <div
         style={{
           fontSize: "0.65rem",
-          textTransform: "uppercase",
-          letterSpacing: "0.2em",
+          letterSpacing: "0",
           color: "var(--ci-orange)",
           opacity: 0.7,
           marginBottom: "1.25rem",
@@ -126,7 +124,7 @@ export default function ValidateActions({
               opacity: 0.6,
               marginBottom: "0.5rem",
               lineHeight: 1.6,
-              color: "var(--bg-card)",
+              color: "var(--db-text)",
             }}
           >
             Après examen du dossier, choisissez une décision :
@@ -180,7 +178,7 @@ export default function ValidateActions({
           )}
 
           {error && action === "VALIDER" && (
-            <div style={{ fontSize: "0.78rem", color: "#f87171" }}>{error}</div>
+            <div style={{ fontSize: "0.78rem", color: "#b42318" }}>{error}</div>
           )}
 
           <div style={{ display: "flex", gap: "0.75rem" }}>

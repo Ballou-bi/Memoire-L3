@@ -55,7 +55,7 @@ export default async function CitoyenExtraitsPage() {
               <div
                 key={e.id}
                 style={{
-                  background: "rgba(255,255,255,0.02)",
+                  background: "var(--db-surface-2)",
                   border: "1px solid rgba(201,168,76,0.1)",
                   borderRadius: "4px",
                   padding: "1.5rem",
@@ -88,7 +88,7 @@ export default async function CitoyenExtraitsPage() {
                     marginBottom: "0.25rem",
                     fontWeight: 500,
                     fontSize: "0.95rem",
-                    color: "var(--bg-card)",
+                    color: "var(--db-text)",
                   }}
                 >
                   {e.declaration.prenomEnfant} {e.declaration.nomEnfant}
@@ -109,7 +109,7 @@ export default async function CitoyenExtraitsPage() {
                   <div
                     style={{
                       fontSize: "0.72rem",
-                      color: "var(--bg-card)",
+                      color: "var(--db-text)",
                       opacity: 0.7,
                       marginBottom: "1rem",
                     }}
@@ -139,15 +139,14 @@ export default async function CitoyenExtraitsPage() {
                     display: "flex",
                     alignItems: "center",
                     gap: "0.5rem",
-                    background: "var(--ci-orange)",
-                    color: "var(--bg-card)",
+                    background: "var(--db-green)",
+                    color: "#ffffff",
                     padding: "0.55rem 1rem",
                     borderRadius: "var(--radius-sm)",
                     textDecoration: "none",
                     fontSize: "0.75rem",
                     fontWeight: 500,
-                    letterSpacing: "0.08em",
-                    textTransform: "uppercase",
+                    letterSpacing: "0",
                     justifyContent: "center",
                   }}
                 >

@@ -43,13 +43,13 @@ export default function RechercheRow({
           alignItems: "center",
           padding: "1rem 1.5rem",
           gap: "1rem",
-          borderBottom: isLast ? "none" : "1px solid rgba(255,255,255,0.05)",
+          borderBottom: isLast ? "none" : "1px solid var(--db-border)",
           transition: "background 0.15s",
           cursor: "pointer",
         }}
         onMouseEnter={(e) =>
           ((e.currentTarget as HTMLDivElement).style.background =
-            "rgba(255,255,255,0.025)")
+            "var(--db-surface-2)")
         }
         onMouseLeave={(e) =>
           ((e.currentTarget as HTMLDivElement).style.background = "transparent")
@@ -67,7 +67,7 @@ export default function RechercheRow({
             justifyContent: "center",
             fontSize: "0.78rem",
             fontWeight: 600,
-            color: "white",
+            color: "var(--db-text)",
             flexShrink: 0,
           }}
         >
@@ -81,13 +81,13 @@ export default function RechercheRow({
             style={{
               fontSize: "0.875rem",
               fontWeight: 500,
-              color: "white",
+              color: "var(--db-text)",
               marginBottom: "0.18rem",
             }}
           >
             {prenomEnfant} {nomEnfant}
           </div>
-          <div style={{ fontSize: "0.73rem", color: "rgba(255,255,255,0.58)" }}>
+          <div style={{ fontSize: "0.73rem", color: "var(--db-text-soft)" }}>
             {dateNaissance} · {lieuNaissance}
           </div>
         </div>
@@ -108,7 +108,7 @@ export default function RechercheRow({
         <div
           style={{
             fontSize: "0.75rem",
-            color: "rgba(255,255,255,0.58)",
+            color: "var(--db-text-soft)",
             flexShrink: 0,
           }}
         >
@@ -120,7 +120,7 @@ export default function RechercheRow({
           <div
             style={{
               fontSize: "0.72rem",
-              color: "rgba(255,255,255,0.58)",
+              color: "var(--db-text-soft)",
               flexShrink: 0,
             }}
           >
@@ -129,7 +129,7 @@ export default function RechercheRow({
         )}
 
         <StatusBadge statut={statut} />
-        <span style={{ color: "#f77f00", opacity: 0.6, flexShrink: 0 }}>→</span>
+        <span style={{ color: "#a85a00", opacity: 0.6, flexShrink: 0 }}>→</span>
       </div>
     </Link>
   );

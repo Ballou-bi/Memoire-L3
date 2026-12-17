@@ -68,9 +68,8 @@ export default async function OfficierStatsPage() {
           <span
             style={{
               fontSize: "0.65rem",
-              textTransform: "uppercase",
-              letterSpacing: "0.2em",
-              color: "var(--bg-card)",
+              letterSpacing: "0",
+              color: "var(--db-text)",
               opacity: 0.7,
             }}
           >
@@ -134,9 +133,8 @@ export default async function OfficierStatsPage() {
           <span
             style={{
               fontSize: "0.65rem",
-              textTransform: "uppercase",
-              letterSpacing: "0.2em",
-              color: "var(--bg-card)",
+              letterSpacing: "0",
+              color: "var(--db-text)",
               opacity: 0.7,
             }}
           >
@@ -176,7 +174,7 @@ export default async function OfficierStatsPage() {
           <section>
             <h2
               style={{
-                fontFamily: "'Fraunces', serif",
+                fontFamily: "inherit",
                 fontSize: "1.25rem",
                 fontWeight: 600,
                 marginBottom: "1rem",
@@ -203,8 +201,8 @@ export default async function OfficierStatsPage() {
                   <tr
                     style={{
                       borderBottom: "1px solid rgba(201,168,76,0.1)",
-                      background: "rgba(255,255,255,0.02)",
-                      color: "var(--bg-card)",
+                      background: "var(--db-surface-2)",
+                      color: "var(--db-text)",
                     }}
                   >
                     {["Enfant", "Citoyen", "Décision", "Date"].map((h) => (
@@ -214,9 +212,8 @@ export default async function OfficierStatsPage() {
                           padding: "0.75rem 1rem",
                           textAlign: "left",
                           fontSize: "0.62rem",
-                          textTransform: "uppercase",
-                          letterSpacing: "0.1em",
-                          color: "var(--bg-card)",
+                          letterSpacing: "0",
+                          color: "var(--db-text)",
                           opacity: 0.7,
                           fontWeight: 500,
                           whiteSpace: "nowrap",
@@ -267,8 +264,7 @@ export default async function OfficierStatsPage() {
                         <span
                           style={{
                             fontSize: "0.72rem",
-                            textTransform: "uppercase",
-                            letterSpacing: "0.08em",
+                            letterSpacing: "0",
                             padding: "0.2rem 0.65rem",
                             borderRadius: "2px",
                             background:

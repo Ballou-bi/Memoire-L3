@@ -50,8 +50,7 @@ export default async function DeclarationDetailPage({ params }: Props) {
       <div
         style={{
           fontSize: "0.62rem",
-          textTransform: "uppercase",
-          letterSpacing: "0.15em",
+          letterSpacing: "0",
           color: "var( --ci-orange)",
           opacity: 0.7,
           marginBottom: "0.3rem",
@@ -90,7 +89,7 @@ export default async function DeclarationDetailPage({ params }: Props) {
             gridTemplateColumns: "1fr 340px",
             gap: "1.5rem",
             alignItems: "start",
-            color: "white",
+            color: "var(--db-text)",
           }}
         >
           <div
@@ -112,7 +111,7 @@ export default async function DeclarationDetailPage({ params }: Props) {
                 </span>
               )}
               {declaration.statut === "REJETEE" && declaration.motifRejet && (
-                <span style={{ fontSize: "0.78rem", color: "#f87171" }}>
+                <span style={{ fontSize: "0.78rem", color: "#b42318" }}>
                   Motif : {declaration.motifRejet}
                 </span>
               )}
@@ -125,9 +124,8 @@ export default async function DeclarationDetailPage({ params }: Props) {
               <div
                 style={{
                   fontSize: "0.65rem",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.2em",
-                  color: "var(--bg-card)",
+                  letterSpacing: "0",
+                  color: "var(--db-text)",
                   opacity: 0.7,
                   marginBottom: "1.25rem",
                   paddingBottom: "0.75rem",
@@ -161,9 +159,8 @@ export default async function DeclarationDetailPage({ params }: Props) {
               <div
                 style={{
                   fontSize: "0.65rem",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.2em",
-                  color: "var(--bg-card)",
+                  letterSpacing: "0",
+                  color: "var(--db-text)",
                   opacity: 0.7,
                   marginBottom: "1.25rem",
                   paddingBottom: "0.75rem",
@@ -195,9 +192,8 @@ export default async function DeclarationDetailPage({ params }: Props) {
                 <div
                   style={{
                     fontSize: "0.65rem",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.2em",
-                    color: "var(--bg-card)",
+                    letterSpacing: "0",
+                    color: "var(--db-text)",
                     opacity: 0.7,
                     marginBottom: "1.25rem",
                     paddingBottom: "0.75rem",
@@ -261,9 +257,8 @@ export default async function DeclarationDetailPage({ params }: Props) {
                 <div
                   style={{
                     fontSize: "0.65rem",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.2em",
-                    color: "var(--bg-card)",
+                    letterSpacing: "0",
+                    color: "var(--db-text)",
                     opacity: 0.7,
                     marginBottom: "1.25rem",
                     paddingBottom: "0.75rem",

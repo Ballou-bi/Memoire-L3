@@ -51,7 +51,7 @@ export default function ActeSearch({
           height="15"
           viewBox="0 0 24 24"
           fill="none"
-          stroke="rgba(255,255,255,0.35)"
+          stroke="#66756c"
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -72,11 +72,11 @@ export default function ActeSearch({
           placeholder={placeholder}
           style={{
             width: "100%",
-            background: "rgba(255,255,255,0.04)",
-            border: "1px solid rgba(255,255,255,0.08)",
+            background: "var(--db-surface-2)",
+            border: "1px solid var(--db-border)",
             borderRadius: "10px",
             padding: "0.65rem 1rem 0.65rem 2.5rem",
-            color: "white",
+            color: "var(--db-text)",
             fontSize: "0.85rem",
             fontFamily: "inherit",
             outline: "none",
@@ -84,7 +84,7 @@ export default function ActeSearch({
           }}
           onFocus={(e) => (e.target.style.borderColor = "#f77f00")}
           onBlur={(e) =>
-            (e.target.style.borderColor = "rgba(255,255,255,0.08)")
+            (e.target.style.borderColor = "var(--db-border)")
           }
         />
       </div>
@@ -93,8 +93,8 @@ export default function ActeSearch({
         disabled={loading || !query.trim()}
         style={{
           background:
-            query.trim() && !loading ? "#f77f00" : "rgba(255,255,255,0.06)",
-          color: query.trim() && !loading ? "white" : "rgba(255,255,255,0.3)",
+            query.trim() && !loading ? "#f77f00" : "var(--db-border)",
+          color: query.trim() && !loading ? "#ffffff" : "var(--db-text-faint)",
           border: "none",
           borderRadius: "10px",
           padding: "0.65rem 1.25rem",

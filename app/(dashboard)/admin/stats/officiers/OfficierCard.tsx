@@ -42,7 +42,7 @@ export default function OfficierCard({
     >
       <div
         style={{
-          background: "rgba(255,255,255,0.02)",
+          background: "var(--db-surface-2)",
           border: "1px solid rgba(201,168,76,0.1)",
           borderRadius: "14px",
           overflow: "hidden",
@@ -53,13 +53,13 @@ export default function OfficierCard({
           (e.currentTarget as HTMLDivElement).style.borderColor =
             "rgba(247,127,0,0.3)";
           (e.currentTarget as HTMLDivElement).style.background =
-            "rgba(255,255,255,0.035)";
+            "var(--db-surface-2)";
         }}
         onMouseLeave={(e) => {
           (e.currentTarget as HTMLDivElement).style.borderColor =
             "rgba(201,168,76,0.1)";
           (e.currentTarget as HTMLDivElement).style.background =
-            "rgba(255,255,255,0.02)";
+            "var(--db-surface-2)";
         }}
       >
         {/* Bande couleur selon rang */}
@@ -117,7 +117,7 @@ export default function OfficierCard({
                   style={{
                     fontWeight: 700,
                     fontSize: "0.95rem",
-                    color: "white",
+                    color: "var(--db-text)",
                   }}
                 >
                   {prenom} {nom}
@@ -125,7 +125,7 @@ export default function OfficierCard({
                 <div
                   style={{
                     fontSize: "0.72rem",
-                    color: "rgba(255,255,255,0.58)",
+                    color: "var(--db-text-soft)",
                     marginTop: "0.1rem",
                   }}
                 >
@@ -140,8 +140,7 @@ export default function OfficierCard({
               <span
                 style={{
                   fontSize: "0.65rem",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.1em",
+                  letterSpacing: "0",
                   padding: "0.25rem 0.75rem",
                   borderRadius: "20px",
                   background:
@@ -149,14 +148,14 @@ export default function OfficierCard({
                       ? "rgba(247,127,0,0.15)"
                       : index === 1
                         ? "rgba(0,154,68,0.12)"
-                        : "rgba(255,255,255,0.05)",
+                        : "var(--db-border)",
                   color:
                     index === 0
                       ? "#f77f00"
                       : index === 1
                         ? "#009a44"
-                        : "rgba(255,255,255,0.4)",
-                  border: `1px solid ${index === 0 ? "rgba(247,127,0,0.3)" : index === 1 ? "rgba(0,154,68,0.25)" : "rgba(255,255,255,0.08)"}`,
+                        : "var(--db-text-faint)",
+                  border: `1px solid ${index === 0 ? "rgba(247,127,0,0.3)" : index === 1 ? "rgba(0,154,68,0.25)" : "var(--db-border)"}`,
                   fontWeight: 600,
                   flexShrink: 0,
                 }}
@@ -164,7 +163,7 @@ export default function OfficierCard({
                 #{index + 1}
               </span>
               <span
-                style={{ fontSize: "0.75rem", color: "#f77f00", opacity: 0.6 }}
+                style={{ fontSize: "0.75rem", color: "#a85a00", opacity: 0.6 }}
               >
                 →
               </span>
@@ -183,8 +182,8 @@ export default function OfficierCard({
           >
             <div
               style={{
-                background: "rgba(255,255,255,0.03)",
-                border: "1px solid rgba(255,255,255,0.07)",
+                background: "#ffffff",
+                border: "1px solid var(--db-border)",
                 borderRadius: "10px",
                 padding: "0.875rem",
                 textAlign: "center",
@@ -194,8 +193,8 @@ export default function OfficierCard({
                 style={{
                   fontSize: "1.6rem",
                   fontWeight: 700,
-                  fontFamily: "'Fraunces', serif",
-                  color: "white",
+                  fontFamily: "inherit",
+                  color: "var(--db-text)",
                   lineHeight: 1,
                   marginBottom: "0.35rem",
                 }}
@@ -205,9 +204,8 @@ export default function OfficierCard({
               <div
                 style={{
                   fontSize: "0.6rem",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.1em",
-                  color: "rgba(255,255,255,0.58)",
+                  letterSpacing: "0",
+                  color: "var(--db-text-soft)",
                 }}
               >
                 Total traités
@@ -227,8 +225,8 @@ export default function OfficierCard({
                 style={{
                   fontSize: "1.6rem",
                   fontWeight: 700,
-                  fontFamily: "'Fraunces', serif",
-                  color: "#4ade80",
+                  fontFamily: "inherit",
+                  color: "#0b6b36",
                   lineHeight: 1,
                   marginBottom: "0.35rem",
                 }}
@@ -238,8 +236,7 @@ export default function OfficierCard({
               <div
                 style={{
                   fontSize: "0.6rem",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.1em",
+                  letterSpacing: "0",
                   color: "rgba(74,222,128,0.5)",
                 }}
               >
@@ -260,8 +257,8 @@ export default function OfficierCard({
                 style={{
                   fontSize: "1.6rem",
                   fontWeight: 700,
-                  fontFamily: "'Fraunces', serif",
-                  color: "#f87171",
+                  fontFamily: "inherit",
+                  color: "#b42318",
                   lineHeight: 1,
                   marginBottom: "0.35rem",
                 }}
@@ -271,8 +268,7 @@ export default function OfficierCard({
               <div
                 style={{
                   fontSize: "0.6rem",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.1em",
+                  letterSpacing: "0",
                   color: "rgba(248,113,113,0.5)",
                 }}
               >
@@ -293,8 +289,8 @@ export default function OfficierCard({
                 style={{
                   fontSize: "1.6rem",
                   fontWeight: 700,
-                  fontFamily: "'Fraunces', serif",
-                  color: "#f77f00",
+                  fontFamily: "inherit",
+                  color: "#a85a00",
                   lineHeight: 1,
                   marginBottom: "0.35rem",
                 }}
@@ -304,8 +300,7 @@ export default function OfficierCard({
               <div
                 style={{
                   fontSize: "0.6rem",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.1em",
+                  letterSpacing: "0",
                   color: "rgba(247,127,0,0.5)",
                 }}
               >
@@ -321,10 +316,9 @@ export default function OfficierCard({
                 display: "flex",
                 justifyContent: "space-between",
                 fontSize: "0.65rem",
-                color: "rgba(255,255,255,0.58)",
+                color: "var(--db-text-soft)",
                 marginBottom: "0.4rem",
-                textTransform: "uppercase",
-                letterSpacing: "0.08em",
+                letterSpacing: "0",
               }}
             >
               <span>Taux de validation</span>
@@ -333,7 +327,7 @@ export default function OfficierCard({
             <div
               style={{
                 height: "6px",
-                background: "rgba(255,255,255,0.06)",
+                background: "var(--db-surface-2)",
                 borderRadius: "100px",
                 overflow: "hidden",
               }}
@@ -357,7 +351,7 @@ export default function OfficierCard({
               style={{
                 marginTop: "0.875rem",
                 fontSize: "0.7rem",
-                color: "rgba(255,255,255,0.58)",
+                color: "var(--db-text-soft)",
               }}
             >
               Dernière action : {fmt(derniereAction.updatedAt)}

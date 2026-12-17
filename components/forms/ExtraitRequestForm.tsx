@@ -90,7 +90,7 @@ export default function ExtraitRequestForm({
         <p
           style={{
             fontSize: "0.78rem",
-            color: "rgba(255,255,255,0.4)",
+            color: "var(--db-text-faint)",
             marginBottom: "1.25rem",
             lineHeight: 1.6,
           }}
@@ -106,8 +106,8 @@ export default function ExtraitRequestForm({
             }
             style={{
               width: "100%",
-              background: "#f77f00",
-              color: "white",
+              background: "var(--db-green)",
+              color: "#ffffff",
               border: "none",
               borderRadius: "8px",
               padding: "0.65rem",
@@ -123,8 +123,8 @@ export default function ExtraitRequestForm({
             style={{
               width: "100%",
               background: "transparent",
-              color: "rgba(255,255,255,0.55)",
-              border: "1px solid rgba(255,255,255,0.12)",
+              color: "var(--db-text-soft)",
+              border: "1px solid var(--db-border)",
               borderRadius: "8px",
               padding: "0.65rem",
               fontSize: "0.8rem",
@@ -163,7 +163,7 @@ export default function ExtraitRequestForm({
           borderRadius: "8px",
           padding: "0.75rem 1rem",
           fontSize: "0.78rem",
-          color: "rgba(255,255,255,0.5)",
+          color: "var(--db-text-soft)",
           lineHeight: 1.6,
         }}
       >
@@ -184,7 +184,7 @@ export default function ExtraitRequestForm({
             borderRadius: "8px",
             padding: "0.75rem 1rem",
             fontSize: "0.8rem",
-            color: "#f87171",
+            color: "#b42318",
           }}
         >
           {error}
@@ -198,7 +198,7 @@ export default function ExtraitRequestForm({
         style={{
           width: "100%",
           background: loading ? "rgba(247,127,0,0.5)" : "#f77f00",
-          color: "white",
+          color: "var(--db-text)",
           border: "none",
           borderRadius: "8px",
           padding: "0.75rem",
@@ -217,7 +217,7 @@ export default function ExtraitRequestForm({
             style={{
               width: "14px",
               height: "14px",
-              border: "2px solid rgba(255,255,255,0.3)",
+              border: "2px solid var(--db-border)",
               borderTopColor: "white",
               borderRadius: "50%",
               animation: "spin 0.7s linear infinite",

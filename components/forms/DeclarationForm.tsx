@@ -127,8 +127,7 @@ export default function DeclarationForm() {
       <span
         style={{
           fontSize: "0.65rem",
-          textTransform: "uppercase",
-          letterSpacing: "0.2em",
+          letterSpacing: "0",
           color: "var(--ci-orange)",
           opacity: 0.8,
         }}
@@ -296,7 +295,7 @@ export default function DeclarationForm() {
             borderRadius: "4px",
             padding: "0.875rem 1rem",
             fontSize: "0.82rem",
-            color: "#f87171",
+            color: "#b42318",
           }}
         >
           {apiError}

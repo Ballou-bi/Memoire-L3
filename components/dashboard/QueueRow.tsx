@@ -33,13 +33,13 @@ export default function QueueRow({
         gridTemplateColumns: "2fr 1.2fr 1.2fr 1.5fr 1fr 100px",
         padding: "1rem 1.5rem",
         alignItems: "center",
-        borderBottom: isLast ? "none" : "1px solid rgba(255,255,255,0.04)",
+        borderBottom: isLast ? "none" : "1px solid var(--db-border)",
         transition: "background 0.15s",
       }}
       className="queue-row"
       onMouseEnter={(e) =>
         ((e.currentTarget as HTMLDivElement).style.background =
-          "rgba(255,255,255,0.025)")
+          "var(--db-surface-2)")
       }
       onMouseLeave={(e) =>
         ((e.currentTarget as HTMLDivElement).style.background = "transparent")
@@ -58,26 +58,26 @@ export default function QueueRow({
             justifyContent: "center",
             fontSize: "0.78rem",
             fontWeight: 600,
-            color: "white",
+            color: "var(--db-text)",
             flexShrink: 0,
-            border: "1.5px solid rgba(255,255,255,0.08)",
+            border: "1.5px solid var(--db-border)",
           }}
         >
           {prenomEnfant[0]}
           {nomEnfant[0]}
         </div>
-        <div style={{ fontSize: "0.875rem", fontWeight: 500, color: "white" }}>
+        <div style={{ fontSize: "0.875rem", fontWeight: 500, color: "var(--db-text)" }}>
           {prenomEnfant} {nomEnfant}
         </div>
       </div>
 
       {/* Date naissance */}
-      <div style={{ fontSize: "0.82rem", color: "rgba(255,255,255,0.58)" }}>
+      <div style={{ fontSize: "0.82rem", color: "var(--db-text-soft)" }}>
         {dateNaissance}
       </div>
 
       {/* Lieu */}
-      <div style={{ fontSize: "0.82rem", color: "rgba(255,255,255,0.58)" }}>
+      <div style={{ fontSize: "0.82rem", color: "var(--db-text-soft)" }}>
         {lieuNaissance}
       </div>
 
@@ -94,20 +94,20 @@ export default function QueueRow({
             justifyContent: "center",
             fontSize: "0.65rem",
             fontWeight: 600,
-            color: "white",
+            color: "var(--db-text)",
             flexShrink: 0,
           }}
         >
           {citoyenPrenom[0]}
           {citoyenNom[0]}
         </div>
-        <span style={{ fontSize: "0.8rem", color: "rgba(255,255,255,0.5)" }}>
+        <span style={{ fontSize: "0.8rem", color: "var(--db-text-soft)" }}>
           {citoyenPrenom} {citoyenNom}
         </span>
       </div>
 
       {/* Date soumission */}
-      <div style={{ fontSize: "0.75rem", color: "rgba(255,255,255,0.58)" }}>
+      <div style={{ fontSize: "0.75rem", color: "var(--db-text-soft)" }}>
         {createdAt}
       </div>
 

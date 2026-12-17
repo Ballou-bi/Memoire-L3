@@ -49,7 +49,7 @@ function StatBox({
         style={{
           fontSize: "1.6rem",
           fontWeight: 700,
-          fontFamily: "'Fraunces', serif",
+          fontFamily: "inherit",
           color,
           lineHeight: 1,
           marginBottom: "0.35rem",
@@ -60,9 +60,8 @@ function StatBox({
       <div
         style={{
           fontSize: "0.6rem",
-          textTransform: "uppercase",
-          letterSpacing: "0.1em",
-          color: "rgba(255,255,255,0.58)",
+          letterSpacing: "0",
+          color: "var(--db-text-soft)",
         }}
       >
         {label}
@@ -118,7 +117,7 @@ function DeclarationTable({
                 style={{
                   fontWeight: 600,
                   fontSize: "0.88rem",
-                  color: "white",
+                  color: "var(--db-text)",
                   marginBottom: "0.2rem",
                 }}
               >
@@ -127,7 +126,7 @@ function DeclarationTable({
               <div
                 style={{
                   fontSize: "0.72rem",
-                  color: "rgba(255,255,255,0.58)",
+                  color: "var(--db-text-soft)",
                   marginBottom: showMotif && d.motifRejet ? "0.4rem" : 0,
                 }}
               >
@@ -138,7 +137,7 @@ function DeclarationTable({
                 <div
                   style={{
                     fontSize: "0.72rem",
-                    color: "#f87171",
+                    color: "#b42318",
                     background: "rgba(239,68,68,0.06)",
                     border: "1px solid rgba(239,68,68,0.15)",
                     borderRadius: "6px",
@@ -172,7 +171,7 @@ function DeclarationTable({
                 href={`/admin/declarations/${d.id}`}
                 style={{
                   fontSize: "0.68rem",
-                  color: "#f77f00",
+                  color: "#a85a00",
                   textDecoration: "none",
                   opacity: 0.7,
                 }}
@@ -261,8 +260,8 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
             label="Total traités"
             value={total}
             color="white"
-            bg="rgba(255,255,255,0.03)"
-            border="rgba(255,255,255,0.07)"
+            bg="#ffffff"
+            border="var(--db-border)"
           />
           <StatBox
             label="Validées"
@@ -294,10 +293,9 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
               display: "flex",
               justifyContent: "space-between",
               fontSize: "0.65rem",
-              color: "rgba(255,255,255,0.58)",
+              color: "var(--db-text-soft)",
               marginBottom: "0.4rem",
-              textTransform: "uppercase",
-              letterSpacing: "0.08em",
+              letterSpacing: "0",
             }}
           >
             <span>Taux de validation</span>
@@ -306,7 +304,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
           <div
             style={{
               height: "6px",
-              background: "rgba(255,255,255,0.06)",
+              background: "var(--db-surface-2)",
               borderRadius: "100px",
               overflow: "hidden",
             }}
@@ -345,10 +343,10 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
               />
               <h2
                 style={{
-                  fontFamily: "'Fraunces', serif",
+                  fontFamily: "inherit",
                   fontSize: "1.1rem",
                   fontWeight: 600,
-                  color: "#4ade80",
+                  color: "#0b6b36",
                   margin: 0,
                 }}
               >
@@ -378,10 +376,10 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
               />
               <h2
                 style={{
-                  fontFamily: "'Fraunces', serif",
+                  fontFamily: "inherit",
                   fontSize: "1.1rem",
                   fontWeight: 600,
-                  color: "#f87171",
+                  color: "#b42318",
                   margin: 0,
                 }}
               >
@@ -412,10 +410,10 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
                 />
                 <h2
                   style={{
-                    fontFamily: "'Fraunces', serif",
+                    fontFamily: "inherit",
                     fontSize: "1.1rem",
                     fontWeight: 600,
-                    color: "#f77f00",
+                    color: "#a85a00",
                     margin: 0,
                   }}
                 >

@@ -32,7 +32,7 @@ export default function DeclarationCard({
     >
       <div
         style={{
-          background: "rgba(255,255,255,0.02)",
+          background: "var(--db-surface-2)",
           border: "1px solid rgba(201,168,76,0.1)",
           borderRadius: "4px",
           padding: "1.25rem 1.5rem",
@@ -89,9 +89,8 @@ export default function DeclarationCard({
             <div
               style={{
                 fontSize: "0.65rem",
-                textTransform: "uppercase",
-                letterSpacing: "0.1em",
-                color: "var(--gold)",
+                letterSpacing: "0",
+                color: "var(--db-gold)",
                 opacity: 0.6,
                 marginBottom: "0.2rem",
               }}
@@ -109,8 +108,7 @@ export default function DeclarationCard({
           <div
             style={{
               fontSize: "0.65rem",
-              textTransform: "uppercase",
-              letterSpacing: "0.1em",
+              letterSpacing: "0",
               opacity: 0.45,
               marginBottom: "0.2rem",
             }}
@@ -121,7 +119,7 @@ export default function DeclarationCard({
             style={{
               fontSize: "0.9rem",
               fontWeight: 500,
-              color: "var(--bg-card)",
+              color: "var(--db-text)",
             }}
           >
             {nbExtraits}
@@ -132,7 +130,7 @@ export default function DeclarationCard({
 
         <span
           style={{
-            color: "var(--bg-card)",
+            color: "var(--db-text)",
             opacity: 0.6,
             fontSize: "0.9rem",
             flexShrink: 0,

@@ -37,7 +37,7 @@ export default async function NewDeclarationPage() {
             fontSize: "0.82rem",
             lineHeight: 1.7,
             opacity: 0.85,
-            color: "white",
+            color: "var(--db-text)",
           }}
         >
           <strong

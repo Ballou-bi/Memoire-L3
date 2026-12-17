@@ -101,7 +101,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
 
   const avatarColor = (nom: string) => {
     const colors = [
-      { bg: "rgba(247,127,0,0.2)", text: "#f77f00" },
+      { bg: "rgba(247,127,0,0.2)", text: "#a85a00" },
       { bg: "rgba(0,154,68,0.2)", text: "#009a44" },
       { bg: "rgba(179,223,197,0.2)", text: "#b3dfc5" },
       { bg: "rgba(247,127,0,0.15)", text: "#fddcb5" },
@@ -142,20 +142,19 @@ export default async function AdminUsersPage({ searchParams }: Props) {
               href={`/admin/users${r ? `?role=${r}` : ""}`}
               style={{
                 padding: "0.4rem 1rem",
-                borderRadius: "2px",
-                fontSize: "0.75rem",
-                textTransform: "uppercase",
-                letterSpacing: "0.08em",
+                                fontSize: "0.75rem",
+                letterSpacing: "0",
                 textDecoration: "none",
                 background:
                   filterRole === r || (!filterRole && r === "")
-                    ? "var(--bg-card)"
-                    : "var(--ci-green)",
+                    ? "var(--db-green)"
+                    : "var(--db-surface)",
                 color:
                   filterRole === r || (!filterRole && r === "")
-                    ? "var(--navy)"
-                    : "var(--cream)",
-                border: "1px solid rgba(201,168,76,0.2)",
+                    ? "#ffffff"
+                    : "var(--db-text-soft)",
+                border: "1px solid var(--db-border-strong)",
+                borderRadius: "8px",
                 fontWeight: 500,
               }}
             >
@@ -193,7 +192,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
               <tr
                 style={{
                   borderBottom: "1px solid rgba(201,168,76,0.1)",
-                  background: "rgba(255,255,255,0.02)",
+                  background: "var(--db-surface-2)",
                 }}
               >
                 {[
@@ -210,9 +209,8 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                       padding: "0.75rem 1rem",
                       textAlign: "left",
                       fontSize: "0.62rem",
-                      textTransform: "uppercase",
-                      letterSpacing: "0.1em",
-                      color: "var(--bg-card)",
+                      letterSpacing: "0",
+                      color: "var(--db-text)",
                       opacity: 0.7,
                       fontWeight: 500,
                       whiteSpace: "nowrap",
@@ -245,7 +243,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                       whiteSpace: "nowrap",
                       overflow: "hidden",
                       textOverflow: "ellipsis",
-                      color: "var(--bg-card)",
+                      color: "var(--db-text)",
                     }}
                   >
                     {u.prenom} {u.nom}
@@ -277,8 +275,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     <span
                       style={{
                         fontSize: "0.68rem",
-                        textTransform: "uppercase",
-                        letterSpacing: "0.08em",
+                        letterSpacing: "0",
                         padding: "0.2rem 0.65rem",
                         borderRadius: "2px",
                         background: roleBg(u.role),
@@ -340,7 +337,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
               <div
                 key={u.id}
                 style={{
-                  background: "rgba(255,255,255,0.02)",
+                  background: "var(--db-surface-2)",
                   border: `1px solid ${roleBorder(u.role)}`,
                   borderRadius: "14px",
                   overflow: "visible",
@@ -401,7 +398,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                           style={{
                             fontWeight: 700,
                             fontSize: "0.92rem",
-                            color: "white",
+                            color: "var(--db-text)",
                           }}
                         >
                           {u.prenom} {u.nom}
@@ -410,7 +407,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                           <span
                             style={{
                               fontSize: "0.62rem",
-                              color: "rgba(255,255,255,0.58)",
+                              color: "var(--db-text-soft)",
                             }}
                           >
                             (moi)
@@ -420,7 +417,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                       <div
                         style={{
                           fontSize: "0.75rem",
-                          color: "rgba(255,255,255,0.58)",
+                          color: "var(--db-text-soft)",
                           overflow: "hidden",
                           textOverflow: "ellipsis",
                           whiteSpace: "nowrap",
@@ -434,8 +431,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     <span
                       style={{
                         fontSize: "0.65rem",
-                        textTransform: "uppercase",
-                        letterSpacing: "0.1em",
+                        letterSpacing: "0",
                         padding: "0.25rem 0.7rem",
                         borderRadius: "20px",
                         background: roleBg(u.role),
@@ -474,7 +470,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                         style={{
                           fontSize: "1.1rem",
                           fontWeight: 700,
-                          color: "#f77f00",
+                          color: "#a85a00",
                         }}
                       >
                         {u._count.declarations}
@@ -482,9 +478,8 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                       <span
                         style={{
                           fontSize: "0.62rem",
-                          color: "rgba(255,255,255,0.58)",
-                          textTransform: "uppercase",
-                          letterSpacing: "0.08em",
+                          color: "var(--db-text-soft)",
+                          letterSpacing: "0",
                         }}
                       >
                         déclaration{u._count.declarations > 1 ? "s" : ""}
@@ -506,9 +501,8 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                       <span
                         style={{
                           fontSize: "0.62rem",
-                          color: "rgba(255,255,255,0.58)",
-                          textTransform: "uppercase",
-                          letterSpacing: "0.08em",
+                          color: "var(--db-text-soft)",
+                          letterSpacing: "0",
                         }}
                       >
                         Inscrit le
@@ -529,16 +523,15 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                   {u.id !== user.id && (
                     <div
                       style={{
-                        borderTop: "1px solid rgba(255,255,255,0.06)",
+                        borderTop: "1px solid var(--db-border)",
                         paddingTop: "0.75rem",
                       }}
                     >
                       <div
                         style={{
                           fontSize: "0.62rem",
-                          textTransform: "uppercase",
-                          letterSpacing: "0.1em",
-                          color: "rgba(255,255,255,0.58)",
+                          letterSpacing: "0",
+                          color: "var(--db-text-soft)",
                           marginBottom: "0.5rem",
                         }}
                       >
@@ -580,8 +573,8 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                   borderRadius: "2px",
                   fontSize: "0.8rem",
                   textDecoration: "none",
-                  background: "rgba(255,255,255,0.04)",
-                  color: "var(--cream)",
+                  background: "var(--db-surface-2)",
+                  color: "var(--db-text)",
                   border: "1px solid rgba(201,168,76,0.2)",
                 }}
               >
@@ -600,7 +593,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     alignItems: "center",
                     justifyContent: "center",
                     fontSize: "0.8rem",
-                    color: "rgba(255,255,255,0.58)",
+                    color: "var(--db-text-soft)",
                   }}
                 >
                   …
@@ -619,8 +612,8 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     fontSize: "0.8rem",
                     textDecoration: "none",
                     background:
-                      p === page ? "#f77f00" : "rgba(255,255,255,0.04)",
-                    color: p === page ? "#ffffff" : "var(--cream)",
+                      p === page ? "var(--db-green)" : "var(--db-surface)",
+                    color: p === page ? "#ffffff" : "var(--db-text-soft)",
                     border:
                       p === page
                         ? "1px solid #f77f00"
@@ -644,8 +637,8 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                   borderRadius: "2px",
                   fontSize: "0.8rem",
                   textDecoration: "none",
-                  background: "rgba(255,255,255,0.04)",
-                  color: "var(--cream)",
+                  background: "var(--db-surface-2)",
+                  color: "var(--db-text)",
                   border: "1px solid rgba(201,168,76,0.2)",
                 }}
               >
@@ -656,7 +649,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
             <span
               style={{
                 fontSize: "0.72rem",
-                color: "rgba(255,255,255,0.58)",
+                color: "var(--db-text-soft)",
                 marginLeft: "0.5rem",
               }}
             >

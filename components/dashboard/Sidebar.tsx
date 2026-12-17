@@ -103,6 +103,16 @@ function NavContent({
 
   return (
     <>
+      {/* Bande aux couleurs du drapeau */}
+      <div
+        aria-hidden="true"
+        style={{
+          height: "4px",
+          flexShrink: 0,
+          background:
+            "linear-gradient(90deg,#f77f00 0 33.33%,#ffffff 33.33% 66.66%,#009a44 66.66% 100%)",
+        }}
+      />
       {/* Logo */}
       <div
         style={{
@@ -128,8 +138,7 @@ function NavContent({
             </div>
             <span
               style={{
-                fontFamily: "'Fraunces', serif",
-                fontSize: "1.3rem",
+                fontSize: "1.25rem",
                 fontWeight: 700,
                 color: "#FFFFFF",
                 letterSpacing: "-0.02em",
@@ -143,8 +152,7 @@ function NavContent({
           style={{
             marginTop: "0.35rem",
             fontSize: "0.65rem",
-            textTransform: "uppercase",
-            letterSpacing: "0.12em",
+            
             color: "rgba(255,255,255,0.58)",
             fontWeight: 500,
           }}
@@ -158,8 +166,7 @@ function NavContent({
         <span
           style={{
             fontSize: "0.6rem",
-            textTransform: "uppercase",
-            letterSpacing: "0.15em",
+            
             color: "rgba(255,255,255,0.58)",
             fontWeight: 600,
           }}
@@ -195,12 +202,12 @@ function NavContent({
                   gap: "0.75rem",
                   padding: "0.7rem 0.875rem",
                   minHeight: "44px",
-                  borderRadius: "10px",
+                  borderRadius: "8px",
                   textDecoration: "none",
                   fontSize: "0.85rem",
                   fontWeight: isActive ? 600 : 400,
-                  color: isActive ? "#FFFFFF" : "rgba(255,255,255,0.55)",
-                  background: isActive ? "rgba(247,127,0,0.18)" : "transparent",
+                  color: isActive ? "#FFFFFF" : "rgba(255,255,255,0.78)",
+                  background: isActive ? "rgba(255,255,255,0.12)" : "transparent",
                   borderLeft: isActive
                     ? "3px solid #F77F00"
                     : "3px solid transparent",
@@ -209,9 +216,9 @@ function NavContent({
               >
                 <span
                   style={{
-                    opacity: isActive ? 1 : 0.6,
+                    opacity: isActive ? 1 : 0.85,
                     flexShrink: 0,
-                    color: isActive ? "#F77F00" : "inherit",
+                    color: isActive ? "#ffb25e" : "inherit",
                   }}
                 >
                   {item.icon}
@@ -251,8 +258,7 @@ function NavContent({
             style={{
               fontSize: "0.65rem",
               color: "rgba(255,255,255,0.58)",
-              textTransform: "uppercase",
-              letterSpacing: "0.08em",
+              
               marginTop: "1px",
             }}
           >
@@ -359,7 +365,6 @@ export default function Sidebar({
           </div>
           <span
             style={{
-              fontFamily: "'Fraunces', serif",
               fontSize: "1.1rem",
               fontWeight: 700,
               color: "#fff",

@@ -121,21 +121,20 @@ export default async function OfficierDeclarationsPage({
               href={`${baseUrl}/declaration${f.value ? `?statut=${f.value}` : ""}`}
               style={{
                 padding: "0.4rem 1rem",
-                borderRadius: "2px",
-                fontSize: "0.75rem",
-                textTransform: "uppercase",
-                letterSpacing: "0.08em",
+                                fontSize: "0.75rem",
+                letterSpacing: "0",
                 textDecoration: "none",
                 fontWeight: 500,
                 background:
                   filterStatut === f.value || (!filterStatut && f.value === "")
-                    ? "var(--bg-card)"
-                    : "rgba(255,255,255,0.04)",
+                    ? "var(--db-green)"
+                    : "var(--db-surface)",
                 color:
                   filterStatut === f.value || (!filterStatut && f.value === "")
-                    ? "var(--navy)"
-                    : "var(--cream)",
-                border: "1px solid rgba(201,168,76,0.2)",
+                    ? "#ffffff"
+                    : "var(--db-text-soft)",
+                border: "1px solid var(--db-border-strong)",
+                borderRadius: "8px",
               }}
             >
               {f.label}
@@ -179,7 +178,7 @@ export default async function OfficierDeclarationsPage({
                   <tr
                     style={{
                       borderBottom: "1px solid rgba(201,168,76,0.1)",
-                      background: "rgba(255,255,255,0.02)",
+                      background: "var(--db-surface-2)",
                     }}
                   >
                     {[
@@ -197,9 +196,8 @@ export default async function OfficierDeclarationsPage({
                           padding: "0.75rem 1rem",
                           textAlign: h === "Action" ? "center" : "left",
                           fontSize: "0.62rem",
-                          textTransform: "uppercase",
-                          letterSpacing: "0.1em",
-                          color: "var(--bg-card)",
+                          letterSpacing: "0",
+                          color: "var(--db-text)",
                           opacity: 0.7,
                           fontWeight: 500,
                           whiteSpace: "nowrap",
@@ -231,7 +229,7 @@ export default async function OfficierDeclarationsPage({
                           whiteSpace: "nowrap",
                           overflow: "hidden",
                           textOverflow: "ellipsis",
-                          color: "var(--bg-card)",
+                          color: "var(--db-text)",
                         }}
                       >
                         {d.prenomEnfant} {d.nomEnfant}
@@ -256,7 +254,7 @@ export default async function OfficierDeclarationsPage({
                           whiteSpace: "nowrap",
                           overflow: "hidden",
                           textOverflow: "ellipsis",
-                          color: "var(--bg-card)",
+                          color: "var(--db-text)",
                         }}
                       >
                         {d.lieuNaissance}
@@ -303,14 +301,13 @@ export default async function OfficierDeclarationsPage({
                               display: "inline-block",
                               background: "rgba(247,127,0,0.1)",
                               border: "1px solid rgba(247,127,0,0.3)",
-                              color: "#f77f00",
+                              color: "#a85a00",
                               padding: "0.3rem 0.75rem",
                               borderRadius: "2px",
                               textDecoration: "none",
                               fontSize: "0.72rem",
                               fontWeight: 500,
-                              letterSpacing: "0.08em",
-                              textTransform: "uppercase",
+                              letterSpacing: "0",
                               whiteSpace: "nowrap",
                             }}
                           >
@@ -321,7 +318,7 @@ export default async function OfficierDeclarationsPage({
                             href={declarationUrl(d.id)}
                             style={{
                               fontSize: "0.75rem",
-                              color: "#f77f00",
+                              color: "#a85a00",
                               textDecoration: "none",
                               opacity: 0.5,
                               whiteSpace: "nowrap",
@@ -347,7 +344,7 @@ export default async function OfficierDeclarationsPage({
                 >
                   <div
                     style={{
-                      background: "rgba(255,255,255,0.02)",
+                      background: "var(--db-surface-2)",
                       border: "1px solid rgba(201,168,76,0.12)",
                       borderRadius: "12px",
                       padding: "1rem 1.25rem",
@@ -368,7 +365,7 @@ export default async function OfficierDeclarationsPage({
                         style={{
                           fontWeight: 600,
                           fontSize: "0.92rem",
-                          color: "white",
+                          color: "var(--db-text)",
                         }}
                       >
                         {d.prenomEnfant} {d.nomEnfant}
@@ -381,7 +378,7 @@ export default async function OfficierDeclarationsPage({
                         display: "flex",
                         gap: "1rem",
                         fontSize: "0.78rem",
-                        color: "rgba(255,255,255,0.58)",
+                        color: "var(--db-text-soft)",
                         flexWrap: "wrap",
                       }}
                     >
@@ -392,7 +389,7 @@ export default async function OfficierDeclarationsPage({
                     <div
                       style={{
                         fontSize: "0.78rem",
-                        color: "rgba(255,255,255,0.58)",
+                        color: "var(--db-text-soft)",
                       }}
                     >
                       👤 {d.citoyen.prenom} {d.citoyen.nom}
@@ -421,7 +418,7 @@ export default async function OfficierDeclarationsPage({
                           style={{
                             background: "rgba(247,127,0,0.12)",
                             border: "1px solid rgba(247,127,0,0.35)",
-                            color: "#f77f00",
+                            color: "#a85a00",
                             padding: "0.3rem 0.875rem",
                             borderRadius: "6px",
                             fontSize: "0.72rem",
@@ -434,7 +431,7 @@ export default async function OfficierDeclarationsPage({
                         <span
                           style={{
                             fontSize: "0.72rem",
-                            color: "#f77f00",
+                            color: "#a85a00",
                             opacity: 0.5,
                           }}
                         >
@@ -470,8 +467,8 @@ export default async function OfficierDeclarationsPage({
                       borderRadius: "2px",
                       fontSize: "0.8rem",
                       textDecoration: "none",
-                      background: "rgba(255,255,255,0.04)",
-                      color: "var(--cream)",
+                      background: "var(--db-surface-2)",
+                      color: "var(--db-text)",
                       border: "1px solid rgba(201,168,76,0.2)",
                     }}
                   >
@@ -490,7 +487,7 @@ export default async function OfficierDeclarationsPage({
                         alignItems: "center",
                         justifyContent: "center",
                         fontSize: "0.8rem",
-                        color: "rgba(255,255,255,0.58)",
+                        color: "var(--db-text-soft)",
                       }}
                     >
                       …
@@ -509,8 +506,8 @@ export default async function OfficierDeclarationsPage({
                         fontSize: "0.8rem",
                         textDecoration: "none",
                         background:
-                          p === page ? "#f77f00" : "rgba(255,255,255,0.04)",
-                        color: p === page ? "#ffffff" : "var(--cream)",
+                          p === page ? "var(--db-green)" : "var(--db-surface)",
+                        color: p === page ? "#ffffff" : "var(--db-text-soft)",
                         border:
                           p === page
                             ? "1px solid #f77f00"
@@ -534,8 +531,8 @@ export default async function OfficierDeclarationsPage({
                       borderRadius: "2px",
                       fontSize: "0.8rem",
                       textDecoration: "none",
-                      background: "rgba(255,255,255,0.04)",
-                      color: "var(--cream)",
+                      background: "var(--db-surface-2)",
+                      color: "var(--db-text)",
                       border: "1px solid rgba(201,168,76,0.2)",
                     }}
                   >
@@ -546,7 +543,7 @@ export default async function OfficierDeclarationsPage({
                 <span
                   style={{
                     fontSize: "0.72rem",
-                    color: "rgba(255,255,255,0.58)",
+                    color: "var(--db-text-soft)",
                     marginLeft: "0.5rem",
                   }}
                 >

@@ -42,8 +42,8 @@ export default function DeclarationCard({
     >
       <div
         style={{
-          background: "rgba(255,255,255,0.03)",
-          border: "1px solid rgba(255,255,255,0.08)",
+          background: "#ffffff",
+          border: "1px solid var(--db-border)",
           borderRadius: "14px",
           padding: "1.25rem 1.5rem",
           display: "flex",
@@ -56,13 +56,13 @@ export default function DeclarationCard({
           (e.currentTarget as HTMLDivElement).style.borderColor =
             "rgba(247,127,0,0.35)";
           (e.currentTarget as HTMLDivElement).style.background =
-            "rgba(255,255,255,0.05)";
+            "var(--db-border)";
         }}
         onMouseLeave={(e) => {
           (e.currentTarget as HTMLDivElement).style.borderColor =
-            "rgba(255,255,255,0.08)";
+            "var(--db-border)";
           (e.currentTarget as HTMLDivElement).style.background =
-            "rgba(255,255,255,0.03)";
+            "#ffffff";
         }}
       >
         {/* Icône statut */}
@@ -91,13 +91,13 @@ export default function DeclarationCard({
             style={{
               fontWeight: 500,
               fontSize: "0.95rem",
-              color: "white",
+              color: "var(--db-text)",
               marginBottom: "0.25rem",
             }}
           >
             {prenomEnfant} {nomEnfant}
           </div>
-          <div style={{ fontSize: "0.78rem", color: "rgba(255,255,255,0.58)" }}>
+          <div style={{ fontSize: "0.78rem", color: "var(--db-text-soft)" }}>
             Né(e) le {dateNaissance} à {lieuNaissance}
           </div>
         </div>
@@ -108,9 +108,8 @@ export default function DeclarationCard({
             <div
               style={{
                 fontSize: "0.62rem",
-                textTransform: "uppercase",
-                letterSpacing: "0.1em",
-                color: "#f77f00",
+                letterSpacing: "0",
+                color: "#a85a00",
                 opacity: 0.7,
                 marginBottom: "0.2rem",
               }}
@@ -118,7 +117,7 @@ export default function DeclarationCard({
               N° Acte
             </div>
             <div
-              style={{ fontSize: "0.78rem", fontWeight: 500, color: "white" }}
+              style={{ fontSize: "0.78rem", fontWeight: 500, color: "var(--db-text)" }}
             >
               {acteNumero}
             </div>
@@ -130,9 +129,8 @@ export default function DeclarationCard({
           <div
             style={{
               fontSize: "0.62rem",
-              textTransform: "uppercase",
-              letterSpacing: "0.1em",
-              color: "rgba(255,255,255,0.58)",
+              letterSpacing: "0",
+              color: "var(--db-text-soft)",
               marginBottom: "0.2rem",
             }}
           >
@@ -153,7 +151,7 @@ export default function DeclarationCard({
 
         <span
           style={{
-            color: "#f77f00",
+            color: "#a85a00",
             opacity: 0.6,
             fontSize: "0.9rem",
             flexShrink: 0,

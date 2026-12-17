@@ -41,9 +41,8 @@ export default async function OfficierDeclarationPage({ params }: Props) {
       <div
         style={{
           fontSize: "0.6rem",
-          textTransform: "uppercase",
-          letterSpacing: "0.15em",
-          color: "#f97316",
+          letterSpacing: "0",
+          color: "#a85a00",
           opacity: 0.8,
           marginBottom: "0.35rem",
           fontWeight: 600,
@@ -54,7 +53,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
       <div
         style={{
           fontSize: "0.875rem",
-          color: "white",
+          color: "var(--db-text)",
           fontWeight: 400,
         }}
       >
@@ -72,8 +71,8 @@ export default async function OfficierDeclarationPage({ params }: Props) {
   }) => (
     <div
       style={{
-        background: "rgba(255,255,255,0.02)",
-        border: "1px solid rgba(255,255,255,0.07)",
+        background: "var(--db-surface-2)",
+        border: "1px solid var(--db-border)",
         borderRadius: "14px",
         overflow: "hidden",
       }}
@@ -82,7 +81,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
       <div
         style={{
           padding: "1rem 1.5rem",
-          borderBottom: "1px solid rgba(255,255,255,0.06)",
+          borderBottom: "1px solid var(--db-border)",
           display: "flex",
           alignItems: "center",
           gap: "0.6rem",
@@ -100,9 +99,8 @@ export default async function OfficierDeclarationPage({ params }: Props) {
         <span
           style={{
             fontSize: "0.65rem",
-            textTransform: "uppercase",
-            letterSpacing: "0.18em",
-            color: "rgba(255,255,255,0.5)",
+            letterSpacing: "0",
+            color: "var(--db-text-soft)",
             fontWeight: 600,
           }}
         >
@@ -165,8 +163,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
               <div
                 style={{
                   fontSize: "0.62rem",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.15em",
+                  letterSpacing: "0",
                   color: "#009a44",
                   fontWeight: 600,
                   marginBottom: "0.875rem",
@@ -203,7 +200,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
               {/* Séparateur */}
               <div
                 style={{
-                  borderTop: "1px solid rgba(255,255,255,0.06)",
+                  borderTop: "1px solid var(--db-border)",
                   marginBottom: "1.25rem",
                 }}
               />
@@ -212,8 +209,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
               <div
                 style={{
                   fontSize: "0.62rem",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.15em",
+                  letterSpacing: "0",
                   color: "#009a44",
                   fontWeight: 600,
                   marginBottom: "0.875rem",
@@ -306,7 +302,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
                     style={{
                       fontSize: "0.82rem",
                       fontWeight: 600,
-                      color: "#22c55e",
+                      color: "#0b6b36",
                     }}
                   >
                     Acte n° {declaration.acte.numero}
@@ -314,7 +310,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
                   <div
                     style={{
                       fontSize: "0.72rem",
-                      color: "rgba(255,255,255,0.58)",
+                      color: "var(--db-text-soft)",
                       marginTop: "0.15rem",
                     }}
                   >

@@ -79,9 +79,8 @@ export default async function AdminStatsPage() {
           <span
             style={{
               fontSize: "0.65rem",
-              textTransform: "uppercase",
-              letterSpacing: "0.2em",
-              color: "var(--bg-card)",
+              letterSpacing: "0",
+              color: "var(--db-text)",
               opacity: 0.7,
             }}
           >
@@ -123,9 +122,8 @@ export default async function AdminStatsPage() {
           <span
             style={{
               fontSize: "0.65rem",
-              textTransform: "uppercase",
-              letterSpacing: "0.2em",
-              color: "var(--bg-card)",
+              letterSpacing: "0",
+              color: "var(--db-text)",
               opacity: 0.7,
             }}
           >
@@ -184,10 +182,10 @@ export default async function AdminStatsPage() {
             >
               <h2
                 style={{
-                  fontFamily: "'Fraunces', serif",
+                  fontFamily: "inherit",
                   fontSize: "1.15rem",
                   fontWeight: 600,
-                  color: "var(--bg-card)",
+                  color: "var(--db-text)",
                 }}
               >
                 Dernières déclarations
@@ -209,7 +207,7 @@ export default async function AdminStatsPage() {
                 border: "1px solid rgba(201,168,76,0.1)",
                 borderRadius: "4px",
                 overflow: "hidden",
-                color: "var(--bg-card)",
+                color: "var(--db-text)",
               }}
             >
               {dernieresDeclarations.length === 0 ? (
@@ -219,7 +217,7 @@ export default async function AdminStatsPage() {
                     textAlign: "center",
                     opacity: 0.4,
                     fontSize: "0.82rem",
-                    color: "var(--bg-card)",
+                    color: "var(--db-text)",
                   }}
                 >
                   Aucune déclaration
@@ -258,8 +256,7 @@ export default async function AdminStatsPage() {
                     <span
                       style={{
                         fontSize: "0.68rem",
-                        textTransform: "uppercase",
-                        letterSpacing: "0.06em",
+                        letterSpacing: "0",
                         padding: "0.2rem 0.6rem",
                         borderRadius: "2px",
                         flexShrink: 0,
@@ -274,7 +271,7 @@ export default async function AdminStatsPage() {
                             ? "#4ade80"
                             : d.statut === "REJETEE"
                               ? "#f87171"
-                              : "var(--gold)",
+                              : "var(--db-gold)",
                       }}
                     >
                       {d.statut === "EN_ATTENTE"
@@ -301,10 +298,10 @@ export default async function AdminStatsPage() {
             >
               <h2
                 style={{
-                  fontFamily: "'Fraunces', serif",
+                  fontFamily: "inherit",
                   fontSize: "1.15rem",
                   fontWeight: 600,
-                  color: "var(--bg-card)",
+                  color: "var(--db-text)",
                 }}
               >
                 Performance des officiers
@@ -363,7 +360,7 @@ export default async function AdminStatsPage() {
                           fontSize: "1.1rem",
                           fontWeight: 600,
                           color: "var(--ci-orange)",
-                          fontFamily: "'Fraunces', serif",
+                          fontFamily: "inherit",
                         }}
                       >
                         {o._count.validations}
@@ -372,8 +369,7 @@ export default async function AdminStatsPage() {
                         style={{
                           fontSize: "0.65rem",
                           opacity: 0.4,
-                          textTransform: "uppercase",
-                          letterSpacing: "0.08em",
+                          letterSpacing: "0",
                         }}
                       >
                         dossiers traités

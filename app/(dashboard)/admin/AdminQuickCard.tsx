@@ -17,7 +17,7 @@ export default function AdminQuickCard({
     <Link href={href} style={{ textDecoration: "none" }}>
       <div
         style={{
-          background: "rgba(255,255,255,0.02)",
+          background: "var(--db-surface-2)",
           border: "1px solid rgba(201,168,76,0.12)",
           borderRadius: "4px",
           padding: "1.5rem",

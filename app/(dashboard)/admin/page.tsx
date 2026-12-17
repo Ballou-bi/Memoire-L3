@@ -172,10 +172,10 @@ export default async function AdminDashboard() {
             >
               <h2
                 style={{
-                  fontFamily: "'Fraunces', serif",
+                  fontFamily: "inherit",
                   fontSize: "1.15rem",
                   fontWeight: 600,
-                  color: "var(--bg-card)",
+                  color: "var(--db-text)",
                 }}
               >
                 Déclarations récentes
@@ -184,7 +184,7 @@ export default async function AdminDashboard() {
                 href="/admin/declarations"
                 style={{
                   fontSize: "0.75rem",
-                  color: "var(--bg-card)",
+                  color: "var(--db-text)",
                   textDecoration: "none",
                   opacity: 0.8,
                 }}
@@ -223,7 +223,7 @@ export default async function AdminDashboard() {
                         fontSize: "0.72rem",
                         opacity: 0.45,
                         marginTop: "0.15rem",
-                        color: "var(--bg-card)",
+                        color: "var(--db-text)",
                       }}
                     >
                       par {d.citoyen.prenom} {d.citoyen.nom} ·{" "}
@@ -247,10 +247,10 @@ export default async function AdminDashboard() {
             >
               <h2
                 style={{
-                  fontFamily: "'Fraunces', serif",
+                  fontFamily: "inherit",
                   fontSize: "1.15rem",
                   fontWeight: 600,
-                  color: "var(--bg-card)",
+                  color: "var(--db-text)",
                 }}
               >
                 Nouveaux utilisateurs
@@ -259,7 +259,7 @@ export default async function AdminDashboard() {
                 href="/admin/users"
                 style={{
                   fontSize: "0.75rem",
-                  color: "var(--bg-card)",
+                  color: "var(--db-text)",
                   textDecoration: "none",
                   opacity: 0.8,
                 }}
@@ -300,7 +300,7 @@ export default async function AdminDashboard() {
                         overflow: "hidden",
                         textOverflow: "ellipsis",
                         whiteSpace: "nowrap",
-                        color: "var(--bg-card)",
+                        color: "var(--db-text)",
                       }}
                     >
                       {u.email}
@@ -309,8 +309,7 @@ export default async function AdminDashboard() {
                   <span
                     style={{
                       fontSize: "0.68rem",
-                      textTransform: "uppercase",
-                      letterSpacing: "0.08em",
+                      letterSpacing: "0",
                       padding: "0.2rem 0.6rem",
                       borderRadius: "2px",
                       background:
@@ -318,12 +317,12 @@ export default async function AdminDashboard() {
                           ? "rgba(239,68,68,0.1)"
                           : u.role === "OFFICIER"
                             ? "rgba(201,168,76,0.1)"
-                            : "rgba(255,255,255,0.06)",
+                            : "var(--db-border)",
                       color:
                         u.role === "ADMIN"
                           ? "#f87171"
                           : u.role === "OFFICIER"
-                            ? "var(--gold)"
+                            ? "var(--db-gold)"
                             : "rgba(248,244,237,0.6)",
                       flexShrink: 0,
                     }}

@@ -91,7 +91,7 @@ export default function Badge({
         style={{
           ...baseStyle,
           background: "rgba(201,168,76,0.1)",
-          color: "var(--gold)",
+          color: "var(--db-gold)",
           border: "1px solid rgba(201,168,76,0.2)",
         }}
       >
@@ -107,8 +107,8 @@ export default function Badge({
         style={{
           ...baseStyle,
           background: cfg.color,
-          color: "var(--cream)",
-          border: "1px solid rgba(255,255,255,0.1)",
+          color: "var(--db-text)",
+          border: "1px solid var(--db-border)",
         }}
       >
         {cfg.label}
@@ -120,28 +120,28 @@ export default function Badge({
     {
       gold: {
         bg: "rgba(201,168,76,0.12)",
-        text: "var(--gold)",
+        text: "var(--db-gold)",
         border: "rgba(201,168,76,0.25)",
       },
       green: {
         bg: "rgba(74,222,128,0.12)",
-        text: "#4ade80",
+        text: "#0b6b36",
         border: "rgba(74,222,128,0.25)",
       },
       red: {
         bg: "rgba(248,113,113,0.12)",
-        text: "#f87171",
+        text: "#b42318",
         border: "rgba(248,113,113,0.25)",
       },
       blue: {
         bg: "rgba(99,179,237,0.12)",
-        text: "#63b3ed",
+        text: "#1d4f91",
         border: "rgba(99,179,237,0.25)",
       },
       gray: {
         bg: "rgba(255,255,255,0.06)",
-        text: "var(--cream-dim)",
-        border: "rgba(255,255,255,0.1)",
+        text: "var(--db-text-soft)",
+        border: "var(--db-border)",
       },
     };
 

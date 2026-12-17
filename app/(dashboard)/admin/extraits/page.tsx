@@ -121,7 +121,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                   <tr
                     style={{
                       borderBottom: "1px solid rgba(201,168,76,0.1)",
-                      background: "rgba(255,255,255,0.02)",
+                      background: "var(--db-surface-2)",
                     }}
                   >
                     {[
@@ -138,9 +138,8 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                           padding: "0.75rem 1rem",
                           textAlign: "left",
                           fontSize: "0.62rem",
-                          textTransform: "uppercase",
-                          letterSpacing: "0.1em",
-                          color: "var(--bg-card)",
+                          letterSpacing: "0",
+                          color: "var(--db-text)",
                           opacity: 0.7,
                           fontWeight: 500,
                           whiteSpace: "nowrap",
@@ -180,7 +179,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                             fontSize: "0.72rem",
                             opacity: 0.45,
                             marginTop: "0.15rem",
-                            color: "var(--bg-card)",
+                            color: "var(--db-text)",
                           }}
                         >
                           Né(e) le {formatDate(e.declaration.dateNaissance)}
@@ -220,7 +219,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                           style={{
                             fontSize: "0.72rem",
                             opacity: 0.6,
-                            color: "var(--bg-card)",
+                            color: "var(--db-text)",
                           }}
                         >
                           {e.user.email}
@@ -248,7 +247,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                           rel="noreferrer"
                           style={{
                             fontSize: "0.72rem",
-                            color: "#f77f00",
+                            color: "#a85a00",
                             textDecoration: "none",
                             fontWeight: 500,
                           }}
@@ -268,7 +267,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                 <div
                   key={e.id}
                   style={{
-                    background: "rgba(255,255,255,0.02)",
+                    background: "var(--db-surface-2)",
                     border: "1px solid rgba(201,168,76,0.12)",
                     borderRadius: "12px",
                     padding: "1rem 1.25rem",
@@ -290,7 +289,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                       style={{
                         fontWeight: 600,
                         fontSize: "0.92rem",
-                        color: "white",
+                        color: "var(--db-text)",
                       }}
                     >
                       {e.declaration.prenomEnfant} {e.declaration.nomEnfant}
@@ -304,7 +303,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                   <div
                     style={{
                       fontSize: "0.78rem",
-                      color: "rgba(255,255,255,0.58)",
+                      color: "var(--db-text-soft)",
                     }}
                   >
                     🎂 Né(e) le {formatDate(e.declaration.dateNaissance)}
@@ -326,7 +325,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                   <div
                     style={{
                       fontSize: "0.78rem",
-                      color: "rgba(255,255,255,0.58)",
+                      color: "var(--db-text-soft)",
                       overflow: "hidden",
                       textOverflow: "ellipsis",
                       whiteSpace: "nowrap",
@@ -347,7 +346,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        color: "rgba(255,255,255,0.58)",
+                        color: "var(--db-text-soft)",
                       }}
                     >
                       📅 {formatDate(e.createdAt)}
@@ -359,7 +358,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                       style={{
                         background: "rgba(247,127,0,0.1)",
                         border: "1px solid rgba(247,127,0,0.3)",
-                        color: "#f77f00",
+                        color: "#a85a00",
                         padding: "0.3rem 0.875rem",
                         borderRadius: "6px",
                         fontSize: "0.72rem",
@@ -397,8 +396,8 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                       borderRadius: "2px",
                       fontSize: "0.8rem",
                       textDecoration: "none",
-                      background: "rgba(255,255,255,0.04)",
-                      color: "var(--cream)",
+                      background: "var(--db-surface-2)",
+                      color: "var(--db-text)",
                       border: "1px solid rgba(201,168,76,0.2)",
                     }}
                   >
@@ -417,7 +416,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                         alignItems: "center",
                         justifyContent: "center",
                         fontSize: "0.8rem",
-                        color: "rgba(255,255,255,0.58)",
+                        color: "var(--db-text-soft)",
                       }}
                     >
                       …
@@ -436,8 +435,8 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                         fontSize: "0.8rem",
                         textDecoration: "none",
                         background:
-                          p === page ? "#f77f00" : "rgba(255,255,255,0.04)",
-                        color: p === page ? "#ffffff" : "var(--cream)",
+                          p === page ? "var(--db-green)" : "var(--db-surface)",
+                        color: p === page ? "#ffffff" : "var(--db-text-soft)",
                         border:
                           p === page
                             ? "1px solid #f77f00"
@@ -461,8 +460,8 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                       borderRadius: "2px",
                       fontSize: "0.8rem",
                       textDecoration: "none",
-                      background: "rgba(255,255,255,0.04)",
-                      color: "var(--cream)",
+                      background: "var(--db-surface-2)",
+                      color: "var(--db-text)",
                       border: "1px solid rgba(201,168,76,0.2)",
                     }}
                   >
@@ -473,7 +472,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                 <span
                   style={{
                     fontSize: "0.72rem",
-                    color: "rgba(255,255,255,0.58)",
+                    color: "var(--db-text-soft)",
                     marginLeft: "0.5rem",
                   }}
                 >

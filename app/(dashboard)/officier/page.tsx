@@ -170,7 +170,7 @@ export default async function OfficierDashboard() {
                   style={{
                     fontSize: "0.88rem",
                     fontWeight: 600,
-                    color: "#f87171",
+                    color: "#b42318",
                   }}
                 >
                   ⚠️ {totalUrgentes} déclaration{totalUrgentes > 1 ? "s" : ""}{" "}
@@ -179,12 +179,12 @@ export default async function OfficierDashboard() {
                 <div
                   style={{
                     fontSize: "0.75rem",
-                    color: "rgba(255,255,255,0.58)",
+                    color: "var(--db-text-soft)",
                     marginTop: "0.2rem",
                   }}
                 >
                   {declarationsEnRetard > 0 && (
-                    <span style={{ color: "#ef4444", fontWeight: 600 }}>
+                    <span style={{ color: "#b42318", fontWeight: 600 }}>
                       {declarationsEnRetard} deadline dépassée (+72h)
                     </span>
                   )}
@@ -210,7 +210,7 @@ export default async function OfficierDashboard() {
                 }
                 style={{
                   fontSize: "0.75rem",
-                  color: "#f87171",
+                  color: "#b42318",
                   textDecoration: "none",
                   border: "1px solid rgba(239,68,68,0.35)",
                   padding: "0.35rem 0.875rem",
@@ -238,10 +238,10 @@ export default async function OfficierDashboard() {
             <div>
               <h2
                 style={{
-                  fontFamily: "'Fraunces', serif",
+                  fontFamily: "inherit",
                   fontSize: "1.15rem",
                   fontWeight: 600,
-                  color: "white",
+                  color: "var(--db-text)",
                   margin: 0,
                 }}
               >
@@ -250,7 +250,7 @@ export default async function OfficierDashboard() {
               <p
                 style={{
                   fontSize: "0.73rem",
-                  color: "rgba(255,255,255,0.58)",
+                  color: "var(--db-text-soft)",
                   margin: "0.2rem 0 0",
                 }}
               >
@@ -262,7 +262,7 @@ export default async function OfficierDashboard() {
               <span
                 style={{
                   background: "rgba(249,115,22,0.15)",
-                  color: "#f97316",
+                  color: "#a85a00",
                   border: "1px solid rgba(249,115,22,0.3)",
                   fontSize: "0.72rem",
                   fontWeight: 600,
@@ -278,8 +278,8 @@ export default async function OfficierDashboard() {
           {recentes.length === 0 ? (
             <div
               style={{
-                background: "rgba(255,255,255,0.02)",
-                border: "1px solid rgba(255,255,255,0.07)",
+                background: "var(--db-surface-2)",
+                border: "1px solid var(--db-border)",
                 borderRadius: "14px",
                 padding: "2rem",
               }}
@@ -292,8 +292,8 @@ export default async function OfficierDashboard() {
           ) : (
             <div
               style={{
-                background: "rgba(255,255,255,0.02)",
-                border: "1px solid rgba(255,255,255,0.07)",
+                background: "var(--db-surface-2)",
+                border: "1px solid var(--db-border)",
                 borderRadius: "14px",
                 overflow: "hidden",
               }}
@@ -303,8 +303,8 @@ export default async function OfficierDashboard() {
                   display: "grid",
                   gridTemplateColumns: "2fr 1.2fr 1.2fr 1.5fr 1fr 100px",
                   padding: "0.75rem 1.5rem",
-                  borderBottom: "1px solid rgba(255,255,255,0.06)",
-                  background: "rgba(255,255,255,0.02)",
+                  borderBottom: "1px solid var(--db-border)",
+                  background: "var(--db-surface-2)",
                 }}
                 className="queue-header"
               >
@@ -320,9 +320,8 @@ export default async function OfficierDashboard() {
                     key={h}
                     style={{
                       fontSize: "0.6rem",
-                      textTransform: "uppercase",
-                      letterSpacing: "0.12em",
-                      color: "rgba(255,255,255,0.58)",
+                      letterSpacing: "0",
+                      color: "var(--db-text-soft)",
                       fontWeight: 600,
                     }}
                   >

@@ -51,7 +51,7 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
             href="/officier"
             style={{
               fontSize: "0.78rem",
-              color: "#f77f00",
+              color: "#a85a00",
               textDecoration: "none",
               opacity: 0.75,
             }}
@@ -74,7 +74,7 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
             <p
               style={{
                 fontSize: "0.75rem",
-                color: "rgba(255,255,255,0.58)",
+                color: "var(--db-text-soft)",
                 marginBottom: "1rem",
               }}
             >
@@ -85,8 +85,8 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
             {resultats.length === 0 ? (
               <div
                 style={{
-                  background: "rgba(255,255,255,0.02)",
-                  border: "1px solid rgba(255,255,255,0.07)",
+                  background: "var(--db-surface-2)",
+                  border: "1px solid var(--db-border)",
                   borderRadius: "14px",
                   padding: "3rem",
                   textAlign: "center",
@@ -95,7 +95,7 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
                 <div style={{ fontSize: "2rem", marginBottom: "1rem" }}>🔍</div>
                 <p
                   style={{
-                    color: "rgba(255,255,255,0.58)",
+                    color: "var(--db-text-soft)",
                     fontSize: "0.875rem",
                   }}
                 >
@@ -105,8 +105,8 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
             ) : (
               <div
                 style={{
-                  background: "rgba(255,255,255,0.02)",
-                  border: "1px solid rgba(255,255,255,0.07)",
+                  background: "var(--db-surface-2)",
+                  border: "1px solid var(--db-border)",
                   borderRadius: "14px",
                   overflow: "hidden",
                 }}
@@ -135,15 +135,15 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
         {!acte && (
           <div
             style={{
-              background: "rgba(255,255,255,0.02)",
-              border: "1px solid rgba(255,255,255,0.07)",
+              background: "var(--db-surface-2)",
+              border: "1px solid var(--db-border)",
               borderRadius: "14px",
               padding: "3rem",
               textAlign: "center",
             }}
           >
             <p
-              style={{ color: "rgba(255,255,255,0.58)", fontSize: "0.875rem" }}
+              style={{ color: "var(--db-text-soft)", fontSize: "0.875rem" }}
             >
               Entrez un numéro d&lsquo;acte pour lancer la recherche.
             </p>

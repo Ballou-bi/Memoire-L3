@@ -109,8 +109,8 @@ export default async function CitoyenDashboard() {
           <section>
             <div
               style={{
-                background: "rgba(255,255,255,0.03)",
-                border: "1px solid rgba(255,255,255,0.08)",
+                background: "#ffffff",
+                border: "1px solid var(--db-border)",
                 borderRadius: "14px",
                 overflow: "hidden",
               }}
@@ -122,16 +122,16 @@ export default async function CitoyenDashboard() {
                   alignItems: "center",
                   justifyContent: "space-between",
                   padding: "1.25rem 1.5rem",
-                  borderBottom: "1px solid rgba(255,255,255,0.06)",
+                  borderBottom: "1px solid var(--db-border)",
                 }}
               >
                 <div>
                   <h2
                     style={{
-                      fontFamily: "'Fraunces', serif",
+                      fontFamily: "inherit",
                       fontSize: "1.1rem",
                       fontWeight: 600,
-                      color: "white",
+                      color: "var(--db-text)",
                       margin: 0,
                     }}
                   >
@@ -140,7 +140,7 @@ export default async function CitoyenDashboard() {
                   <p
                     style={{
                       fontSize: "0.73rem",
-                      color: "rgba(255,255,255,0.58)",
+                      color: "var(--db-text-soft)",
                       margin: "0.2rem 0 0",
                     }}
                   >
@@ -187,8 +187,8 @@ export default async function CitoyenDashboard() {
                       >
                         <div
                           style={{
-                            background: "rgba(255,255,255,0.03)",
-                            border: "1px solid rgba(255,255,255,0.07)",
+                            background: "#ffffff",
+                            border: "1px solid var(--db-border)",
                             borderRadius: "10px",
                             padding: "1rem",
                           }}
@@ -205,7 +205,7 @@ export default async function CitoyenDashboard() {
                               style={{
                                 fontWeight: 500,
                                 fontSize: "0.9rem",
-                                color: "white",
+                                color: "var(--db-text)",
                               }}
                             >
                               {d.prenomEnfant} {d.nomEnfant}
@@ -215,7 +215,7 @@ export default async function CitoyenDashboard() {
                           <div
                             style={{
                               fontSize: "0.75rem",
-                              color: "rgba(255,255,255,0.58)",
+                              color: "var(--db-text-soft)",
                             }}
                           >
                             {formatDate(d.dateNaissance)} · {d.lieuNaissance}
@@ -224,7 +224,7 @@ export default async function CitoyenDashboard() {
                             <div
                               style={{
                                 fontSize: "0.72rem",
-                                color: "#f97316",
+                                color: "#a85a00",
                                 opacity: 0.7,
                                 marginTop: "0.3rem",
                               }}
@@ -266,8 +266,8 @@ export default async function CitoyenDashboard() {
             {user.extraits.length > 0 && (
               <div
                 style={{
-                  background: "rgba(255,255,255,0.03)",
-                  border: "1px solid rgba(255,255,255,0.08)",
+                  background: "#ffffff",
+                  border: "1px solid var(--db-border)",
                   borderRadius: "14px",
                   overflow: "hidden",
                 }}
@@ -278,15 +278,15 @@ export default async function CitoyenDashboard() {
                     alignItems: "center",
                     justifyContent: "space-between",
                     padding: "1rem 1.25rem",
-                    borderBottom: "1px solid rgba(255,255,255,0.06)",
+                    borderBottom: "1px solid var(--db-border)",
                   }}
                 >
                   <h3
                     style={{
-                      fontFamily: "'Fraunces', serif",
+                      fontFamily: "inherit",
                       fontSize: "1rem",
                       fontWeight: 600,
-                      color: "white",
+                      color: "var(--db-text)",
                       margin: 0,
                     }}
                   >
@@ -309,7 +309,7 @@ export default async function CitoyenDashboard() {
                       padding: "0.875rem 1.25rem",
                       borderBottom:
                         i < user.extraits.length - 1
-                          ? "1px solid rgba(255,255,255,0.05)"
+                          ? "1px solid var(--db-border)"
                           : "none",
                     }}
                   >
@@ -318,7 +318,7 @@ export default async function CitoyenDashboard() {
                         style={{
                           fontSize: "0.78rem",
                           fontWeight: 500,
-                          color: "white",
+                          color: "var(--db-text)",
                           marginBottom: "0.18rem",
                         }}
                       >
@@ -327,7 +327,7 @@ export default async function CitoyenDashboard() {
                       <div
                         style={{
                           fontSize: "0.7rem",
-                          color: "rgba(255,255,255,0.58)",
+                          color: "var(--db-text-soft)",
                         }}
                       >
                         {formatDate(e.createdAt)}
@@ -339,7 +339,7 @@ export default async function CitoyenDashboard() {
                       rel="noreferrer"
                       style={{
                         fontSize: "0.72rem",
-                        color: "#22c55e",
+                        color: "#0b6b36",
                         textDecoration: "none",
                         opacity: 0.85,
                       }}
@@ -369,7 +369,7 @@ export default async function CitoyenDashboard() {
                   height: "8px",
                   borderRadius: "50%",
                   background: "#22c55e",
-                  boxShadow: "0 0 8px #22c55e",
+                  
                   flexShrink: 0,
                 }}
               />
@@ -378,7 +378,7 @@ export default async function CitoyenDashboard() {
                   style={{
                     fontSize: "0.78rem",
                     fontWeight: 500,
-                    color: "white",
+                    color: "var(--db-text)",
                   }}
                 >
                   Compte vérifié
@@ -386,7 +386,7 @@ export default async function CitoyenDashboard() {
                 <div
                   style={{
                     fontSize: "0.7rem",
-                    color: "rgba(255,255,255,0.58)",
+                    color: "var(--db-text-soft)",
                   }}
                 >
                   {user.prenom} {user.nom}
