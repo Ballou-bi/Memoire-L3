@@ -74,7 +74,7 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
             <p
               style={{
                 fontSize: "0.75rem",
-                color: "rgba(255,255,255,0.35)",
+                color: "rgba(255,255,255,0.58)",
                 marginBottom: "1rem",
               }}
             >
@@ -95,7 +95,7 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
                 <div style={{ fontSize: "2rem", marginBottom: "1rem" }}>🔍</div>
                 <p
                   style={{
-                    color: "rgba(255,255,255,0.45)",
+                    color: "rgba(255,255,255,0.58)",
                     fontSize: "0.875rem",
                   }}
                 >
@@ -143,7 +143,7 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
             }}
           >
             <p
-              style={{ color: "rgba(255,255,255,0.35)", fontSize: "0.875rem" }}
+              style={{ color: "rgba(255,255,255,0.58)", fontSize: "0.875rem" }}
             >
               Entrez un numéro d&lsquo;acte pour lancer la recherche.
             </p>

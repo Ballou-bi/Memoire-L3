@@ -99,18 +99,21 @@ export default async function OfficierDashboard() {
             color="orange"
             featured={true}
             sub="à traiter"
+            href="/officier/declaration"
           />
           <StatsCard
             label="Validées par moi"
             value={validees}
             color="green"
             sub="traitées"
+            href="/officier/declaration"
           />
           <StatsCard
             label="Rejetées par moi"
             value={rejetees}
             color="dark"
             sub="refusées"
+            href="/officier/declaration"
           />
         </div>
 
@@ -176,7 +179,7 @@ export default async function OfficierDashboard() {
                 <div
                   style={{
                     fontSize: "0.75rem",
-                    color: "rgba(255,255,255,0.4)",
+                    color: "rgba(255,255,255,0.58)",
                     marginTop: "0.2rem",
                   }}
                 >
@@ -235,7 +238,7 @@ export default async function OfficierDashboard() {
             <div>
               <h2
                 style={{
-                  fontFamily: "'Cormorant Garamond', serif",
+                  fontFamily: "'Fraunces', serif",
                   fontSize: "1.15rem",
                   fontWeight: 600,
                   color: "white",
@@ -247,7 +250,7 @@ export default async function OfficierDashboard() {
               <p
                 style={{
                   fontSize: "0.73rem",
-                  color: "rgba(255,255,255,0.3)",
+                  color: "rgba(255,255,255,0.58)",
                   margin: "0.2rem 0 0",
                 }}
               >
@@ -319,7 +322,7 @@ export default async function OfficierDashboard() {
                       fontSize: "0.6rem",
                       textTransform: "uppercase",
                       letterSpacing: "0.12em",
-                      color: "rgba(255,255,255,0.28)",
+                      color: "rgba(255,255,255,0.58)",
                       fontWeight: 600,
                     }}
                   >

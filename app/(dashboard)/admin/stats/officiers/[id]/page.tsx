@@ -62,7 +62,7 @@ function StatBox({
           fontSize: "0.6rem",
           textTransform: "uppercase",
           letterSpacing: "0.1em",
-          color: "rgba(255,255,255,0.35)",
+          color: "rgba(255,255,255,0.58)",
         }}
       >
         {label}
@@ -127,7 +127,7 @@ function DeclarationTable({
               <div
                 style={{
                   fontSize: "0.72rem",
-                  color: "rgba(255,255,255,0.4)",
+                  color: "rgba(255,255,255,0.58)",
                   marginBottom: showMotif && d.motifRejet ? "0.4rem" : 0,
                 }}
               >
@@ -294,7 +294,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
               display: "flex",
               justifyContent: "space-between",
               fontSize: "0.65rem",
-              color: "rgba(255,255,255,0.3)",
+              color: "rgba(255,255,255,0.58)",
               marginBottom: "0.4rem",
               textTransform: "uppercase",
               letterSpacing: "0.08em",
@@ -345,7 +345,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
               />
               <h2
                 style={{
-                  fontFamily: "'Cormorant Garamond', serif",
+                  fontFamily: "'Fraunces', serif",
                   fontSize: "1.1rem",
                   fontWeight: 600,
                   color: "#4ade80",
@@ -378,7 +378,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
               />
               <h2
                 style={{
-                  fontFamily: "'Cormorant Garamond', serif",
+                  fontFamily: "'Fraunces', serif",
                   fontSize: "1.1rem",
                   fontWeight: 600,
                   color: "#f87171",
@@ -412,7 +412,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
                 />
                 <h2
                   style={{
-                    fontFamily: "'Cormorant Garamond', serif",
+                    fontFamily: "'Fraunces', serif",
                     fontSize: "1.1rem",
                     fontWeight: 600,
                     color: "#f77f00",

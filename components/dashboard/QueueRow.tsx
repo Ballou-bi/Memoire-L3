@@ -72,12 +72,12 @@ export default function QueueRow({
       </div>
 
       {/* Date naissance */}
-      <div style={{ fontSize: "0.82rem", color: "rgba(255,255,255,0.45)" }}>
+      <div style={{ fontSize: "0.82rem", color: "rgba(255,255,255,0.58)" }}>
         {dateNaissance}
       </div>
 
       {/* Lieu */}
-      <div style={{ fontSize: "0.82rem", color: "rgba(255,255,255,0.45)" }}>
+      <div style={{ fontSize: "0.82rem", color: "rgba(255,255,255,0.58)" }}>
         {lieuNaissance}
       </div>
 
@@ -107,7 +107,7 @@ export default function QueueRow({
       </div>
 
       {/* Date soumission */}
-      <div style={{ fontSize: "0.75rem", color: "rgba(255,255,255,0.3)" }}>
+      <div style={{ fontSize: "0.75rem", color: "rgba(255,255,255,0.58)" }}>
         {createdAt}
       </div>
 

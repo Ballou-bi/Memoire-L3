@@ -304,7 +304,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                   <div
                     style={{
                       fontSize: "0.78rem",
-                      color: "rgba(255,255,255,0.45)",
+                      color: "rgba(255,255,255,0.58)",
                     }}
                   >
                     🎂 Né(e) le {formatDate(e.declaration.dateNaissance)}
@@ -326,7 +326,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                   <div
                     style={{
                       fontSize: "0.78rem",
-                      color: "rgba(255,255,255,0.45)",
+                      color: "rgba(255,255,255,0.58)",
                       overflow: "hidden",
                       textOverflow: "ellipsis",
                       whiteSpace: "nowrap",
@@ -347,7 +347,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                     <span
                       style={{
                         fontSize: "0.75rem",
-                        color: "rgba(255,255,255,0.35)",
+                        color: "rgba(255,255,255,0.58)",
                       }}
                     >
                       📅 {formatDate(e.createdAt)}
@@ -417,7 +417,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                         alignItems: "center",
                         justifyContent: "center",
                         fontSize: "0.8rem",
-                        color: "rgba(255,255,255,0.3)",
+                        color: "rgba(255,255,255,0.58)",
                       }}
                     >
                       …
@@ -473,7 +473,7 @@ export default async function AdminExtraitsPage({ searchParams }: Props) {
                 <span
                   style={{
                     fontSize: "0.72rem",
-                    color: "rgba(255,255,255,0.3)",
+                    color: "rgba(255,255,255,0.58)",
                     marginLeft: "0.5rem",
                   }}
                 >

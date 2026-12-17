@@ -371,7 +371,7 @@ export default async function AdminDeclarationsPage({ searchParams }: Props) {
                         display: "flex",
                         gap: "1rem",
                         fontSize: "0.78rem",
-                        color: "rgba(255,255,255,0.45)",
+                        color: "rgba(255,255,255,0.58)",
                         flexWrap: "wrap",
                       }}
                     >
@@ -385,7 +385,7 @@ export default async function AdminDeclarationsPage({ searchParams }: Props) {
                         display: "flex",
                         gap: "1rem",
                         fontSize: "0.78rem",
-                        color: "rgba(255,255,255,0.45)",
+                        color: "rgba(255,255,255,0.58)",
                         flexWrap: "wrap",
                       }}
                     >
@@ -476,7 +476,7 @@ export default async function AdminDeclarationsPage({ searchParams }: Props) {
                         alignItems: "center",
                         justifyContent: "center",
                         fontSize: "0.8rem",
-                        color: "rgba(255,255,255,0.3)",
+                        color: "rgba(255,255,255,0.58)",
                       }}
                     >
                       …
@@ -532,7 +532,7 @@ export default async function AdminDeclarationsPage({ searchParams }: Props) {
                 <span
                   style={{
                     fontSize: "0.72rem",
-                    color: "rgba(255,255,255,0.3)",
+                    color: "rgba(255,255,255,0.58)",
                     marginLeft: "0.5rem",
                   }}
                 >

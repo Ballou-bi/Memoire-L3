@@ -43,8 +43,13 @@ export default async function DashboardLayout({
 
   return (
     <div className="db-layout">
+      <a href="#contenu" className="skip-link">
+        Aller au contenu
+      </a>
       <Sidebar role={role} userName={`${user.prenom} ${user.nom}`} />
-      <main className="db-main">{children}</main>
+      <main id="contenu" className="db-main">
+        {children}
+      </main>
     </div>
   );
 }

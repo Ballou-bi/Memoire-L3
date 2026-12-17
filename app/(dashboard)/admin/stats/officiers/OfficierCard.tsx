@@ -125,7 +125,7 @@ export default function OfficierCard({
                 <div
                   style={{
                     fontSize: "0.72rem",
-                    color: "rgba(255,255,255,0.4)",
+                    color: "rgba(255,255,255,0.58)",
                     marginTop: "0.1rem",
                   }}
                 >
@@ -207,7 +207,7 @@ export default function OfficierCard({
                   fontSize: "0.6rem",
                   textTransform: "uppercase",
                   letterSpacing: "0.1em",
-                  color: "rgba(255,255,255,0.35)",
+                  color: "rgba(255,255,255,0.58)",
                 }}
               >
                 Total traités
@@ -321,7 +321,7 @@ export default function OfficierCard({
                 display: "flex",
                 justifyContent: "space-between",
                 fontSize: "0.65rem",
-                color: "rgba(255,255,255,0.3)",
+                color: "rgba(255,255,255,0.58)",
                 marginBottom: "0.4rem",
                 textTransform: "uppercase",
                 letterSpacing: "0.08em",
@@ -357,7 +357,7 @@ export default function OfficierCard({
               style={{
                 marginTop: "0.875rem",
                 fontSize: "0.7rem",
-                color: "rgba(255,255,255,0.25)",
+                color: "rgba(255,255,255,0.58)",
               }}
             >
               Dernière action : {fmt(derniereAction.updatedAt)}

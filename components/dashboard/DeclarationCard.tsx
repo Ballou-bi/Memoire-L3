@@ -97,7 +97,7 @@ export default function DeclarationCard({
           >
             {prenomEnfant} {nomEnfant}
           </div>
-          <div style={{ fontSize: "0.78rem", color: "rgba(255,255,255,0.4)" }}>
+          <div style={{ fontSize: "0.78rem", color: "rgba(255,255,255,0.58)" }}>
             Né(e) le {dateNaissance} à {lieuNaissance}
           </div>
         </div>
@@ -132,7 +132,7 @@ export default function DeclarationCard({
               fontSize: "0.62rem",
               textTransform: "uppercase",
               letterSpacing: "0.1em",
-              color: "rgba(255,255,255,0.3)",
+              color: "rgba(255,255,255,0.58)",
               marginBottom: "0.2rem",
             }}
           >

@@ -54,7 +54,7 @@ export default function Badge({
     gap: "0.4rem",
     padding: "0.25rem 0.75rem",
     borderRadius: "100px",
-    fontSize: "0.7rem",
+    fontSize: "0.75rem",
     fontWeight: 500,
     letterSpacing: "0.06em",
     whiteSpace: "nowrap",

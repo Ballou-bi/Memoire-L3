@@ -99,6 +99,7 @@ function NavContent({
 }) {
   const pathname = usePathname();
   const items = navByRole[role];
+  const rootHrefs = ["/citoyen", "/officier", "/admin"];
 
   return (
     <>
@@ -144,7 +145,7 @@ function NavContent({
             fontSize: "0.65rem",
             textTransform: "uppercase",
             letterSpacing: "0.12em",
-            color: "rgba(255,255,255,0.4)",
+            color: "rgba(255,255,255,0.58)",
             fontWeight: 500,
           }}
         >
@@ -159,7 +160,7 @@ function NavContent({
             fontSize: "0.6rem",
             textTransform: "uppercase",
             letterSpacing: "0.15em",
-            color: "rgba(255,255,255,0.3)",
+            color: "rgba(255,255,255,0.58)",
             fontWeight: 600,
           }}
         >
@@ -168,25 +169,32 @@ function NavContent({
       </div>
 
       {/* Nav */}
-      <nav style={{ flex: 1, padding: "0 0.75rem", overflowY: "auto" }}>
+      <nav
+        aria-label="Navigation principale"
+        style={{ flex: 1, padding: "0 0.75rem", overflowY: "auto" }}
+      >
         <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
           {items.map((item) => {
-            const isActive =
-              pathname === item.href ||
-              (item.href !== "/citoyen" &&
-                item.href !== "/officier" &&
-                item.href !== "/admin" &&
-                pathname.startsWith(item.href));
+            const matches = (href: string) =>
+              pathname === href ||
+              (!rootHrefs.includes(href) && pathname.startsWith(href + "/"));
+            const best = items
+              .filter((i) => matches(i.href))
+              .sort((a, b) => b.href.length - a.href.length)[0];
+            const isActive = best?.href === item.href;
             return (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={onLink}
+                className="nav-link"
+                aria-current={isActive ? "page" : undefined}
                 style={{
                   display: "flex",
                   alignItems: "center",
                   gap: "0.75rem",
-                  padding: "0.625rem 0.875rem",
+                  padding: "0.7rem 0.875rem",
+                  minHeight: "44px",
                   borderRadius: "10px",
                   textDecoration: "none",
                   fontSize: "0.85rem",
@@ -242,7 +250,7 @@ function NavContent({
           <div
             style={{
               fontSize: "0.65rem",
-              color: "rgba(255,255,255,0.4)",
+              color: "rgba(255,255,255,0.58)",
               textTransform: "uppercase",
               letterSpacing: "0.08em",
               marginTop: "1px",
@@ -269,6 +277,14 @@ export default function Sidebar({
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
     return () => {
@@ -355,11 +371,17 @@ export default function Sidebar({
         <button
           onClick={() => setOpen(true)}
           aria-label="Ouvrir le menu"
+          aria-expanded={open}
+          aria-controls="mobile-drawer"
           style={{
             background: "rgba(255,255,255,0.08)",
             border: "none",
             borderRadius: "8px",
-            padding: "0.4rem",
+            padding: "0.6rem",
+            minWidth: "44px",
+            minHeight: "44px",
+            alignItems: "center",
+            justifyContent: "center",
             color: "#fff",
             cursor: "pointer",
             display: "flex",
@@ -385,6 +407,9 @@ export default function Sidebar({
 
       {/* Drawer */}
       <aside
+        id="mobile-drawer"
+        aria-hidden={!open}
+        inert={!open}
         style={{
           ...sidebarStyle,
           position: "fixed",

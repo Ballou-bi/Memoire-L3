@@ -176,7 +176,7 @@ export default async function OfficierStatsPage() {
           <section>
             <h2
               style={{
-                fontFamily: "'Cormorant Garamond', serif",
+                fontFamily: "'Fraunces', serif",
                 fontSize: "1.25rem",
                 fontWeight: 600,
                 marginBottom: "1rem",

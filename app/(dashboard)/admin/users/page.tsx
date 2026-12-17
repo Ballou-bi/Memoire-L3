@@ -410,7 +410,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                           <span
                             style={{
                               fontSize: "0.62rem",
-                              color: "rgba(255,255,255,0.35)",
+                              color: "rgba(255,255,255,0.58)",
                             }}
                           >
                             (moi)
@@ -420,7 +420,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                       <div
                         style={{
                           fontSize: "0.75rem",
-                          color: "rgba(255,255,255,0.4)",
+                          color: "rgba(255,255,255,0.58)",
                           overflow: "hidden",
                           textOverflow: "ellipsis",
                           whiteSpace: "nowrap",
@@ -482,7 +482,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                       <span
                         style={{
                           fontSize: "0.62rem",
-                          color: "rgba(255,255,255,0.35)",
+                          color: "rgba(255,255,255,0.58)",
                           textTransform: "uppercase",
                           letterSpacing: "0.08em",
                         }}
@@ -506,7 +506,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                       <span
                         style={{
                           fontSize: "0.62rem",
-                          color: "rgba(255,255,255,0.35)",
+                          color: "rgba(255,255,255,0.58)",
                           textTransform: "uppercase",
                           letterSpacing: "0.08em",
                         }}
@@ -538,7 +538,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                           fontSize: "0.62rem",
                           textTransform: "uppercase",
                           letterSpacing: "0.1em",
-                          color: "rgba(255,255,255,0.3)",
+                          color: "rgba(255,255,255,0.58)",
                           marginBottom: "0.5rem",
                         }}
                       >
@@ -600,7 +600,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     alignItems: "center",
                     justifyContent: "center",
                     fontSize: "0.8rem",
-                    color: "rgba(255,255,255,0.3)",
+                    color: "rgba(255,255,255,0.58)",
                   }}
                 >
                   …
@@ -656,7 +656,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
             <span
               style={{
                 fontSize: "0.72rem",
-                color: "rgba(255,255,255,0.3)",
+                color: "rgba(255,255,255,0.58)",
                 marginLeft: "0.5rem",
               }}
             >

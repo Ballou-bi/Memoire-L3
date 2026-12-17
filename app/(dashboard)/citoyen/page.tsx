@@ -31,18 +31,16 @@ export default async function CitoyenDashboard() {
   if (user.role === "OFFICIER") redirect("/officier");
   if (user.role === "ADMIN") redirect("/admin");
 
-  const total = await prisma.declaration.count({
-    where: { citoyenId: user.id },
-  });
-  const validees = await prisma.declaration.count({
-    where: { citoyenId: user.id, statut: "VALIDEE" },
-  });
-  const enAttente = await prisma.declaration.count({
-    where: { citoyenId: user.id, statut: "EN_ATTENTE" },
-  });
-  const totalExtraits = await prisma.extrait.count({
-    where: { userId: user.id },
-  });
+  const [total, validees, enAttente, totalExtraits] = await Promise.all([
+    prisma.declaration.count({ where: { citoyenId: user.id } }),
+    prisma.declaration.count({
+      where: { citoyenId: user.id, statut: "VALIDEE" },
+    }),
+    prisma.declaration.count({
+      where: { citoyenId: user.id, statut: "EN_ATTENTE" },
+    }),
+    prisma.extrait.count({ where: { userId: user.id } }),
+  ]);
 
   return (
     <>
@@ -68,29 +66,32 @@ export default async function CitoyenDashboard() {
           className="stats-grid"
         >
           <StatsCard
-            label="Total Déclarations"
+            label="Mes déclarations"
             value={total}
-            color="green"
-            featured={true}
-            sub="ce mois"
+            color="white"
+            sub="au total"
+            href="/citoyen/declaration"
           />
           <StatsCard
             label="Validées"
             value={validees}
             color="green"
-            sub="enregistrées"
+            sub="acte enregistré"
+            href="/citoyen/declaration"
           />
           <StatsCard
             label="En attente"
             value={enAttente}
             color="orange"
-            sub="en traitement"
+            sub="en cours de traitement"
+            href="/citoyen/declaration"
           />
           <StatsCard
             label="Mes extraits"
             value={totalExtraits}
-            color="orange"
-            sub="disponibles"
+            color="white"
+            sub="à télécharger"
+            href="/citoyen/extraits"
           />
         </div>
 
@@ -127,7 +128,7 @@ export default async function CitoyenDashboard() {
                 <div>
                   <h2
                     style={{
-                      fontFamily: "'Cormorant Garamond', serif",
+                      fontFamily: "'Fraunces', serif",
                       fontSize: "1.1rem",
                       fontWeight: 600,
                       color: "white",
@@ -139,7 +140,7 @@ export default async function CitoyenDashboard() {
                   <p
                     style={{
                       fontSize: "0.73rem",
-                      color: "rgba(255,255,255,0.3)",
+                      color: "rgba(255,255,255,0.58)",
                       margin: "0.2rem 0 0",
                     }}
                   >
@@ -148,12 +149,7 @@ export default async function CitoyenDashboard() {
                 </div>
                 <Link
                   href="/citoyen/declaration"
-                  style={{
-                    fontSize: "0.78rem",
-                    color: "#f97316",
-                    textDecoration: "none",
-                    opacity: 0.85,
-                  }}
+                  className="link-more"
                 >
                   Voir tout →
                 </Link>
@@ -219,7 +215,7 @@ export default async function CitoyenDashboard() {
                           <div
                             style={{
                               fontSize: "0.75rem",
-                              color: "rgba(255,255,255,0.4)",
+                              color: "rgba(255,255,255,0.58)",
                             }}
                           >
                             {formatDate(d.dateNaissance)} · {d.lieuNaissance}
@@ -287,7 +283,7 @@ export default async function CitoyenDashboard() {
                 >
                   <h3
                     style={{
-                      fontFamily: "'Cormorant Garamond', serif",
+                      fontFamily: "'Fraunces', serif",
                       fontSize: "1rem",
                       fontWeight: 600,
                       color: "white",
@@ -298,12 +294,7 @@ export default async function CitoyenDashboard() {
                   </h3>
                   <Link
                     href="/citoyen/extraits"
-                    style={{
-                      fontSize: "0.75rem",
-                      color: "#f97316",
-                      textDecoration: "none",
-                      opacity: 0.8,
-                    }}
+                    className="link-more"
                   >
                     Voir tout →
                   </Link>
@@ -336,7 +327,7 @@ export default async function CitoyenDashboard() {
                       <div
                         style={{
                           fontSize: "0.7rem",
-                          color: "rgba(255,255,255,0.35)",
+                          color: "rgba(255,255,255,0.58)",
                         }}
                       >
                         {formatDate(e.createdAt)}
@@ -395,7 +386,7 @@ export default async function CitoyenDashboard() {
                 <div
                   style={{
                     fontSize: "0.7rem",
-                    color: "rgba(255,255,255,0.35)",
+                    color: "rgba(255,255,255,0.58)",
                   }}
                 >
                   {user.prenom} {user.nom}

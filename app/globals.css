@@ -46,6 +46,24 @@
   --success: #22c55e;
   --warning: #f59e0b;
   --danger: #ef4444;
+
+  /* Tokens utilisés par les composants mais jamais définis jusque-là */
+  --navy: #0d1f33;
+  --cream-dim: rgba(248, 244, 237, 0.72);
+  --ci-text: #f8f4ed;
+  --ci-text-muted: rgba(248, 244, 237, 0.6);
+
+  /* ── Tableau de bord (thème sombre cohérent) ── */
+  --db-bg: #0f2438;
+  --db-bg-deep: #0a1a2a;
+  --db-surface: rgba(255, 255, 255, 0.04);
+  --db-surface-hover: rgba(255, 255, 255, 0.07);
+  --db-border: rgba(255, 255, 255, 0.09);
+  --db-text: #f8f4ed;
+  --db-text-soft: rgba(248, 244, 237, 0.72);
+  --db-text-faint: rgba(248, 244, 237, 0.5);
+  --db-header-h: 72px;
+  --mobile-bar-h: 56px;
 }
 
 * {
@@ -85,11 +103,15 @@ body {
 .db-layout {
   display: flex;
   min-height: 100vh;
-  background: var(--bg);
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgba(247, 127, 0, 0.07), transparent 60%),
+    linear-gradient(180deg, var(--db-bg) 0%, var(--db-bg-deep) 100%);
+  color: var(--db-text);
 }
 
 .db-main {
   flex: 1;
+  min-width: 0;
   margin-left: var(--sidebar-width);
   display: flex;
   flex-direction: column;
@@ -98,9 +120,171 @@ body {
 
 .db-content {
   flex: 1;
-  padding: 1.75rem 2rem;
+  padding: 1.75rem 2rem 3rem;
   max-width: 1280px;
   width: 100%;
+}
+
+/* Lien d'évitement (clavier / lecteurs d'écran) */
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 200;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--ci-orange);
+  color: #1a1206;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* ── En-tête de page ──────────────────────────────────────────────────────── */
+.db-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  min-height: var(--db-header-h);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: rgba(10, 26, 42, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--db-border);
+}
+.db-header h1 {
+  font-family: "Fraunces", serif;
+  font-size: clamp(1.25rem, 2.6vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--db-text);
+}
+.db-header p {
+  margin-top: 0.2rem;
+  font-size: 0.82rem;
+  color: var(--db-text-faint);
+}
+.db-header-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* ── Cartes de statistiques ───────────────────────────────────────────────── */
+.stat-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.25rem 1.35rem;
+  border-radius: var(--radius-md);
+  background: var(--db-surface);
+  border: 1px solid var(--db-border);
+  border-top: 3px solid var(--stat-accent, var(--db-border));
+  color: var(--db-text);
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+a.stat-card:hover {
+  transform: translateY(-2px);
+  background: var(--db-surface-hover);
+}
+.stat-card--orange { --stat-accent: var(--ci-orange); --stat-ink: #ffb25e; }
+.stat-card--green  { --stat-accent: var(--ci-green);  --stat-ink: #4ade80; }
+.stat-card--white  { --stat-accent: #94a3b8;          --stat-ink: #cbd5e1; }
+.stat-card--dark   { --stat-accent: #f87171;          --stat-ink: #fca5a5; }
+.stat-card__label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--db-text-soft);
+}
+.stat-card__value {
+  font-family: "Fraunces", serif;
+  font-size: clamp(2rem, 3.4vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.stat-card__sub {
+  align-self: flex-start;
+  padding: 0.2rem 0.65rem;
+  border-radius: 100px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--stat-ink);
+  background: color-mix(in srgb, var(--stat-accent) 16%, transparent);
+}
+.stat-card__go {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  color: var(--db-text-soft);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Panneaux ─────────────────────────────────────────────────────────────── */
+.panel {
+  background: var(--db-surface);
+  border: 1px solid var(--db-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 1.4rem;
+  border-bottom: 1px solid var(--db-border);
+}
+.panel__title {
+  font-family: "Fraunces", serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--db-text);
+}
+.panel__hint {
+  margin-top: 0.15rem;
+  font-size: 0.75rem;
+  color: var(--db-text-faint);
+}
+.link-more {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #ffb25e;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.link-more:hover {
+  text-decoration: underline;
+}
+
+/* ── Navigation latérale ──────────────────────────────────────────────────── */
+.nav-link:hover:not([aria-current="page"]) {
+  background: rgba(255, 255, 255, 0.07) !important;
+  color: #fff !important;
 }
 
 /* ── Animations ───────────────────────────────────────────────────────────── */
@@ -193,8 +377,9 @@ body {
   .declarations-mobile {
     display: flex !important;
   }
-  header[style] {
-    top: 56px !important;
+  .db-header {
+    top: var(--mobile-bar-h);
+    padding: 0.85rem 1rem;
   }
 }
 
@@ -219,5 +404,18 @@ body {
   }
   .declarations-mobile {
     display: none !important;
+  }
+}
+
+
+/* ── Accessibilité : mouvement réduit ─────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

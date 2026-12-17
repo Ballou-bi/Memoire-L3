@@ -184,7 +184,7 @@ export default async function AdminStatsPage() {
             >
               <h2
                 style={{
-                  fontFamily: "'Cormorant Garamond', serif",
+                  fontFamily: "'Fraunces', serif",
                   fontSize: "1.15rem",
                   fontWeight: 600,
                   color: "var(--bg-card)",
@@ -301,7 +301,7 @@ export default async function AdminStatsPage() {
             >
               <h2
                 style={{
-                  fontFamily: "'Cormorant Garamond', serif",
+                  fontFamily: "'Fraunces', serif",
                   fontSize: "1.15rem",
                   fontWeight: 600,
                   color: "var(--bg-card)",
@@ -363,7 +363,7 @@ export default async function AdminStatsPage() {
                           fontSize: "1.1rem",
                           fontWeight: 600,
                           color: "var(--ci-orange)",
-                          fontFamily: "'Cormorant Garamond', serif",
+                          fontFamily: "'Fraunces', serif",
                         }}
                       >
                         {o._count.validations}

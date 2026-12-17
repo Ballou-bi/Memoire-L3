@@ -381,7 +381,7 @@ export default async function OfficierDeclarationsPage({
                         display: "flex",
                         gap: "1rem",
                         fontSize: "0.78rem",
-                        color: "rgba(255,255,255,0.45)",
+                        color: "rgba(255,255,255,0.58)",
                         flexWrap: "wrap",
                       }}
                     >
@@ -392,7 +392,7 @@ export default async function OfficierDeclarationsPage({
                     <div
                       style={{
                         fontSize: "0.78rem",
-                        color: "rgba(255,255,255,0.45)",
+                        color: "rgba(255,255,255,0.58)",
                       }}
                     >
                       👤 {d.citoyen.prenom} {d.citoyen.nom}
@@ -490,7 +490,7 @@ export default async function OfficierDeclarationsPage({
                         alignItems: "center",
                         justifyContent: "center",
                         fontSize: "0.8rem",
-                        color: "rgba(255,255,255,0.3)",
+                        color: "rgba(255,255,255,0.58)",
                       }}
                     >
                       …
@@ -546,7 +546,7 @@ export default async function OfficierDeclarationsPage({
                 <span
                   style={{
                     fontSize: "0.72rem",
-                    color: "rgba(255,255,255,0.3)",
+                    color: "rgba(255,255,255,0.58)",
                     marginLeft: "0.5rem",
                   }}
                 >

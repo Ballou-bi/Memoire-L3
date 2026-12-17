@@ -307,7 +307,7 @@ export default async function AdminDeclarationDetailPage({ params }: Props) {
                   <div
                     style={{
                       fontSize: "0.72rem",
-                      color: "rgba(255,255,255,0.4)",
+                      color: "rgba(255,255,255,0.58)",
                       marginTop: "0.15rem",
                     }}
                   >

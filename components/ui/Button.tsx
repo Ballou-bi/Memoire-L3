@@ -15,11 +15,10 @@ const styles = {
     alignItems: "center",
     justifyContent: "center",
     gap: "0.5rem",
-    borderRadius: "2px",
-    fontFamily: "'DM Sans', sans-serif",
-    fontWeight: 500,
-    letterSpacing: "0.06em",
-    textTransform: "uppercase" as const,
+    borderRadius: "10px",
+    fontFamily: "inherit",
+    fontWeight: 600,
+    letterSpacing: "0.01em",
     textDecoration: "none",
     cursor: "pointer",
     border: "none",
@@ -27,12 +26,12 @@ const styles = {
     whiteSpace: "nowrap" as const,
   },
   sizes: {
-    sm: { fontSize: "0.72rem", padding: "0.5rem 1.2rem" },
-    md: { fontSize: "0.8rem", padding: "0.75rem 1.8rem" },
-    lg: { fontSize: "0.85rem", padding: "1rem 2.5rem" },
+    sm: { fontSize: "0.8rem", padding: "0.55rem 1.1rem", minHeight: "38px" },
+    md: { fontSize: "0.88rem", padding: "0.75rem 1.6rem", minHeight: "44px" },
+    lg: { fontSize: "0.95rem", padding: "0.95rem 2.2rem", minHeight: "48px" },
   },
   variants: {
-    primary: { background: "var(--gold)", color: "var(--navy)" },
+    primary: { background: "var(--ci-orange)", color: "#1a1206" },
     outline: {
       background: "transparent",
       color: "var(--cream)",
@@ -78,10 +77,16 @@ export default function Button({
   }
 
   return (
-    <button style={combinedStyle} disabled={disabled || loading} {...props}>
+    <button
+      style={combinedStyle}
+      disabled={disabled || loading}
+      aria-busy={loading || undefined}
+      {...props}
+    >
       {loading ? (
         <>
           <span
+            aria-hidden="true"
             style={{
               width: 12,
               height: 12,

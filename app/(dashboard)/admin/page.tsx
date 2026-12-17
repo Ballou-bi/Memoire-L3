@@ -96,12 +96,14 @@ export default async function AdminDashboard() {
             label="Total déclarations"
             value={totalDeclarations}
             color="orange"
+            href="/admin/declarations"
           />
           <StatsCard
             label="En attente"
             value={enAttente}
             color="white"
             sub="À traiter"
+            href="/admin/declarations"
           />
           <StatsCard
             label="Validées"
@@ -109,21 +111,29 @@ export default async function AdminDashboard() {
             color="green"
             sub={`${totalDeclarations > 0 ? Math.round((validees / totalDeclarations) * 100) : 0}%`}
           />
-          <StatsCard label="Rejetées" value={rejetees} color="dark" />
+          <StatsCard
+            label="Rejetées"
+            value={rejetees}
+            color="dark"
+            href="/admin/declarations"
+          />
           <StatsCard
             label="Extraits délivrés"
             value={totalExtraits}
             color="green"
+            href="/admin/extraits"
           />
           <StatsCard
             label="Citoyens inscrits"
             value={totalCitoyens}
             color="orange"
+            href="/admin/users"
           />
           <StatsCard
             label="Officiers actifs"
             value={totalOfficiers}
             color="white"
+            href="/admin/stats/officiers"
           />
         </div>
 
@@ -162,7 +172,7 @@ export default async function AdminDashboard() {
             >
               <h2
                 style={{
-                  fontFamily: "'Cormorant Garamond', serif",
+                  fontFamily: "'Fraunces', serif",
                   fontSize: "1.15rem",
                   fontWeight: 600,
                   color: "var(--bg-card)",
@@ -237,7 +247,7 @@ export default async function AdminDashboard() {
             >
               <h2
                 style={{
-                  fontFamily: "'Cormorant Garamond', serif",
+                  fontFamily: "'Fraunces', serif",
                   fontSize: "1.15rem",
                   fontWeight: 600,
                   color: "var(--bg-card)",
