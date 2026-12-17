@@ -8,6 +8,7 @@ import Header from "@/components/dashboard/Header";
 import { StatusBadge } from "@/components/ui";
 import { formatDate } from "@/lib/utils";
 import ValidateActions from "./ValidateActions";
+import Image from "next/image";
 import type { Metadata } from "next";
 
 interface Props {
@@ -51,13 +52,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
       >
         {label}
       </div>
-      <div
-        style={{
-          fontSize: "0.875rem",
-          color: "white",
-          fontWeight: 400,
-        }}
-      >
+      <div style={{ fontSize: "0.875rem", color: "white", fontWeight: 400 }}>
         {value}
       </div>
     </div>
@@ -78,7 +73,6 @@ export default async function OfficierDeclarationPage({ params }: Props) {
         overflow: "hidden",
       }}
     >
-      {/* Header section */}
       <div
         style={{
           padding: "1rem 1.5rem",
@@ -112,6 +106,8 @@ export default async function OfficierDeclarationPage({ params }: Props) {
       <div style={{ padding: "1.25rem 1.5rem" }}>{children}</div>
     </div>
   );
+
+  const photos: string[] = declaration.photoUrls ?? [];
 
   return (
     <>
@@ -199,15 +195,12 @@ export default async function OfficierDeclarationPage({ params }: Props) {
                   value={declaration.residencePere ?? "—"}
                 />
               </div>
-
-              {/* Séparateur */}
               <div
                 style={{
                   borderTop: "1px solid rgba(255,255,255,0.06)",
                   marginBottom: "1.25rem",
                 }}
               />
-
               {/* ── Mère ── */}
               <div
                 style={{
@@ -246,6 +239,114 @@ export default async function OfficierDeclarationPage({ params }: Props) {
                 />
               </div>
             </SectionCard>
+
+            {/* ── Photos du certificat médical ── */}
+            {photos.length > 0 && (
+              <SectionCard title="Photos du certificat médical de naissance">
+                <div
+                  style={{
+                    marginBottom: "0.75rem",
+                    fontSize: "0.78rem",
+                    color: "rgba(255,255,255,0.45)",
+                    lineHeight: 1.5,
+                  }}
+                >
+                  Vérifiez que les informations déclarées correspondent aux
+                  documents fournis par le citoyen.
+                </div>
+                <div
+                  style={{
+                    display: "grid",
+                    gridTemplateColumns:
+                      "repeat(auto-fill, minmax(200px, 1fr))",
+                    gap: "0.75rem",
+                  }}
+                >
+                  {photos.map((url, i) => (
+                    <a
+                      key={i}
+                      href={url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={`Photo ${i + 1} — cliquez pour agrandir`}
+                      style={{
+                        display: "block",
+                        position: "relative",
+                        width: "100%",
+                        paddingBottom: "75%",
+                        borderRadius: "8px",
+                        overflow: "hidden",
+                        border: "1px solid rgba(255,255,255,0.1)",
+                        background: "rgba(255,255,255,0.03)",
+                        cursor: "pointer",
+                        transition: "border-color 0.15s",
+                      }}
+                    >
+                      {url.startsWith("data:image") ? (
+                        /* eslint-disable-next-line @next/next/no-img-element */
+                        <img
+                          src={url}
+                          alt={`Certificat médical — photo ${i + 1}`}
+                          style={{
+                            position: "absolute",
+                            inset: 0,
+                            width: "100%",
+                            height: "100%",
+                            objectFit: "cover",
+                          }}
+                        />
+                      ) : (
+                        <Image
+                          src={url}
+                          alt={`Certificat médical — photo ${i + 1}`}
+                          fill
+                          style={{ objectFit: "cover" }}
+                          unoptimized
+                        />
+                      )}
+                      {/* Overlay numéro */}
+                      <div
+                        style={{
+                          position: "absolute",
+                          bottom: 6,
+                          right: 8,
+                          fontSize: "0.65rem",
+                          color: "rgba(255,255,255,0.6)",
+                          background: "rgba(0,0,0,0.5)",
+                          padding: "1px 6px",
+                          borderRadius: "4px",
+                        }}
+                      >
+                        {i + 1}/{photos.length}
+                      </div>
+                    </a>
+                  ))}
+                </div>
+                <div
+                  style={{
+                    marginTop: "0.75rem",
+                    fontSize: "0.72rem",
+                    color: "rgba(255,255,255,0.3)",
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "5px",
+                  }}
+                >
+                  <svg
+                    width="12"
+                    height="12"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                  >
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.35-4.35" />
+                  </svg>
+                  Cliquez sur une photo pour l&apos;ouvrir en grand
+                </div>
+              </SectionCard>
+            )}
 
             <SectionCard title="Citoyen déclarant">
               <div
