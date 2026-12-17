@@ -184,9 +184,8 @@ export default async function AdminDashboard() {
                 href="/admin/declarations"
                 style={{
                   fontSize: "0.75rem",
-                  color: "var(--db-text)",
+                  color: "var(--db-text-soft)",
                   textDecoration: "none",
-                  opacity: 0.8,
                 }}
               >
                 Voir tout →
@@ -194,8 +193,8 @@ export default async function AdminDashboard() {
             </div>
             <div
               style={{
-                border: "1px solid rgba(201,168,76,0.1)",
-                borderRadius: "4px",
+                border: "1px solid var(--db-border)",
+                borderRadius: "8px",
                 overflow: "hidden",
               }}
             >
@@ -220,10 +219,9 @@ export default async function AdminDashboard() {
                     </div>
                     <div
                       style={{
-                        fontSize: "0.72rem",
-                        opacity: 0.45,
+                        fontSize: "0.78rem",
                         marginTop: "0.15rem",
-                        color: "var(--db-text)",
+                        color: "var(--db-text-faint)",
                       }}
                     >
                       par {d.citoyen.prenom} {d.citoyen.nom} ·{" "}
@@ -259,9 +257,8 @@ export default async function AdminDashboard() {
                 href="/admin/users"
                 style={{
                   fontSize: "0.75rem",
-                  color: "var(--db-text)",
+                  color: "var(--db-text-soft)",
                   textDecoration: "none",
-                  opacity: 0.8,
                 }}
               >
                 Gérer →
@@ -269,8 +266,8 @@ export default async function AdminDashboard() {
             </div>
             <div
               style={{
-                border: "1px solid rgba(201,168,76,0.1)",
-                borderRadius: "4px",
+                border: "1px solid var(--db-border)",
+                borderRadius: "8px",
                 overflow: "hidden",
               }}
             >
@@ -295,12 +292,11 @@ export default async function AdminDashboard() {
                     </div>
                     <div
                       style={{
-                        fontSize: "0.72rem",
-                        opacity: 0.45,
+                        fontSize: "0.78rem",
                         overflow: "hidden",
                         textOverflow: "ellipsis",
                         whiteSpace: "nowrap",
-                        color: "var(--db-text)",
+                        color: "var(--db-text-faint)",
                       }}
                     >
                       {u.email}
@@ -308,10 +304,10 @@ export default async function AdminDashboard() {
                   </div>
                   <span
                     style={{
-                      fontSize: "0.68rem",
+                      fontSize: "0.78rem",
                       letterSpacing: "0",
                       padding: "0.2rem 0.6rem",
-                      borderRadius: "2px",
+                      borderRadius: "8px",
                       background:
                         u.role === "ADMIN"
                           ? "rgba(239,68,68,0.1)"

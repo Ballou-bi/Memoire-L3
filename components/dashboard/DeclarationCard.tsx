@@ -107,10 +107,9 @@ export default function DeclarationCard({
           <div style={{ textAlign: "right", flexShrink: 0 }}>
             <div
               style={{
-                fontSize: "0.62rem",
+                fontSize: "0.78rem",
                 letterSpacing: "0",
                 color: "#a85a00",
-                opacity: 0.7,
                 marginBottom: "0.2rem",
               }}
             >
@@ -128,7 +127,7 @@ export default function DeclarationCard({
         <div style={{ textAlign: "center", flexShrink: 0 }}>
           <div
             style={{
-              fontSize: "0.62rem",
+              fontSize: "0.78rem",
               letterSpacing: "0",
               color: "var(--db-text-soft)",
               marginBottom: "0.2rem",
@@ -140,7 +139,7 @@ export default function DeclarationCard({
             style={{
               fontSize: "0.95rem",
               fontWeight: 600,
-              color: "#009a44",
+              color: "var(--db-green)",
             }}
           >
             {extraitsCount}
@@ -152,7 +151,6 @@ export default function DeclarationCard({
         <span
           style={{
             color: "#a85a00",
-            opacity: 0.6,
             fontSize: "0.9rem",
             flexShrink: 0,
           }}

@@ -66,9 +66,8 @@ export default async function AdminOfficiersStatsPage() {
             href="/admin/stats"
             style={{
               fontSize: "0.78rem",
-              color: "var(--ci-orange)",
+              color: "var(--db-orange-ink)",
               textDecoration: "none",
-              opacity: 0.8,
             }}
           >
             ← Retour aux statistiques
@@ -78,11 +77,10 @@ export default async function AdminOfficiersStatsPage() {
         {officiersStats.length === 0 ? (
           <div
             style={{
-              border: "1px solid rgba(201,168,76,0.1)",
-              borderRadius: "4px",
+              border: "1px solid var(--db-border)",
+              borderRadius: "8px",
               padding: "3rem",
               textAlign: "center",
-              opacity: 0.5,
               fontSize: "0.85rem",
             }}
           >

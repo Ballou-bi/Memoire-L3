@@ -167,8 +167,8 @@ export default async function AdminUsersPage({ searchParams }: Props) {
         <div
           className="users-table"
           style={{
-            border: "1px solid rgba(201,168,76,0.1)",
-            borderRadius: "4px",
+            border: "1px solid var(--db-border)",
+            borderRadius: "8px",
             overflow: "visible",
           }}
         >
@@ -191,7 +191,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
             <thead>
               <tr
                 style={{
-                  borderBottom: "1px solid rgba(201,168,76,0.1)",
+                  borderBottom: "1px solid var(--db-border)",
                   background: "var(--db-surface-2)",
                 }}
               >
@@ -208,10 +208,9 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     style={{
                       padding: "0.75rem 1rem",
                       textAlign: "left",
-                      fontSize: "0.62rem",
+                      fontSize: "0.78rem",
                       letterSpacing: "0",
-                      color: "var(--db-text)",
-                      opacity: 0.7,
+                      color: "var(--db-text-soft)",
                       fontWeight: 500,
                       whiteSpace: "nowrap",
                       overflow: "hidden",
@@ -250,8 +249,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     {u.id === user.id && (
                       <span
                         style={{
-                          fontSize: "0.65rem",
-                          opacity: 0.45,
+                          fontSize: "0.78rem",
                           marginLeft: "0.5rem",
                         }}
                       >
@@ -263,7 +261,6 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     style={{
                       padding: "0.875rem 1rem",
                       fontSize: "0.8rem",
-                      opacity: 0.6,
                       overflow: "hidden",
                       textOverflow: "ellipsis",
                       whiteSpace: "nowrap",
@@ -274,10 +271,10 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                   <td style={{ padding: "0.875rem 1rem" }}>
                     <span
                       style={{
-                        fontSize: "0.68rem",
+                        fontSize: "0.78rem",
                         letterSpacing: "0",
                         padding: "0.2rem 0.65rem",
-                        borderRadius: "2px",
+                        borderRadius: "8px",
                         background: roleBg(u.role),
                         color: roleColor(u.role),
                         border: `1px solid ${roleBorder(u.role)}`,
@@ -299,7 +296,6 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     style={{
                       padding: "0.875rem 1rem",
                       fontSize: "0.78rem",
-                      opacity: 0.45,
                       whiteSpace: "nowrap",
                     }}
                   >
@@ -318,7 +314,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                         currentRole={u.role as "CITOYEN" | "OFFICIER" | "ADMIN"}
                       />
                     ) : (
-                      <span style={{ fontSize: "0.72rem", opacity: 0.3 }}>
+                      <span style={{ fontSize: "0.78rem" }}>
                         —
                       </span>
                     )}
@@ -406,7 +402,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                         {u.id === user.id && (
                           <span
                             style={{
-                              fontSize: "0.62rem",
+                              fontSize: "0.78rem",
                               color: "var(--db-text-soft)",
                             }}
                           >
@@ -430,7 +426,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
 
                     <span
                       style={{
-                        fontSize: "0.65rem",
+                        fontSize: "0.78rem",
                         letterSpacing: "0",
                         padding: "0.25rem 0.7rem",
                         borderRadius: "20px",
@@ -477,7 +473,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                       </span>
                       <span
                         style={{
-                          fontSize: "0.62rem",
+                          fontSize: "0.78rem",
                           color: "var(--db-text-soft)",
                           letterSpacing: "0",
                         }}
@@ -500,7 +496,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     >
                       <span
                         style={{
-                          fontSize: "0.62rem",
+                          fontSize: "0.78rem",
                           color: "var(--db-text-soft)",
                           letterSpacing: "0",
                         }}
@@ -529,7 +525,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     >
                       <div
                         style={{
-                          fontSize: "0.62rem",
+                          fontSize: "0.78rem",
                           letterSpacing: "0",
                           color: "var(--db-text-soft)",
                           marginBottom: "0.5rem",
@@ -570,12 +566,12 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                   height: "32px",
                   display: "flex",
                   alignItems: "center",
-                  borderRadius: "2px",
+                  borderRadius: "8px",
                   fontSize: "0.8rem",
                   textDecoration: "none",
                   background: "var(--db-surface-2)",
                   color: "var(--db-text)",
-                  border: "1px solid rgba(201,168,76,0.2)",
+                  border: "1px solid var(--db-border)",
                 }}
               >
                 ← Préc.
@@ -608,7 +604,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
-                    borderRadius: "2px",
+                    borderRadius: "8px",
                     fontSize: "0.8rem",
                     textDecoration: "none",
                     background:
@@ -634,12 +630,12 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                   height: "32px",
                   display: "flex",
                   alignItems: "center",
-                  borderRadius: "2px",
+                  borderRadius: "8px",
                   fontSize: "0.8rem",
                   textDecoration: "none",
                   background: "var(--db-surface-2)",
                   color: "var(--db-text)",
-                  border: "1px solid rgba(201,168,76,0.2)",
+                  border: "1px solid var(--db-border)",
                 }}
               >
                 Suiv. →
@@ -648,7 +644,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
 
             <span
               style={{
-                fontSize: "0.72rem",
+                fontSize: "0.78rem",
                 color: "var(--db-text-soft)",
                 marginLeft: "0.5rem",
               }}

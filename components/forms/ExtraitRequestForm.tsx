@@ -72,7 +72,7 @@ export default function ExtraitRequestForm({
             justifyContent: "center",
             margin: "0 auto 1rem",
             fontSize: "1.1rem",
-            color: "#009a44",
+            color: "var(--db-green)",
           }}
         >
           ✓

@@ -78,10 +78,9 @@ export default async function AdminStatsPage() {
         <div style={{ marginBottom: "0.75rem" }}>
           <span
             style={{
-              fontSize: "0.65rem",
+              fontSize: "0.78rem",
               letterSpacing: "0",
-              color: "var(--db-text)",
-              opacity: 0.7,
+              color: "var(--db-text-soft)",
             }}
           >
             Déclarations
@@ -121,10 +120,9 @@ export default async function AdminStatsPage() {
         <div style={{ marginBottom: "0.75rem" }}>
           <span
             style={{
-              fontSize: "0.65rem",
+              fontSize: "0.78rem",
               letterSpacing: "0",
-              color: "var(--db-text)",
-              opacity: 0.7,
+              color: "var(--db-text-soft)",
             }}
           >
             Utilisateurs & extraits
@@ -194,9 +192,8 @@ export default async function AdminStatsPage() {
                 href="/admin/declarations"
                 style={{
                   fontSize: "0.75rem",
-                  color: "var(--ci-orange)",
+                  color: "var(--db-orange-ink)",
                   textDecoration: "none",
-                  opacity: 0.85,
                 }}
               >
                 Voir tout →
@@ -204,8 +201,8 @@ export default async function AdminStatsPage() {
             </div>
             <div
               style={{
-                border: "1px solid rgba(201,168,76,0.1)",
-                borderRadius: "4px",
+                border: "1px solid var(--db-border)",
+                borderRadius: "8px",
                 overflow: "hidden",
                 color: "var(--db-text)",
               }}
@@ -215,9 +212,8 @@ export default async function AdminStatsPage() {
                   style={{
                     padding: "2rem",
                     textAlign: "center",
-                    opacity: 0.4,
                     fontSize: "0.82rem",
-                    color: "var(--db-text)",
+                    color: "var(--db-text-faint)",
                   }}
                 >
                   Aucune déclaration
@@ -244,8 +240,7 @@ export default async function AdminStatsPage() {
                       </div>
                       <div
                         style={{
-                          fontSize: "0.72rem",
-                          opacity: 0.45,
+                          fontSize: "0.78rem",
                           marginTop: "0.1rem",
                         }}
                       >
@@ -255,10 +250,10 @@ export default async function AdminStatsPage() {
                     </div>
                     <span
                       style={{
-                        fontSize: "0.68rem",
+                        fontSize: "0.78rem",
                         letterSpacing: "0",
                         padding: "0.2rem 0.6rem",
-                        borderRadius: "2px",
+                        borderRadius: "8px",
                         flexShrink: 0,
                         background:
                           d.statut === "VALIDEE"
@@ -310,9 +305,8 @@ export default async function AdminStatsPage() {
                 href="/admin/stats/officiers" // ← au lieu de /admin/users?role=OFFICIER
                 style={{
                   fontSize: "0.75rem",
-                  color: "var(--ci-orange)",
+                  color: "var(--db-orange-ink)",
                   textDecoration: "none",
-                  opacity: 0.85,
                 }}
               >
                 Gérer →
@@ -320,8 +314,8 @@ export default async function AdminStatsPage() {
             </div>
             <div
               style={{
-                border: "1px solid rgba(201,168,76,0.1)",
-                borderRadius: "4px",
+                border: "1px solid var(--db-border)",
+                borderRadius: "8px",
                 overflow: "hidden",
               }}
             >
@@ -330,7 +324,6 @@ export default async function AdminStatsPage() {
                   style={{
                     padding: "2rem",
                     textAlign: "center",
-                    opacity: 0.4,
                     fontSize: "0.82rem",
                   }}
                 >
@@ -359,7 +352,7 @@ export default async function AdminStatsPage() {
                         style={{
                           fontSize: "1.1rem",
                           fontWeight: 600,
-                          color: "var(--ci-orange)",
+                          color: "var(--db-orange-ink)",
                           fontFamily: "inherit",
                         }}
                       >
@@ -367,8 +360,7 @@ export default async function AdminStatsPage() {
                       </div>
                       <div
                         style={{
-                          fontSize: "0.65rem",
-                          opacity: 0.4,
+                          fontSize: "0.78rem",
                           letterSpacing: "0",
                         }}
                       >

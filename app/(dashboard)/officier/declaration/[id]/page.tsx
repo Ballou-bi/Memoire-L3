@@ -40,10 +40,9 @@ export default async function OfficierDeclarationPage({ params }: Props) {
     <div>
       <div
         style={{
-          fontSize: "0.6rem",
+          fontSize: "0.78rem",
           letterSpacing: "0",
           color: "#a85a00",
-          opacity: 0.8,
           marginBottom: "0.35rem",
           fontWeight: 600,
         }}
@@ -92,13 +91,13 @@ export default async function OfficierDeclarationPage({ params }: Props) {
             width: "3px",
             height: "14px",
             background: "#f97316",
-            borderRadius: "2px",
+            borderRadius: "8px",
             flexShrink: 0,
           }}
         />
         <span
           style={{
-            fontSize: "0.65rem",
+            fontSize: "0.78rem",
             letterSpacing: "0",
             color: "var(--db-text-soft)",
             fontWeight: 600,
@@ -162,9 +161,9 @@ export default async function OfficierDeclarationPage({ params }: Props) {
               {/* ── Père ── */}
               <div
                 style={{
-                  fontSize: "0.62rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
-                  color: "#009a44",
+                  color: "var(--db-green)",
                   fontWeight: 600,
                   marginBottom: "0.875rem",
                 }}
@@ -208,9 +207,9 @@ export default async function OfficierDeclarationPage({ params }: Props) {
               {/* ── Mère ── */}
               <div
                 style={{
-                  fontSize: "0.62rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
-                  color: "#009a44",
+                  color: "var(--db-green)",
                   fontWeight: 600,
                   marginBottom: "0.875rem",
                 }}
@@ -309,7 +308,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
                   </div>
                   <div
                     style={{
-                      fontSize: "0.72rem",
+                      fontSize: "0.78rem",
                       color: "var(--db-text-soft)",
                       marginTop: "0.15rem",
                     }}

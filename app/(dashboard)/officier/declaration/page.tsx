@@ -153,8 +153,8 @@ export default async function OfficierDeclarationsPage({
             <div
               className="decl-table"
               style={{
-                border: "1px solid rgba(201,168,76,0.1)",
-                borderRadius: "4px",
+                border: "1px solid var(--db-border)",
+                borderRadius: "8px",
                 overflow: "hidden",
               }}
             >
@@ -177,7 +177,7 @@ export default async function OfficierDeclarationsPage({
                 <thead>
                   <tr
                     style={{
-                      borderBottom: "1px solid rgba(201,168,76,0.1)",
+                      borderBottom: "1px solid var(--db-border)",
                       background: "var(--db-surface-2)",
                     }}
                   >
@@ -195,10 +195,9 @@ export default async function OfficierDeclarationsPage({
                         style={{
                           padding: "0.75rem 1rem",
                           textAlign: h === "Action" ? "center" : "left",
-                          fontSize: "0.62rem",
+                          fontSize: "0.78rem",
                           letterSpacing: "0",
-                          color: "var(--db-text)",
-                          opacity: 0.7,
+                          color: "var(--db-text-soft)",
                           fontWeight: 500,
                           whiteSpace: "nowrap",
                           overflow: "hidden",
@@ -238,7 +237,6 @@ export default async function OfficierDeclarationsPage({
                         style={{
                           padding: "0.875rem 1rem",
                           fontSize: "0.8rem",
-                          opacity: 0.65,
                           whiteSpace: "nowrap",
                           overflow: "hidden",
                           textOverflow: "ellipsis",
@@ -250,11 +248,10 @@ export default async function OfficierDeclarationsPage({
                         style={{
                           padding: "0.875rem 1rem",
                           fontSize: "0.8rem",
-                          opacity: 0.65,
                           whiteSpace: "nowrap",
                           overflow: "hidden",
                           textOverflow: "ellipsis",
-                          color: "var(--db-text)",
+                          color: "var(--db-text-soft)",
                         }}
                       >
                         {d.lieuNaissance}
@@ -263,7 +260,6 @@ export default async function OfficierDeclarationsPage({
                         style={{
                           padding: "0.875rem 1rem",
                           fontSize: "0.8rem",
-                          opacity: 0.65,
                           whiteSpace: "nowrap",
                           overflow: "hidden",
                           textOverflow: "ellipsis",
@@ -277,8 +273,8 @@ export default async function OfficierDeclarationsPage({
                       <td
                         style={{
                           padding: "0.875rem 1rem",
-                          fontSize: "0.72rem",
-                          color: "#009a44",
+                          fontSize: "0.78rem",
+                          color: "var(--db-green)",
                           fontWeight: 500,
                           whiteSpace: "nowrap",
                           overflow: "hidden",
@@ -303,9 +299,9 @@ export default async function OfficierDeclarationsPage({
                               border: "1px solid rgba(247,127,0,0.3)",
                               color: "#a85a00",
                               padding: "0.3rem 0.75rem",
-                              borderRadius: "2px",
+                              borderRadius: "8px",
                               textDecoration: "none",
-                              fontSize: "0.72rem",
+                              fontSize: "0.78rem",
                               fontWeight: 500,
                               letterSpacing: "0",
                               whiteSpace: "nowrap",
@@ -320,7 +316,6 @@ export default async function OfficierDeclarationsPage({
                               fontSize: "0.75rem",
                               color: "#a85a00",
                               textDecoration: "none",
-                              opacity: 0.5,
                               whiteSpace: "nowrap",
                             }}
                           >
@@ -345,7 +340,7 @@ export default async function OfficierDeclarationsPage({
                   <div
                     style={{
                       background: "var(--db-surface-2)",
-                      border: "1px solid rgba(201,168,76,0.12)",
+                      border: "1px solid var(--db-border)",
                       borderRadius: "12px",
                       padding: "1rem 1.25rem",
                       display: "flex",
@@ -405,8 +400,8 @@ export default async function OfficierDeclarationsPage({
                     >
                       <span
                         style={{
-                          fontSize: "0.72rem",
-                          color: "#009a44",
+                          fontSize: "0.78rem",
+                          color: "var(--db-green)",
                           fontFamily: "monospace",
                           fontWeight: 500,
                         }}
@@ -421,7 +416,7 @@ export default async function OfficierDeclarationsPage({
                             color: "#a85a00",
                             padding: "0.3rem 0.875rem",
                             borderRadius: "6px",
-                            fontSize: "0.72rem",
+                            fontSize: "0.78rem",
                             fontWeight: 600,
                           }}
                         >
@@ -430,9 +425,8 @@ export default async function OfficierDeclarationsPage({
                       ) : (
                         <span
                           style={{
-                            fontSize: "0.72rem",
+                            fontSize: "0.78rem",
                             color: "#a85a00",
-                            opacity: 0.5,
                           }}
                         >
                           Voir →
@@ -464,12 +458,12 @@ export default async function OfficierDeclarationsPage({
                       height: "32px",
                       display: "flex",
                       alignItems: "center",
-                      borderRadius: "2px",
+                      borderRadius: "8px",
                       fontSize: "0.8rem",
                       textDecoration: "none",
                       background: "var(--db-surface-2)",
                       color: "var(--db-text)",
-                      border: "1px solid rgba(201,168,76,0.2)",
+                      border: "1px solid var(--db-border)",
                     }}
                   >
                     ← Préc.
@@ -502,7 +496,7 @@ export default async function OfficierDeclarationsPage({
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
-                        borderRadius: "2px",
+                        borderRadius: "8px",
                         fontSize: "0.8rem",
                         textDecoration: "none",
                         background:
@@ -528,12 +522,12 @@ export default async function OfficierDeclarationsPage({
                       height: "32px",
                       display: "flex",
                       alignItems: "center",
-                      borderRadius: "2px",
+                      borderRadius: "8px",
                       fontSize: "0.8rem",
                       textDecoration: "none",
                       background: "var(--db-surface-2)",
                       color: "var(--db-text)",
-                      border: "1px solid rgba(201,168,76,0.2)",
+                      border: "1px solid var(--db-border)",
                     }}
                   >
                     Suiv. →
@@ -542,7 +536,7 @@ export default async function OfficierDeclarationsPage({
 
                 <span
                   style={{
-                    fontSize: "0.72rem",
+                    fontSize: "0.78rem",
                     color: "var(--db-text-soft)",
                     marginLeft: "0.5rem",
                   }}

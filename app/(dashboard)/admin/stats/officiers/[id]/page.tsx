@@ -59,7 +59,7 @@ function StatBox({
       </div>
       <div
         style={{
-          fontSize: "0.6rem",
+          fontSize: "0.78rem",
           letterSpacing: "0",
           color: "var(--db-text-soft)",
         }}
@@ -80,7 +80,7 @@ function DeclarationTable({
   return (
     <div
       style={{
-        border: "1px solid rgba(201,168,76,0.1)",
+        border: "1px solid var(--db-border)",
         borderRadius: "8px",
         overflow: "hidden",
       }}
@@ -90,7 +90,6 @@ function DeclarationTable({
           style={{
             padding: "2rem",
             textAlign: "center",
-            opacity: 0.4,
             fontSize: "0.82rem",
           }}
         >
@@ -125,7 +124,7 @@ function DeclarationTable({
               </div>
               <div
                 style={{
-                  fontSize: "0.72rem",
+                  fontSize: "0.78rem",
                   color: "var(--db-text-soft)",
                   marginBottom: showMotif && d.motifRejet ? "0.4rem" : 0,
                 }}
@@ -136,7 +135,7 @@ function DeclarationTable({
               {showMotif && d.motifRejet && (
                 <div
                   style={{
-                    fontSize: "0.72rem",
+                    fontSize: "0.78rem",
                     color: "#b42318",
                     background: "rgba(239,68,68,0.06)",
                     border: "1px solid rgba(239,68,68,0.15)",
@@ -157,8 +156,8 @@ function DeclarationTable({
               {d.acte && (
                 <div
                   style={{
-                    fontSize: "0.65rem",
-                    color: "#009a44",
+                    fontSize: "0.78rem",
+                    color: "var(--db-green)",
                     fontFamily: "monospace",
                     fontWeight: 500,
                     marginBottom: "0.2rem",
@@ -170,10 +169,9 @@ function DeclarationTable({
               <Link
                 href={`/admin/declarations/${d.id}`}
                 style={{
-                  fontSize: "0.68rem",
+                  fontSize: "0.78rem",
                   color: "#a85a00",
                   textDecoration: "none",
-                  opacity: 0.7,
                 }}
               >
                 Voir →
@@ -237,9 +235,8 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
             href="/admin/stats/officiers"
             style={{
               fontSize: "0.78rem",
-              color: "var(--ci-orange)",
+              color: "var(--db-orange-ink)",
               textDecoration: "none",
-              opacity: 0.8,
             }}
           >
             ← Retour à la performance
@@ -292,7 +289,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
             style={{
               display: "flex",
               justifyContent: "space-between",
-              fontSize: "0.65rem",
+              fontSize: "0.78rem",
               color: "var(--db-text-soft)",
               marginBottom: "0.4rem",
               letterSpacing: "0",
@@ -338,7 +335,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
                   width: "3px",
                   height: "14px",
                   background: "#009a44",
-                  borderRadius: "2px",
+                  borderRadius: "8px",
                 }}
               />
               <h2
@@ -371,7 +368,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
                   width: "3px",
                   height: "14px",
                   background: "#ef4444",
-                  borderRadius: "2px",
+                  borderRadius: "8px",
                 }}
               />
               <h2
@@ -405,7 +402,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
                     width: "3px",
                     height: "14px",
                     background: "#f77f00",
-                    borderRadius: "2px",
+                    borderRadius: "8px",
                   }}
                 />
                 <h2

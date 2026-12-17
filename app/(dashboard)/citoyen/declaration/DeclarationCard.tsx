@@ -33,8 +33,8 @@ export default function DeclarationCard({
       <div
         style={{
           background: "var(--db-surface-2)",
-          border: "1px solid rgba(201,168,76,0.1)",
-          borderRadius: "4px",
+          border: "1px solid var(--db-border)",
+          borderRadius: "8px",
           padding: "1.25rem 1.5rem",
           display: "flex",
           alignItems: "center",
@@ -55,12 +55,12 @@ export default function DeclarationCard({
             width: "44px",
             height: "44px",
             flexShrink: 0,
-            border: "1px solid rgba(201,168,76,0.2)",
+            border: "1px solid var(--db-border)",
             borderRadius: "50%",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
-            color: "var( --ci-orange)",
+            color: "var(--db-orange-ink)",
             fontSize: "1.1rem",
           }}
         >
@@ -78,7 +78,7 @@ export default function DeclarationCard({
           >
             {prenomEnfant} {nomEnfant}
           </div>
-          <div style={{ fontSize: "0.78rem", opacity: 0.5 }}>
+          <div style={{ fontSize: "0.78rem" }}>
             Né(e) le {formatDate(dateNaissance)} à {lieuNaissance}
           </div>
         </div>
@@ -88,10 +88,9 @@ export default function DeclarationCard({
           <div style={{ textAlign: "right", flexShrink: 0 }}>
             <div
               style={{
-                fontSize: "0.65rem",
+                fontSize: "0.78rem",
                 letterSpacing: "0",
                 color: "var(--db-gold)",
-                opacity: 0.6,
                 marginBottom: "0.2rem",
               }}
             >
@@ -107,9 +106,8 @@ export default function DeclarationCard({
         <div style={{ textAlign: "center", flexShrink: 0 }}>
           <div
             style={{
-              fontSize: "0.65rem",
+              fontSize: "0.78rem",
               letterSpacing: "0",
-              opacity: 0.45,
               marginBottom: "0.2rem",
             }}
           >
@@ -130,8 +128,7 @@ export default function DeclarationCard({
 
         <span
           style={{
-            color: "var(--db-text)",
-            opacity: 0.6,
+            color: "var(--db-text-soft)",
             fontSize: "0.9rem",
             flexShrink: 0,
           }}

@@ -121,15 +121,14 @@ export default function DeclarationForm() {
       style={{
         marginBottom: "1.25rem",
         paddingBottom: "0.75rem",
-        borderBottom: "1px solid rgba(201,168,76,0.1)",
+        borderBottom: "1px solid var(--db-border)",
       }}
     >
       <span
         style={{
-          fontSize: "0.65rem",
+          fontSize: "0.78rem",
           letterSpacing: "0",
-          color: "var(--ci-orange)",
-          opacity: 0.8,
+          color: "var(--db-orange-ink)",
         }}
       >
         {t}
@@ -292,7 +291,7 @@ export default function DeclarationForm() {
           style={{
             background: "rgba(239,68,68,0.08)",
             border: "1px solid rgba(239,68,68,0.3)",
-            borderRadius: "4px",
+            borderRadius: "8px",
             padding: "0.875rem 1rem",
             fontSize: "0.82rem",
             color: "#b42318",

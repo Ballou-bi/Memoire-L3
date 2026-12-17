@@ -249,7 +249,7 @@ export default async function OfficierDashboard() {
               </h2>
               <p
                 style={{
-                  fontSize: "0.73rem",
+                  fontSize: "0.78rem",
                   color: "var(--db-text-soft)",
                   margin: "0.2rem 0 0",
                 }}
@@ -264,7 +264,7 @@ export default async function OfficierDashboard() {
                   background: "rgba(249,115,22,0.15)",
                   color: "#a85a00",
                   border: "1px solid rgba(249,115,22,0.3)",
-                  fontSize: "0.72rem",
+                  fontSize: "0.78rem",
                   fontWeight: 600,
                   padding: "0.25rem 0.75rem",
                   borderRadius: "20px",
@@ -319,7 +319,7 @@ export default async function OfficierDashboard() {
                   <div
                     key={h}
                     style={{
-                      fontSize: "0.6rem",
+                      fontSize: "0.78rem",
                       letterSpacing: "0",
                       color: "var(--db-text-soft)",
                       fontWeight: 600,

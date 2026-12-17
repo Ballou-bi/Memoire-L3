@@ -62,13 +62,12 @@ export default function ValidateActions({
       <Card style={{ padding: "1.5rem" }}>
         <div
           style={{
-            fontSize: "0.65rem",
+            fontSize: "0.78rem",
             letterSpacing: "0",
-            color: "var(--ci-orange)",
-            opacity: 0.7,
+            color: "var(--db-orange-ink)",
             marginBottom: "1rem",
             paddingBottom: "0.75rem",
-            borderBottom: "1px solid rgba(201,168,76,0.1)",
+            borderBottom: "1px solid var(--db-border)",
           }}
         >
           Décision rendue
@@ -76,9 +75,8 @@ export default function ValidateActions({
         <div
           style={{
             fontSize: "0.82rem",
-            opacity: 0.6,
             lineHeight: 1.7,
-            color: "var(--db-text)",
+            color: "var(--db-text-soft)",
           }}
         >
           {statut === "VALIDEE"
@@ -102,13 +100,12 @@ export default function ValidateActions({
     <Card style={{ padding: "1.5rem" }}>
       <div
         style={{
-          fontSize: "0.65rem",
+          fontSize: "0.78rem",
           letterSpacing: "0",
-          color: "var(--ci-orange)",
-          opacity: 0.7,
+          color: "var(--db-orange-ink)",
           marginBottom: "1.25rem",
           paddingBottom: "0.75rem",
-          borderBottom: "1px solid rgba(201,168,76,0.1)",
+          borderBottom: "1px solid var(--db-border)",
         }}
       >
         Décision de l&#39;officier
@@ -121,10 +118,9 @@ export default function ValidateActions({
           <p
             style={{
               fontSize: "0.8rem",
-              opacity: 0.6,
               marginBottom: "0.5rem",
               lineHeight: 1.6,
-              color: "var(--db-text)",
+              color: "var(--db-text-soft)",
             }}
           >
             Après examen du dossier, choisissez une décision :
@@ -148,7 +144,7 @@ export default function ValidateActions({
           <div
             style={{
               padding: "0.75rem 1rem",
-              borderRadius: "4px",
+              borderRadius: "8px",
               background:
                 action === "VALIDER"
                   ? "rgba(34,197,94,0.08)"

@@ -56,8 +56,8 @@ export default async function CitoyenExtraitsPage() {
                 key={e.id}
                 style={{
                   background: "var(--db-surface-2)",
-                  border: "1px solid rgba(201,168,76,0.1)",
-                  borderRadius: "4px",
+                  border: "1px solid var(--db-border)",
+                  borderRadius: "8px",
                   padding: "1.5rem",
                   position: "relative",
                   overflow: "hidden",
@@ -96,7 +96,6 @@ export default async function CitoyenExtraitsPage() {
                 <div
                   style={{
                     fontSize: "0.78rem",
-                    opacity: 0.5,
                     marginBottom: "0.5rem",
                     color: "var(--warning)",
                   }}
@@ -108,9 +107,8 @@ export default async function CitoyenExtraitsPage() {
                 {e.declaration.acte && (
                   <div
                     style={{
-                      fontSize: "0.72rem",
-                      color: "var(--db-text)",
-                      opacity: 0.7,
+                      fontSize: "0.78rem",
+                      color: "var(--db-text-soft)",
                       marginBottom: "1rem",
                     }}
                   >
@@ -121,8 +119,7 @@ export default async function CitoyenExtraitsPage() {
                 {/* Date demande */}
                 <div
                   style={{
-                    fontSize: "0.72rem",
-                    opacity: 0.35,
+                    fontSize: "0.78rem",
                     marginBottom: "1.25rem",
                     color: "var(--warning)",
                   }}

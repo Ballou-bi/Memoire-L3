@@ -80,7 +80,7 @@ export default function DeclarationRow({
           >
             {prenomEnfant} {nomEnfant}
           </div>
-          <div style={{ fontSize: "0.73rem", color: "var(--db-text-soft)" }}>
+          <div style={{ fontSize: "0.78rem", color: "var(--db-text-soft)" }}>
             {dateNaissance} · {lieuNaissance}
           </div>
         </div>
@@ -89,9 +89,8 @@ export default function DeclarationRow({
         {acteNumero && (
           <div
             style={{
-              fontSize: "0.72rem",
+              fontSize: "0.78rem",
               color: "#a85a00",
-              opacity: 0.75,
               flexShrink: 0,
             }}
           >

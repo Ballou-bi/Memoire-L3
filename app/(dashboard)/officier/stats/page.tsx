@@ -67,10 +67,9 @@ export default async function OfficierStatsPage() {
         <div style={{ marginBottom: "0.75rem" }}>
           <span
             style={{
-              fontSize: "0.65rem",
+              fontSize: "0.78rem",
               letterSpacing: "0",
-              color: "var(--db-text)",
-              opacity: 0.7,
+              color: "var(--db-text-soft)",
             }}
           >
             Vue globale
@@ -132,10 +131,9 @@ export default async function OfficierStatsPage() {
         <div style={{ marginBottom: "0.75rem" }}>
           <span
             style={{
-              fontSize: "0.65rem",
+              fontSize: "0.78rem",
               letterSpacing: "0",
-              color: "var(--db-text)",
-              opacity: 0.7,
+              color: "var(--db-text-soft)",
             }}
           >
             Mon activité
@@ -184,8 +182,8 @@ export default async function OfficierStatsPage() {
             </h2>
             <div
               style={{
-                border: "1px solid rgba(201,168,76,0.1)",
-                borderRadius: "4px",
+                border: "1px solid var(--db-border)",
+                borderRadius: "8px",
                 overflowX: "auto",
               }}
             >
@@ -200,7 +198,7 @@ export default async function OfficierStatsPage() {
                 <thead>
                   <tr
                     style={{
-                      borderBottom: "1px solid rgba(201,168,76,0.1)",
+                      borderBottom: "1px solid var(--db-border)",
                       background: "var(--db-surface-2)",
                       color: "var(--db-text)",
                     }}
@@ -211,10 +209,9 @@ export default async function OfficierStatsPage() {
                         style={{
                           padding: "0.75rem 1rem",
                           textAlign: "left",
-                          fontSize: "0.62rem",
+                          fontSize: "0.78rem",
                           letterSpacing: "0",
-                          color: "var(--db-text)",
-                          opacity: 0.7,
+                          color: "var(--db-text-soft)",
                           fontWeight: 500,
                           whiteSpace: "nowrap",
                         }}
@@ -249,7 +246,6 @@ export default async function OfficierStatsPage() {
                         style={{
                           padding: "0.875rem 1rem",
                           fontSize: "0.82rem",
-                          opacity: 0.65,
                           whiteSpace: "nowrap",
                         }}
                       >
@@ -263,10 +259,10 @@ export default async function OfficierStatsPage() {
                       >
                         <span
                           style={{
-                            fontSize: "0.72rem",
+                            fontSize: "0.78rem",
                             letterSpacing: "0",
                             padding: "0.2rem 0.65rem",
-                            borderRadius: "2px",
+                            borderRadius: "8px",
                             background:
                               d.statut === "VALIDEE"
                                 ? "rgba(34,197,94,0.1)"
@@ -282,7 +278,6 @@ export default async function OfficierStatsPage() {
                         style={{
                           padding: "0.875rem 1rem",
                           fontSize: "0.78rem",
-                          opacity: 0.5,
                           whiteSpace: "nowrap",
                         }}
                       >
@@ -299,11 +294,10 @@ export default async function OfficierStatsPage() {
         {dernieresActions.length === 0 && (
           <div
             style={{
-              border: "1px solid rgba(201,168,76,0.1)",
-              borderRadius: "4px",
+              border: "1px solid var(--db-border)",
+              borderRadius: "8px",
               padding: "3rem",
               textAlign: "center",
-              opacity: 0.5,
               fontSize: "0.85rem",
             }}
           >

@@ -43,7 +43,7 @@ export default function OfficierCard({
       <div
         style={{
           background: "var(--db-surface-2)",
-          border: "1px solid rgba(201,168,76,0.1)",
+          border: "1px solid var(--db-border)",
           borderRadius: "14px",
           overflow: "hidden",
           transition: "border-color 0.2s, background 0.2s",
@@ -124,7 +124,7 @@ export default function OfficierCard({
                 </div>
                 <div
                   style={{
-                    fontSize: "0.72rem",
+                    fontSize: "0.78rem",
                     color: "var(--db-text-soft)",
                     marginTop: "0.1rem",
                   }}
@@ -139,7 +139,7 @@ export default function OfficierCard({
             >
               <span
                 style={{
-                  fontSize: "0.65rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
                   padding: "0.25rem 0.75rem",
                   borderRadius: "20px",
@@ -163,7 +163,7 @@ export default function OfficierCard({
                 #{index + 1}
               </span>
               <span
-                style={{ fontSize: "0.75rem", color: "#a85a00", opacity: 0.6 }}
+                style={{ fontSize: "0.75rem", color: "#a85a00" }}
               >
                 →
               </span>
@@ -203,7 +203,7 @@ export default function OfficierCard({
               </div>
               <div
                 style={{
-                  fontSize: "0.6rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
                   color: "var(--db-text-soft)",
                 }}
@@ -235,7 +235,7 @@ export default function OfficierCard({
               </div>
               <div
                 style={{
-                  fontSize: "0.6rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
                   color: "rgba(74,222,128,0.5)",
                 }}
@@ -267,7 +267,7 @@ export default function OfficierCard({
               </div>
               <div
                 style={{
-                  fontSize: "0.6rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
                   color: "rgba(248,113,113,0.5)",
                 }}
@@ -299,7 +299,7 @@ export default function OfficierCard({
               </div>
               <div
                 style={{
-                  fontSize: "0.6rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
                   color: "rgba(247,127,0,0.5)",
                 }}
@@ -315,7 +315,7 @@ export default function OfficierCard({
               style={{
                 display: "flex",
                 justifyContent: "space-between",
-                fontSize: "0.65rem",
+                fontSize: "0.78rem",
                 color: "var(--db-text-soft)",
                 marginBottom: "0.4rem",
                 letterSpacing: "0",
@@ -350,7 +350,7 @@ export default function OfficierCard({
             <div
               style={{
                 marginTop: "0.875rem",
-                fontSize: "0.7rem",
+                fontSize: "0.78rem",
                 color: "var(--db-text-soft)",
               }}
             >

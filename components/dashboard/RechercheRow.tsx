@@ -87,7 +87,7 @@ export default function RechercheRow({
           >
             {prenomEnfant} {nomEnfant}
           </div>
-          <div style={{ fontSize: "0.73rem", color: "var(--db-text-soft)" }}>
+          <div style={{ fontSize: "0.78rem", color: "var(--db-text-soft)" }}>
             {dateNaissance} · {lieuNaissance}
           </div>
         </div>
@@ -97,7 +97,7 @@ export default function RechercheRow({
           style={{
             fontSize: "0.78rem",
             fontWeight: 600,
-            color: "#009a44",
+            color: "var(--db-green)",
             flexShrink: 0,
           }}
         >
@@ -119,7 +119,7 @@ export default function RechercheRow({
         {officierPrenom && (
           <div
             style={{
-              fontSize: "0.72rem",
+              fontSize: "0.78rem",
               color: "var(--db-text-soft)",
               flexShrink: 0,
             }}

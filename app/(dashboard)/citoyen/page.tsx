@@ -139,7 +139,7 @@ export default async function CitoyenDashboard() {
                   </h2>
                   <p
                     style={{
-                      fontSize: "0.73rem",
+                      fontSize: "0.78rem",
                       color: "var(--db-text-soft)",
                       margin: "0.2rem 0 0",
                     }}
@@ -223,9 +223,8 @@ export default async function CitoyenDashboard() {
                           {d.acte && (
                             <div
                               style={{
-                                fontSize: "0.72rem",
+                                fontSize: "0.78rem",
                                 color: "#a85a00",
-                                opacity: 0.7,
                                 marginTop: "0.3rem",
                               }}
                             >
@@ -326,7 +325,7 @@ export default async function CitoyenDashboard() {
                       </div>
                       <div
                         style={{
-                          fontSize: "0.7rem",
+                          fontSize: "0.78rem",
                           color: "var(--db-text-soft)",
                         }}
                       >
@@ -338,10 +337,9 @@ export default async function CitoyenDashboard() {
                       target="_blank"
                       rel="noreferrer"
                       style={{
-                        fontSize: "0.72rem",
+                        fontSize: "0.78rem",
                         color: "#0b6b36",
                         textDecoration: "none",
-                        opacity: 0.85,
                       }}
                     >
                       ↓ PDF
@@ -385,7 +383,7 @@ export default async function CitoyenDashboard() {
                 </div>
                 <div
                   style={{
-                    fontSize: "0.7rem",
+                    fontSize: "0.78rem",
                     color: "var(--db-text-soft)",
                   }}
                 >

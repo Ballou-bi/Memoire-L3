@@ -21,7 +21,7 @@ const OPTIONS: {
   {
     value: "CITOYEN",
     label: "Citoyen",
-    color: "#009a44",
+    color: "var(--db-green)",
     bg: "rgba(0,154,68,0.12)",
     border: "rgba(0,154,68,0.3)",
   },
@@ -89,7 +89,7 @@ export default function RoleChanger({
     <div
       style={{
         background: "#0d1e38",
-        border: "1px solid rgba(201,168,76,0.2)",
+        border: "1px solid var(--db-border)",
         borderRadius: "10px",
         padding: "0.4rem",
         display: "flex",
@@ -131,7 +131,7 @@ export default function RoleChanger({
                 ? `1px solid ${o.border}`
                 : "1px solid transparent",
             color: o.color,
-            fontSize: "0.72rem",
+            fontSize: "0.78rem",
             fontWeight: role === o.value ? 700 : 500,
             letterSpacing: "0",
             cursor: "pointer",
@@ -151,7 +151,7 @@ export default function RoleChanger({
           />
           {o.label}
           {role === o.value && (
-            <span style={{ marginLeft: "auto", fontSize: "0.65rem" }}>✓</span>
+            <span style={{ marginLeft: "auto", fontSize: "0.78rem" }}>✓</span>
           )}
         </button>
       ))}
@@ -174,7 +174,7 @@ export default function RoleChanger({
           background: current.bg,
           color: current.color,
           border: `1px solid ${current.border}`,
-          fontSize: "0.68rem",
+          fontSize: "0.78rem",
           fontWeight: 700,
           letterSpacing: "0",
           cursor: loading ? "not-allowed" : "pointer",
@@ -194,7 +194,7 @@ export default function RoleChanger({
         />
         {loading ? "..." : saved ? "✓ Sauvegardé" : current.label}
         <span
-          style={{ fontSize: "0.6rem", opacity: 0.6, marginLeft: "0.1rem" }}
+          style={{ fontSize: "0.78rem", marginLeft: "0.1rem" }}
         >
           {open ? "▴" : "▾"}
         </span>

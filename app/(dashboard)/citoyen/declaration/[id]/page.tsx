@@ -49,10 +49,9 @@ export default async function DeclarationDetailPage({ params }: Props) {
     <div style={{ marginBottom: "1rem" }}>
       <div
         style={{
-          fontSize: "0.62rem",
+          fontSize: "0.78rem",
           letterSpacing: "0",
-          color: "var( --ci-orange)",
-          opacity: 0.7,
+          color: "var(--db-orange-ink)",
           marginBottom: "0.3rem",
         }}
       >
@@ -72,8 +71,7 @@ export default async function DeclarationDetailPage({ params }: Props) {
             href="/citoyen/declaration"
             style={{
               fontSize: "0.78rem",
-              color: "var( --ci-orange)",
-              opacity: 0.6,
+              color: "var(--db-orange-ink)",
               textDecoration: "none",
             }}
           >
@@ -105,7 +103,7 @@ export default async function DeclarationDetailPage({ params }: Props) {
             >
               <StatusBadge statut={declaration.statut} />
               {declaration.statut === "VALIDEE" && declaration.officier && (
-                <span style={{ fontSize: "0.78rem", opacity: 0.5 }}>
+                <span style={{ fontSize: "0.78rem" }}>
                   Validée par {declaration.officier.prenom}{" "}
                   {declaration.officier.nom}
                 </span>
@@ -123,13 +121,12 @@ export default async function DeclarationDetailPage({ params }: Props) {
             <Card style={{ padding: "1.5rem" }}>
               <div
                 style={{
-                  fontSize: "0.65rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
-                  color: "var(--db-text)",
-                  opacity: 0.7,
+                  color: "var(--db-text-soft)",
                   marginBottom: "1.25rem",
                   paddingBottom: "0.75rem",
-                  borderBottom: "1px solid rgba(201,168,76,0.1)",
+                  borderBottom: "1px solid var(--db-border)",
                 }}
               >
                 Informations de l&apos;enfant
@@ -158,13 +155,12 @@ export default async function DeclarationDetailPage({ params }: Props) {
             <Card style={{ padding: "1.5rem" }}>
               <div
                 style={{
-                  fontSize: "0.65rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
-                  color: "var(--db-text)",
-                  opacity: 0.7,
+                  color: "var(--db-text-soft)",
                   marginBottom: "1.25rem",
                   paddingBottom: "0.75rem",
-                  borderBottom: "1px solid rgba(201,168,76,0.1)",
+                  borderBottom: "1px solid var(--db-border)",
                 }}
               >
                 Filiation
@@ -191,13 +187,12 @@ export default async function DeclarationDetailPage({ params }: Props) {
               <Card style={{ padding: "1.5rem" }}>
                 <div
                   style={{
-                    fontSize: "0.65rem",
+                    fontSize: "0.78rem",
                     letterSpacing: "0",
-                    color: "var(--db-text)",
-                    opacity: 0.7,
+                    color: "var(--db-text-soft)",
                     marginBottom: "1.25rem",
                     paddingBottom: "0.75rem",
-                    borderBottom: "1px solid rgba(201,168,76,0.1)",
+                    borderBottom: "1px solid var(--db-border)",
                   }}
                 >
                   Extraits délivrés ({declaration.extraits.length})
@@ -224,8 +219,7 @@ export default async function DeclarationDetailPage({ params }: Props) {
                         </span>
                         <span
                           style={{
-                            fontSize: "0.72rem",
-                            opacity: 0.45,
+                            fontSize: "0.78rem",
                             marginLeft: "0.75rem",
                           }}
                         >
@@ -238,7 +232,7 @@ export default async function DeclarationDetailPage({ params }: Props) {
                         rel="noreferrer"
                         style={{
                           fontSize: "0.75rem",
-                          color: "var( --ci-orange)",
+                          color: "var(--db-orange-ink)",
                           textDecoration: "none",
                         }}
                       >
@@ -256,13 +250,12 @@ export default async function DeclarationDetailPage({ params }: Props) {
               <Card style={{ padding: "1.5rem" }}>
                 <div
                   style={{
-                    fontSize: "0.65rem",
+                    fontSize: "0.78rem",
                     letterSpacing: "0",
-                    color: "var(--db-text)",
-                    opacity: 0.7,
+                    color: "var(--db-text-soft)",
                     marginBottom: "1.25rem",
                     paddingBottom: "0.75rem",
-                    borderBottom: "1px solid rgba(201,168,76,0.1)",
+                    borderBottom: "1px solid var(--db-border)",
                   }}
                 >
                   Demander un extrait
@@ -275,7 +268,7 @@ export default async function DeclarationDetailPage({ params }: Props) {
             ) : (
               <Card style={{ padding: "1.5rem", textAlign: "center" }}>
                 <div
-                  style={{ fontSize: "0.8rem", opacity: 0.5, lineHeight: 1.7 }}
+                  style={{ fontSize: "0.8rem", lineHeight: 1.7 }}
                 >
                   {declaration.statut === "EN_ATTENTE"
                     ? "La demande d'extrait sera disponible une fois la déclaration validée par un officier."

@@ -53,7 +53,6 @@ export default async function OfficierRecherchePage({ searchParams }: Props) {
               fontSize: "0.78rem",
               color: "#a85a00",
               textDecoration: "none",
-              opacity: 0.75,
             }}
           >
             ← Retour

@@ -92,7 +92,7 @@ export default function QueueRow({
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
-            fontSize: "0.65rem",
+            fontSize: "0.78rem",
             fontWeight: 600,
             color: "var(--db-text)",
             flexShrink: 0,

@@ -30,8 +30,8 @@ export default async function NewDeclarationPage() {
         <div
           style={{
             background: "rgba(201,168,76,0.06)",
-            border: "1px solid rgba(201,168,76,0.2)",
-            borderRadius: "4px",
+            border: "1px solid var(--db-border)",
+            borderRadius: "8px",
             padding: "1rem 1.25rem",
             marginBottom: "2rem",
             fontSize: "0.82rem",
@@ -42,7 +42,7 @@ export default async function NewDeclarationPage() {
         >
           <strong
             style={{
-              color: "var( --ci-orange)",
+              color: "var(--db-orange-ink)",
               display: "block",
               marginBottom: "0.3rem",
             }}

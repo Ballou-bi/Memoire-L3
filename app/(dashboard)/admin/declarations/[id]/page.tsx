@@ -18,10 +18,9 @@ const Field = ({ label, value }: { label: string; value: string }) => (
   <div>
     <div
       style={{
-        fontSize: "0.6rem",
+        fontSize: "0.78rem",
         letterSpacing: "0",
         color: "#a85a00",
-        opacity: 0.8,
         marginBottom: "0.35rem",
         fontWeight: 600,
       }}
@@ -69,13 +68,13 @@ const SectionCard = ({
           width: "3px",
           height: "14px",
           background: "#f97316",
-          borderRadius: "2px",
+          borderRadius: "8px",
           flexShrink: 0,
         }}
       />
       <span
         style={{
-          fontSize: "0.65rem",
+          fontSize: "0.78rem",
           letterSpacing: "0",
           color: "var(--db-text-soft)",
           fontWeight: 600,
@@ -158,9 +157,9 @@ export default async function AdminDeclarationDetailPage({ params }: Props) {
             <SectionCard title="Filiation">
               <div
                 style={{
-                  fontSize: "0.62rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
-                  color: "#009a44",
+                  color: "var(--db-green)",
                   fontWeight: 600,
                   marginBottom: "0.875rem",
                 }}
@@ -202,9 +201,9 @@ export default async function AdminDeclarationDetailPage({ params }: Props) {
 
               <div
                 style={{
-                  fontSize: "0.62rem",
+                  fontSize: "0.78rem",
                   letterSpacing: "0",
-                  color: "#009a44",
+                  color: "var(--db-green)",
                   fontWeight: 600,
                   marginBottom: "0.875rem",
                 }}
@@ -302,7 +301,7 @@ export default async function AdminDeclarationDetailPage({ params }: Props) {
                   </div>
                   <div
                     style={{
-                      fontSize: "0.72rem",
+                      fontSize: "0.78rem",
                       color: "var(--db-text-soft)",
                       marginTop: "0.15rem",
                     }}
