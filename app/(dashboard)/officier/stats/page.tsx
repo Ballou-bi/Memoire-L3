@@ -228,7 +228,7 @@ export default async function OfficierStatsPage() {
                       style={{
                         borderBottom:
                           i < dernieresActions.length - 1
-                            ? "1px solid rgba(201,168,76,0.06)"
+                            ? "1px solid var(--db-border)"
                             : "none",
                       }}
                     >
@@ -268,7 +268,7 @@ export default async function OfficierStatsPage() {
                                 ? "rgba(34,197,94,0.1)"
                                 : "rgba(239,68,68,0.1)",
                             color:
-                              d.statut === "VALIDEE" ? "#4ade80" : "#f87171",
+                              d.statut === "VALIDEE" ? "#0b6b36" : "#b42318",
                           }}
                         >
                           {d.statut === "VALIDEE" ? "✓ Validée" : "✗ Rejetée"}

@@ -82,7 +82,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
     `/admin/users?page=${p}${filterRole ? `&role=${filterRole}` : ""}${search ? `&search=${search}` : ""}`;
 
   const roleColor = (r: string) =>
-    r === "ADMIN" ? "#f87171" : r === "OFFICIER" ? "#f77f00" : "#009a44";
+    r === "ADMIN" ? "#b42318" : r === "OFFICIER" ? "#8f4d00" : "#0b6b36";
   const roleBg = (r: string) =>
     r === "ADMIN"
       ? "rgba(239,68,68,0.12)"
@@ -229,7 +229,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                   style={{
                     borderBottom:
                       i < users.length - 1
-                        ? "1px solid rgba(201,168,76,0.06)"
+                        ? "1px solid var(--db-border)"
                         : "none",
                     overflow: "visible",
                   }}
@@ -613,7 +613,7 @@ export default async function AdminUsersPage({ searchParams }: Props) {
                     border:
                       p === page
                         ? "1px solid #f77f00"
-                        : "1px solid rgba(201,168,76,0.2)",
+                        : "1px solid var(--db-border)",
                     fontWeight: p === page ? 600 : 400,
                   }}
                 >

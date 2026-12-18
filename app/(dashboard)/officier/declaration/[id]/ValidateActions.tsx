@@ -151,7 +151,7 @@ export default function ValidateActions({
                   : "rgba(239,68,68,0.08)",
               border: `1px solid ${action === "VALIDER" ? "rgba(34,197,94,0.25)" : "rgba(239,68,68,0.25)"}`,
               fontSize: "0.82rem",
-              color: action === "VALIDER" ? "#4ade80" : "#f87171",
+              color: action === "VALIDER" ? "#0b6b36" : "#b42318",
             }}
           >
             {action === "VALIDER"

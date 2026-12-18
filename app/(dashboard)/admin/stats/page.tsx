@@ -226,7 +226,7 @@ export default async function AdminStatsPage() {
                       padding: "0.75rem 1rem",
                       borderBottom:
                         i < dernieresDeclarations.length - 1
-                          ? "1px solid rgba(201,168,76,0.06)"
+                          ? "1px solid var(--db-border)"
                           : "none",
                       display: "flex",
                       alignItems: "center",
@@ -263,9 +263,9 @@ export default async function AdminStatsPage() {
                               : "rgba(201,168,76,0.1)",
                         color:
                           d.statut === "VALIDEE"
-                            ? "#4ade80"
+                            ? "#0b6b36"
                             : d.statut === "REJETEE"
-                              ? "#f87171"
+                              ? "#b42318"
                               : "var(--db-gold)",
                       }}
                     >
@@ -337,7 +337,7 @@ export default async function AdminStatsPage() {
                       padding: "0.875rem 1rem",
                       borderBottom:
                         i < officiersStats.length - 1
-                          ? "1px solid rgba(201,168,76,0.06)"
+                          ? "1px solid var(--db-border)"
                           : "none",
                       display: "flex",
                       alignItems: "center",

@@ -43,10 +43,10 @@ export default function DeclarationCard({
           cursor: "pointer",
         }}
         onMouseEnter={(e) =>
-          (e.currentTarget.style.borderColor = "rgba(201,168,76,0.3)")
+          (e.currentTarget.style.borderColor = "var(--db-border-strong)")
         }
         onMouseLeave={(e) =>
-          (e.currentTarget.style.borderColor = "rgba(201,168,76,0.1)")
+          (e.currentTarget.style.borderColor = "var(--db-border)")
         }
       >
         {/* Icone statut */}

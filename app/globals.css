@@ -84,6 +84,14 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Le fond derrière le tableau de bord doit être clair : sinon le bleu du site
+   public apparaît au rebond / « tirer pour actualiser » et sous le contenu. */
+html:has(.db-layout),
+html:has(.db-layout) body {
+  background: var(--db-bg);
+  color-scheme: light;
+}
+
 body {
   background: var(--bg);
   color: var(--text-primary);

@@ -57,7 +57,7 @@ export default function OfficierCard({
         }}
         onMouseLeave={(e) => {
           (e.currentTarget as HTMLDivElement).style.borderColor =
-            "rgba(201,168,76,0.1)";
+            "var(--db-border)";
           (e.currentTarget as HTMLDivElement).style.background =
             "var(--db-surface-2)";
         }}

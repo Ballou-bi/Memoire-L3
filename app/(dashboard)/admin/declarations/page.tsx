@@ -216,7 +216,7 @@ export default async function AdminDeclarationsPage({ searchParams }: Props) {
                       style={{
                         borderBottom:
                           i < declarations.length - 1
-                            ? "1px solid rgba(201,168,76,0.06)"
+                            ? "1px solid var(--db-border)"
                             : "none",
                       }}
                     >
@@ -493,7 +493,7 @@ export default async function AdminDeclarationsPage({ searchParams }: Props) {
                         border:
                           p === page
                             ? "1px solid #f77f00"
-                            : "1px solid rgba(201,168,76,0.2)",
+                            : "1px solid var(--db-border)",
                         fontWeight: p === page ? 600 : 400,
                       }}
                     >

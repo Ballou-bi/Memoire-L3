@@ -103,7 +103,7 @@ function DeclarationTable({
               padding: "0.875rem 1rem",
               borderBottom:
                 i < items.length - 1
-                  ? "1px solid rgba(201,168,76,0.06)"
+                  ? "1px solid var(--db-border)"
                   : "none",
               display: "flex",
               alignItems: "flex-start",
@@ -256,21 +256,21 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
           <StatBox
             label="Total traités"
             value={total}
-            color="white"
+            color="var(--db-text)"
             bg="#ffffff"
             border="var(--db-border)"
           />
           <StatBox
             label="Validées"
             value={validees.length}
-            color="#4ade80"
+            color="#0b6b36"
             bg="rgba(0,154,68,0.07)"
             border="rgba(0,154,68,0.15)"
           />
           <StatBox
             label="Rejetées"
             value={rejetees.length}
-            color="#f87171"
+            color="#b42318"
             bg="rgba(239,68,68,0.07)"
             border="rgba(239,68,68,0.15)"
           />

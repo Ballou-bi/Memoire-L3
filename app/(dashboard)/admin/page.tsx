@@ -205,7 +205,7 @@ export default async function AdminDashboard() {
                     padding: "0.875rem 1rem",
                     borderBottom:
                       i < recentesDeclarations.length - 1
-                        ? "1px solid rgba(201,168,76,0.06)"
+                        ? "1px solid var(--db-border)"
                         : "none",
                     display: "flex",
                     alignItems: "center",
@@ -278,7 +278,7 @@ export default async function AdminDashboard() {
                     padding: "0.875rem 1rem",
                     borderBottom:
                       i < recentesUsers.length - 1
-                        ? "1px solid rgba(201,168,76,0.06)"
+                        ? "1px solid var(--db-border)"
                         : "none",
                     display: "flex",
                     alignItems: "center",
@@ -316,10 +316,10 @@ export default async function AdminDashboard() {
                             : "var(--db-border)",
                       color:
                         u.role === "ADMIN"
-                          ? "#f87171"
+                          ? "#b42318"
                           : u.role === "OFFICIER"
                             ? "var(--db-gold)"
-                            : "rgba(248,244,237,0.6)",
+                            : "var(--db-text-soft)",
                       flexShrink: 0,
                     }}
                   >
