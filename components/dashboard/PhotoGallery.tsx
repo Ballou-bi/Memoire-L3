@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 
 export interface PieceItem {
   type: "image" | "pdf";
@@ -93,8 +94,7 @@ export default function PhotoGallery({
         }}
       >
         Vérifiez que les informations déclarées (noms, date et lieu de
-        naissance, parents) correspondent aux documents fournis par le citoyen.
-        {" "}
+        naissance, parents) correspondent aux documents fournis par le citoyen.{" "}
         <strong style={{ color: "var(--db-text)" }}>
           {items.length} pièce{items.length > 1 ? "s" : ""} jointe
           {items.length > 1 ? "s" : ""}.
@@ -181,115 +181,109 @@ export default function PhotoGallery({
         ))}
       </div>
 
-      {open !== null && current && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label={`Pièce justificative ${open + 1} sur ${items.length}`}
-          onClick={(e) => {
-            if (e.target === e.currentTarget) close();
-          }}
-          style={{
-            position: "fixed",
-            inset: 0,
-            zIndex: 300,
-            background: "rgba(8,20,15,0.96)",
-            display: "flex",
-            flexDirection: "column",
-          }}
-        >
+      {open !== null &&
+        current &&
+        createPortal(
           <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "space-between",
-              gap: "0.75rem",
-              padding: "0.75rem 1rem",
-              color: "#fff",
-              fontSize: "0.9rem",
-            }}
-          >
-            <span style={{ fontWeight: 600 }}>
-              Pièce {open + 1} sur {items.length}
-            </span>
-            <span style={{ display: "flex", gap: "0.5rem" }}>
-              <a
-                href={src(declarationId, open)}
-                target="_blank"
-                rel="noopener noreferrer"
-                style={btn}
-              >
-                Ouvrir dans un onglet
-              </a>
-              <button ref={closeRef} type="button" onClick={close} style={btn}>
-                Fermer
-              </button>
-            </span>
-          </div>
-
-          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={`Pièce justificative ${open + 1} sur ${items.length}`}
             onClick={(e) => {
               if (e.target === e.currentTarget) close();
             }}
             style={{
-              flex: 1,
-              minHeight: 0,
+              position: "fixed",
+              inset: 0,
+              zIndex: 300,
+              background: "rgba(6,14,10,0.985)",
               display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              padding: "0 3.5rem 1rem",
-              position: "relative",
+              flexDirection: "column",
             }}
           >
-            {items.length > 1 && (
-              <button
-                type="button"
-                aria-label="Pièce précédente"
-                onClick={() => go(-1)}
-                style={{ ...nav, left: 8 }}
-              >
-                ‹
-              </button>
-            )}
-            {current.type === "pdf" ? (
-              <iframe
-                title={`Document ${open + 1}`}
-                src={src(declarationId, open)}
-                style={{
-                  width: "100%",
-                  height: "100%",
-                  border: 0,
-                  borderRadius: 8,
-                  background: "#fff",
-                }}
-              />
-            ) : (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={src(declarationId, open)}
-                alt={`Pièce justificative ${open + 1}`}
-                style={{
-                  maxWidth: "100%",
-                  maxHeight: "100%",
-                  objectFit: "contain",
-                  borderRadius: 8,
-                  background: "#fff",
-                }}
-              />
-            )}
-            {items.length > 1 && (
-              <button
-                type="button"
-                aria-label="Pièce suivante"
-                onClick={() => go(1)}
-                style={{ ...nav, right: 8 }}
-              >
-                ›
-              </button>
-            )}
-          </div>
-        </div>
-      )}
+            <div
+              style={{
+                position: "absolute",
+                top: 0,
+                left: 0,
+                right: 0,
+                zIndex: 1,
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: "0.75rem",
+                padding: "0.75rem 1rem",
+                color: "#fff",
+                fontSize: "0.9rem",
+              }}
+            >
+              <span style={{ fontWeight: 600 }}>
+                Pièce {open + 1} sur {items.length}
+              </span>
+              <span style={{ display: "flex", gap: "0.5rem" }}>
+                <a
+                  href={src(declarationId, open)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={btn}
+                >
+                  Ouvrir dans un onglet
+                </a>
+                <button
+                  ref={closeRef}
+                  type="button"
+                  onClick={close}
+                  style={btn}
+                >
+                  Fermer
+                </button>
+              </span>
+            </div>
+
+            <div
+              className="lb-stage"
+              onClick={(e) => {
+                if (e.target === e.currentTarget) close();
+              }}
+            >
+              {items.length > 1 && (
+                <button
+                  type="button"
+                  aria-label="Pièce précédente"
+                  onClick={() => go(-1)}
+                  style={{ ...nav, left: 8 }}
+                >
+                  ‹
+                </button>
+              )}
+              {current.type === "pdf" ? (
+                <iframe
+                  className="lb-media"
+                  title={`Document ${open + 1}`}
+                  src={src(declarationId, open)}
+                  style={{ border: 0 }}
+                />
+              ) : (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  className="lb-media"
+                  src={src(declarationId, open)}
+                  alt={`Pièce justificative ${open + 1}`}
+                />
+              )}
+              {items.length > 1 && (
+                <button
+                  type="button"
+                  aria-label="Pièce suivante"
+                  onClick={() => go(1)}
+                  style={{ ...nav, right: 8 }}
+                >
+                  ›
+                </button>
+              )}
+            </div>
+          </div>,
+          document.body,
+        )}
     </>
   );
 }

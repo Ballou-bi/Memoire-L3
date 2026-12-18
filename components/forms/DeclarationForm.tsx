@@ -102,7 +102,7 @@ const PHOTO_SLOTS = [
 
 const fieldStyle = {
   display: "grid",
-  gridTemplateColumns: "1fr 1fr",
+  gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 220px), 1fr))",
   gap: "1rem",
 } as const;
 
@@ -324,28 +324,21 @@ export default function DeclarationForm() {
             borderRadius: "8px",
             padding: "0.75rem 1rem",
             marginBottom: "1.25rem",
-            fontSize: "0.78rem",
+            fontSize: "0.85rem",
             lineHeight: 1.6,
-            color: "var(--db-text-soft)",
+            color: "var(--db-text)",
           }}
         >
           <span style={{ color: "var(--db-orange-ink)", flexShrink: 0 }}>ℹ</span>
           <span>
             Photographiez chaque partie du certificat médical original. Photos
-            nettes et bien éclairées. Formats : JPG, PNG, PDF — max 5 Mo par
-            fichier.
+            nettes et bien éclairées. Formats : JPG, PNG, PDF — max 15 Mo par
+            fichier (les photos sont réduites automatiquement avant l&apos;envoi).
           </span>
         </div>
 
         {/* Slots spécifiques */}
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "1fr 1fr",
-            gap: "0.75rem",
-            marginBottom: "0.875rem",
-          }}
-        >
+        <div className="pj-slots">
           {PHOTO_SLOTS.map((slot) => {
             const photo = slotPhotos[slot.id];
             return (
@@ -451,8 +444,8 @@ export default function DeclarationForm() {
                   </div>
                   <div
                     style={{
-                      fontSize: "0.78rem",
-                      color: "var(--db-text-faint)",
+                      fontSize: "0.8rem",
+                      color: "var(--db-text-soft)",
                     }}
                   >
                     {photo
@@ -546,8 +539,8 @@ export default function DeclarationForm() {
           </svg>
           <p
             style={{
-              fontSize: "0.78rem",
-              color: "var(--db-text-faint)",
+              fontSize: "0.85rem",
+              color: "var(--db-text-soft)",
               margin: 0,
             }}
           >
@@ -593,7 +586,7 @@ export default function DeclarationForm() {
                 <span style={{ color: "#0b6b36" }}>✓</span>
                 <span
                   style={{
-                    maxWidth: 120,
+                    maxWidth: "min(160px, 55vw)",
                     overflow: "hidden",
                     textOverflow: "ellipsis",
                     whiteSpace: "nowrap",

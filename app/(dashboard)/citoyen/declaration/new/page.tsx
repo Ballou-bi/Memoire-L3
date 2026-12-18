@@ -29,14 +29,13 @@ export default async function NewDeclarationPage() {
       <div className="db-content animate-fade-up" style={{ maxWidth: "760px" }}>
         <div
           style={{
-            background: "rgba(201,168,76,0.06)",
+            background: "var(--db-orange-tint)",
             border: "1px solid var(--db-border)",
             borderRadius: "8px",
             padding: "1rem 1.25rem",
             marginBottom: "2rem",
-            fontSize: "0.82rem",
+            fontSize: "0.88rem",
             lineHeight: 1.7,
-            opacity: 0.85,
             color: "var(--db-text)",
           }}
         >
@@ -54,7 +53,7 @@ export default async function NewDeclarationPage() {
           naissance certifié avec un QR Code d&apos;authenticité.
         </div>
 
-        <Card style={{ padding: "2rem" }}>
+        <Card style={{ padding: "clamp(1rem, 4vw, 2rem)" }}>
           <DeclarationForm />
         </Card>
       </div>
