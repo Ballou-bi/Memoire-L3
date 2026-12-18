@@ -38,6 +38,7 @@ export default async function AdminDashboard() {
     prisma.user.count({ where: { role: "CITOYEN" } }),
     prisma.user.count({ where: { role: "OFFICIER" } }),
     prisma.declaration.findMany({
+      omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
       include: { citoyen: { select: { nom: true, prenom: true } } },
       orderBy: { createdAt: "desc" },
       take: 6,

@@ -1,6 +1,8 @@
 /* eslint-disable react-hooks/static-components */
 // app/(dashboard)/officier/declaration/[id]/page.tsx
 
+import PhotoGallery from "@/components/dashboard/PhotoGallery";
+import { pieceItems } from "@/lib/pieces";
 import { auth } from "@clerk/nextjs/server";
 import { redirect, notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
@@ -41,7 +43,8 @@ export default async function OfficierDeclarationPage({ params }: Props) {
       <div
         style={{
           fontSize: "0.78rem",
-          letterSpacing: "0",
+          textTransform: "uppercase",
+          letterSpacing: "0.15em",
           color: "#a85a00",
           marginBottom: "0.35rem",
           fontWeight: 600,
@@ -49,13 +52,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
       >
         {label}
       </div>
-      <div
-        style={{
-          fontSize: "0.875rem",
-          color: "var(--db-text)",
-          fontWeight: 400,
-        }}
-      >
+      <div style={{ fontSize: "0.875rem", color: "var(--db-text)", fontWeight: 400 }}>
         {value}
       </div>
     </div>
@@ -76,7 +73,6 @@ export default async function OfficierDeclarationPage({ params }: Props) {
         overflow: "hidden",
       }}
     >
-      {/* Header section */}
       <div
         style={{
           padding: "1rem 1.5rem",
@@ -98,7 +94,8 @@ export default async function OfficierDeclarationPage({ params }: Props) {
         <span
           style={{
             fontSize: "0.78rem",
-            letterSpacing: "0",
+            textTransform: "uppercase",
+            letterSpacing: "0.18em",
             color: "var(--db-text-soft)",
             fontWeight: 600,
           }}
@@ -109,6 +106,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
       <div style={{ padding: "1.25rem 1.5rem" }}>{children}</div>
     </div>
   );
+
 
   return (
     <>
@@ -162,7 +160,8 @@ export default async function OfficierDeclarationPage({ params }: Props) {
               <div
                 style={{
                   fontSize: "0.78rem",
-                  letterSpacing: "0",
+                  textTransform: "uppercase",
+                  letterSpacing: "0.15em",
                   color: "var(--db-green)",
                   fontWeight: 600,
                   marginBottom: "0.875rem",
@@ -195,20 +194,18 @@ export default async function OfficierDeclarationPage({ params }: Props) {
                   value={declaration.residencePere ?? "—"}
                 />
               </div>
-
-              {/* Séparateur */}
               <div
                 style={{
                   borderTop: "1px solid var(--db-border)",
                   marginBottom: "1.25rem",
                 }}
               />
-
               {/* ── Mère ── */}
               <div
                 style={{
                   fontSize: "0.78rem",
-                  letterSpacing: "0",
+                  textTransform: "uppercase",
+                  letterSpacing: "0.15em",
                   color: "var(--db-green)",
                   fontWeight: 600,
                   marginBottom: "0.875rem",
@@ -240,6 +237,14 @@ export default async function OfficierDeclarationPage({ params }: Props) {
                   value={declaration.residenceMere ?? "—"}
                 />
               </div>
+            </SectionCard>
+
+            {/* ── Pièces justificatives (certificat médical) ── */}
+            <SectionCard title="Pièces justificatives">
+              <PhotoGallery
+                declarationId={declaration.id}
+                items={pieceItems(declaration.photoUrls)}
+              />
             </SectionCard>
 
             <SectionCard title="Citoyen déclarant">
@@ -309,7 +314,7 @@ export default async function OfficierDeclarationPage({ params }: Props) {
                   <div
                     style={{
                       fontSize: "0.78rem",
-                      color: "var(--db-text-soft)",
+                      color: "var(--db-text-faint)",
                       marginTop: "0.15rem",
                     }}
                   >

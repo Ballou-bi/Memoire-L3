@@ -30,6 +30,7 @@ export default async function AdminRecherchePage({ searchParams }: Props) {
             numero: { contains: acte.trim(), mode: "insensitive" },
           },
         },
+        omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
         include: {
           acte: true,
           citoyen: { select: { nom: true, prenom: true, email: true } },

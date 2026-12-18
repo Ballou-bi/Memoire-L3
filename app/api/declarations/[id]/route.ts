@@ -15,6 +15,7 @@ export async function GET(
 
     const declaration = await prisma.declaration.findUnique({
       where: { id },
+      omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
       include: {
         citoyen: { select: { nom: true, prenom: true, email: true } },
         officier: { select: { nom: true, prenom: true } },

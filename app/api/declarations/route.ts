@@ -6,9 +6,6 @@ import { DeclarationSchema, PaginationSchema } from "@/lib/validations";
 
 // ─────────────────────────────────────────
 // GET /api/declarations
-// Citoyen : ses propres déclarations
-// Officier : toutes les déclarations EN_ATTENTE
-// Admin : toutes les déclarations
 // ─────────────────────────────────────────
 export async function GET(req: NextRequest) {
   return withErrorHandler(async () => {
@@ -29,19 +26,11 @@ export async function GET(req: NextRequest) {
     const { page, limit, statut, search } = parsed.data;
     const skip = (page - 1) * limit;
 
-    // Filtre selon le rôle
     const where: Record<string, unknown> = {};
-
-    if (role === "CITOYEN") {
-      where.citoyenId = user.id;
-    }
-    if (role === "OFFICIER") {
-      // L'officier voit tout ce qui est en attente + ce qu'il a traité
+    if (role === "CITOYEN") where.citoyenId = user.id;
+    if (role === "OFFICIER")
       where.OR = [{ statut: "EN_ATTENTE" }, { officierId: user.id }];
-    }
-    if (statut) {
-      where.statut = statut;
-    }
+    if (statut) where.statut = statut;
     if (search) {
       where.OR = [
         { nomEnfant: { contains: search, mode: "insensitive" } },
@@ -53,6 +42,7 @@ export async function GET(req: NextRequest) {
     const [declarations, total] = await Promise.all([
       prisma.declaration.findMany({
         where,
+        omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
         include: {
           citoyen: { select: { nom: true, prenom: true, email: true } },
           officier: { select: { nom: true, prenom: true } },
@@ -76,14 +66,15 @@ export async function GET(req: NextRequest) {
 }
 
 // ─────────────────────────────────────────
-// POST /api/declarations
-// Citoyen seulement
+// POST /api/declarations  — JSON classique
+// Les photos sont déjà uploadées via Uploadthing
+// et leurs URLs arrivent dans le body JSON
 // ─────────────────────────────────────────
 export async function POST(req: Request) {
   return withErrorHandler(async () => {
     const { user } = await requireRole("CITOYEN");
 
-    const body = await req.json();
+    const body = await req.json(); // ← redevient .json()
     const parsed = DeclarationSchema.safeParse(body);
 
     if (!parsed.success) {
@@ -92,13 +83,17 @@ export async function POST(req: Request) {
         { status: 422 },
       );
     }
-
+    console.log(
+      "[Declaration] body reçu:",
+      JSON.stringify(parsed.data, null, 2),
+    );
     const declaration = await prisma.declaration.create({
       data: {
         ...parsed.data,
         dateNaissance: new Date(parsed.data.dateNaissance),
         citoyenId: user.id,
         statut: "EN_ATTENTE",
+        photoUrls: parsed.data.photoUrls ?? [], // ← URLs Uploadthing
       },
     });
 
@@ -106,11 +101,13 @@ export async function POST(req: Request) {
       data: {
         userId: user.id,
         action: "DECLARATION_CREEE",
-        details: { declarationId: declaration.id },
+        details: {
+          declarationId: declaration.id,
+          photosCount: declaration.photoUrls.length,
+        },
       },
     });
 
-    // ── Notification email — déclaration soumise ──
     try {
       const { sendDeclarationSoumise } = await import("@/lib/emails");
       await sendDeclarationSoumise({
@@ -122,7 +119,6 @@ export async function POST(req: Request) {
       });
     } catch (err) {
       console.error("[Email] Erreur envoi déclaration soumise:", err);
-      // On ne bloque pas la réponse si l'email échoue
     }
 
     return Response.json({ declaration }, { status: 201 });

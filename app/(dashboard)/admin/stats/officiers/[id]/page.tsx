@@ -208,6 +208,7 @@ export default async function AdminOfficierDetailPage({ params }: Props) {
 
   const declarations = await prisma.declaration.findMany({
     where: { officierId: id },
+    omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
     include: {
       citoyen: { select: { nom: true, prenom: true } },
       acte: { select: { numero: true } },

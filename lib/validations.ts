@@ -15,6 +15,8 @@ export const DeclarationSchema = z.object({
   nationalitePere: z.string().max(100).optional(),
   residencePere: z.string().max(200).optional(),
 
+  // ── photo ──────────────────────────────────────────────────────────────────
+  photoUrls: z.array(z.string().url()).min(1, "Au moins une photo est requise"),
   // ── Mère ──────────────────────────────────────────────────────────────────
   nomMere: z.string().min(1, "Nom de la mère obligatoire").max(100),
   prenomMere: z.string().min(1, "Prénom de la mère obligatoire").max(100),

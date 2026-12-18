@@ -45,6 +45,7 @@ export default async function AdminDeclarationsPage({ searchParams }: Props) {
   const [declarations, total] = await Promise.all([
     prisma.declaration.findMany({
       where,
+      omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
       include: {
         citoyen: { select: { nom: true, prenom: true, email: true } },
         officier: { select: { nom: true, prenom: true } },

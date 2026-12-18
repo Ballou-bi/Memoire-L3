@@ -19,6 +19,7 @@ export default async function CitoyenDeclarationsPage() {
 
   const declarations = await prisma.declaration.findMany({
     where: { citoyenId: user.id },
+    omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
     include: { acte: true, _count: { select: { extraits: true } } },
     orderBy: { createdAt: "desc" },
   });

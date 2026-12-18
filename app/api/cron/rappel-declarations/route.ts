@@ -23,6 +23,7 @@ export async function GET(req: Request) {
       statut: "EN_ATTENTE",
       createdAt: { lte: il_y_a_48h, gte: il_y_a_72h },
     },
+    omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
     include: {
       citoyen: { select: { nom: true, prenom: true } },
     },
@@ -34,6 +35,7 @@ export async function GET(req: Request) {
       statut: "EN_ATTENTE",
       createdAt: { lte: il_y_a_72h },
     },
+    omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
     include: {
       citoyen: { select: { nom: true, prenom: true } },
     },

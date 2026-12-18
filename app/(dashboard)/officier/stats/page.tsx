@@ -39,6 +39,7 @@ export default async function OfficierStatsPage() {
     }),
     prisma.declaration.findMany({
       where: { officierId: user.id },
+      omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
       include: { citoyen: { select: { nom: true, prenom: true } } },
       orderBy: { updatedAt: "desc" },
       take: 8,

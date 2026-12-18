@@ -4,6 +4,8 @@ import { prisma } from "@/lib/prisma";
 import Header from "@/components/dashboard/Header";
 import { StatusBadge } from "@/components/ui";
 import { formatDate } from "@/lib/utils";
+import PhotoGallery from "@/components/dashboard/PhotoGallery";
+import { pieceItems } from "@/lib/pieces";
 import ValidateActions from "@/app/(dashboard)/officier/declaration/[id]/ValidateActions";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -234,6 +236,13 @@ export default async function AdminDeclarationDetailPage({ params }: Props) {
                   value={declaration.residenceMere ?? "—"}
                 />
               </div>
+            </SectionCard>
+
+            <SectionCard title="Pièces justificatives">
+              <PhotoGallery
+                declarationId={declaration.id}
+                items={pieceItems(declaration.photoUrls)}
+              />
             </SectionCard>
 
             <SectionCard title="Citoyen déclarant">

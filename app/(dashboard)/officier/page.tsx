@@ -41,6 +41,7 @@ export default async function OfficierDashboard() {
     }),
     prisma.declaration.findMany({
       where: { statut: "EN_ATTENTE" },
+      omit: { photoUrls: true }, // les pièces jointes (lourdes) se chargent à part
       include: {
         citoyen: { select: { nom: true, prenom: true, email: true } },
       },
