@@ -10,6 +10,8 @@ export interface PieceItem {
 interface PhotoGalleryProps {
   declarationId: string;
   items: PieceItem[];
+  /** « agent » (officier/admin, par défaut) ou « citoyen » : adapte les textes. */
+  audience?: "agent" | "citoyen";
 }
 
 const src = (id: string, i: number) => `/api/declarations/${id}/photos/${i}`;
@@ -22,6 +24,7 @@ const src = (id: string, i: number) => `/api/declarations/${id}/photos/${i}`;
 export default function PhotoGallery({
   declarationId,
   items,
+  audience = "agent",
 }: PhotoGalleryProps) {
   const [open, setOpen] = useState<number | null>(null);
   const [failed, setFailed] = useState<Record<number, boolean>>({});
@@ -72,11 +75,11 @@ export default function PhotoGallery({
         }}
       >
         <strong style={{ color: "var(--db-text)" }}>
-          Aucune pièce justificative jointe.
+          Aucune pièce jointe.
         </strong>{" "}
-        Cette déclaration a été déposée sans photo du certificat médical (elle
-        est probablement antérieure à l&apos;ajout de cette étape). Vous pouvez
-        demander au citoyen de la compléter avant de la valider.
+        {audience === "citoyen"
+          ? "Aucun document n'a été joint à cette déclaration."
+          : "Cette déclaration a été déposée sans photo du certificat médical (elle est probablement antérieure à l'ajout de cette étape). Vous pouvez demander au citoyen de la compléter avant de la valider."}
       </div>
     );
   }
@@ -93,8 +96,9 @@ export default function PhotoGallery({
           lineHeight: 1.5,
         }}
       >
-        Vérifiez que les informations déclarées (noms, date et lieu de
-        naissance, parents) correspondent aux documents fournis par le citoyen.{" "}
+        {audience === "citoyen"
+          ? "Voici les documents que vous avez joints à votre déclaration. L'officier d'état civil s'appuie sur eux pour la vérifier. "
+          : "Vérifiez que les informations déclarées (noms, date et lieu de naissance, parents) correspondent aux documents fournis par le citoyen. "}
         <strong style={{ color: "var(--db-text)" }}>
           {items.length} pièce{items.length > 1 ? "s" : ""} jointe
           {items.length > 1 ? "s" : ""}.

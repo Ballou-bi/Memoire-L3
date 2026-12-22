@@ -4,6 +4,8 @@ import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import Header from "@/components/dashboard/Header";
 import { StatusBadge, Card, Badge } from "@/components/ui";
+import PhotoGallery from "@/components/dashboard/PhotoGallery";
+import { pieceItems } from "@/lib/pieces";
 import ExtraitRequestForm from "@/components/forms/ExtraitRequestForm";
 import { formatDate } from "@/lib/utils";
 import type { Metadata } from "next";
@@ -121,9 +123,9 @@ export default async function DeclarationDetailPage({ params }: Props) {
             <Card style={{ padding: "1.5rem" }}>
               <div
                 style={{
-                  fontSize: "0.78rem",
-                  letterSpacing: "0",
-                  color: "var(--db-text-soft)",
+                  fontSize: "0.92rem",
+                  fontWeight: 600,
+                  color: "var(--db-text)",
                   marginBottom: "1.25rem",
                   paddingBottom: "0.75rem",
                   borderBottom: "1px solid var(--db-border)",
@@ -134,7 +136,8 @@ export default async function DeclarationDetailPage({ params }: Props) {
               <div
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "1fr 1fr",
+                  gridTemplateColumns:
+                    "repeat(auto-fit, minmax(min(100%, 200px), 1fr))",
                   gap: "0.25rem",
                 }}
               >
@@ -155,9 +158,9 @@ export default async function DeclarationDetailPage({ params }: Props) {
             <Card style={{ padding: "1.5rem" }}>
               <div
                 style={{
-                  fontSize: "0.78rem",
-                  letterSpacing: "0",
-                  color: "var(--db-text-soft)",
+                  fontSize: "0.92rem",
+                  fontWeight: 600,
+                  color: "var(--db-text)",
                   marginBottom: "1.25rem",
                   paddingBottom: "0.75rem",
                   borderBottom: "1px solid var(--db-border)",
@@ -168,7 +171,8 @@ export default async function DeclarationDetailPage({ params }: Props) {
               <div
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "1fr 1fr",
+                  gridTemplateColumns:
+                    "repeat(auto-fit, minmax(min(100%, 200px), 1fr))",
                   gap: "0.25rem",
                 }}
               >
@@ -183,13 +187,33 @@ export default async function DeclarationDetailPage({ params }: Props) {
               </div>
             </Card>
 
+            <Card style={{ padding: "1.5rem" }}>
+              <div
+                style={{
+                  fontSize: "0.92rem",
+                  fontWeight: 600,
+                  color: "var(--db-text)",
+                  marginBottom: "1.25rem",
+                  paddingBottom: "0.75rem",
+                  borderBottom: "1px solid var(--db-border)",
+                }}
+              >
+                Pièces jointes
+              </div>
+              <PhotoGallery
+                audience="citoyen"
+                declarationId={declaration.id}
+                items={pieceItems(declaration.photoUrls)}
+              />
+            </Card>
+
             {declaration.extraits.length > 0 && (
               <Card style={{ padding: "1.5rem" }}>
                 <div
                   style={{
-                    fontSize: "0.78rem",
-                    letterSpacing: "0",
-                    color: "var(--db-text-soft)",
+                    fontSize: "0.92rem",
+                    fontWeight: 600,
+                    color: "var(--db-text)",
                     marginBottom: "1.25rem",
                     paddingBottom: "0.75rem",
                     borderBottom: "1px solid var(--db-border)",
@@ -250,9 +274,9 @@ export default async function DeclarationDetailPage({ params }: Props) {
               <Card style={{ padding: "1.5rem" }}>
                 <div
                   style={{
-                    fontSize: "0.78rem",
-                    letterSpacing: "0",
-                    color: "var(--db-text-soft)",
+                    fontSize: "0.92rem",
+                    fontWeight: 600,
+                    color: "var(--db-text)",
                     marginBottom: "1.25rem",
                     paddingBottom: "0.75rem",
                     borderBottom: "1px solid var(--db-border)",
@@ -267,9 +291,7 @@ export default async function DeclarationDetailPage({ params }: Props) {
               </Card>
             ) : (
               <Card style={{ padding: "1.5rem", textAlign: "center" }}>
-                <div
-                  style={{ fontSize: "0.8rem", lineHeight: 1.7 }}
-                >
+                <div style={{ fontSize: "0.8rem", lineHeight: 1.7 }}>
                   {declaration.statut === "EN_ATTENTE"
                     ? "La demande d'extrait sera disponible une fois la déclaration validée par un officier."
                     : "Cette déclaration a été rejetée. Un extrait ne peut pas être délivré."}
